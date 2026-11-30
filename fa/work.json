@@ -383,7 +383,7 @@
   },
   "memberStatus": {
     "invited": "دعوت‌شده",
-    "suspended": "تعلیق‌شده",
+    "suspended": "غیرفعال‌شده",
     "retired": "از رده خارج"
   },
   "assign": {
