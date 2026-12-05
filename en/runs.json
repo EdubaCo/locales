@@ -136,7 +136,8 @@
           "created": "Comment posted"
         },
         "created": "Task created",
-        "reopened": "Task reopened"
+        "reopened": "Task reopened",
+        "staffingChanged": "Person changed"
       },
       "round": {
         "started": "Round started"
