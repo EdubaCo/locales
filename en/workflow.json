@@ -241,7 +241,8 @@
           "rule": "Rule",
           "advanced": "Advanced",
           "taskSlot": "This task",
-          "taskParty": "From the task"
+          "taskParty": "From the task",
+          "fromField": "From a field"
         },
         "searchPlaceholder": "Search…",
         "noResults": "No matches.",
@@ -266,6 +267,10 @@
           "hint": "Send this step to the person who created the task, or to the manager of its project (the person who created the project).",
           "creator": "Task creator",
           "projectManager": "Project manager"
+        },
+        "fromField": {
+          "hint": "This step goes to the one person named in that field. It does not go to everyone in a role.",
+          "empty": "Add a person field on the start step, or on a decision, first."
         }
       },
       "checkpoint": {
@@ -306,6 +311,17 @@
           "label": "Extra instructions",
           "hint": "Optional guidance appended to the checkpoint prompt."
         }
+      },
+      "startForm": {
+        "heading": "People",
+        "hint": "The person who creates the task picks these people. A step can follow one of them.",
+        "name": "Name",
+        "label": "Label",
+        "required": "Required",
+        "role": "Limit to role",
+        "anyMember": "Anyone in the workspace",
+        "remove": "Remove",
+        "add": "Add a person"
       },
       "waitTimer": {
         "heading": "Wait timer",
@@ -454,6 +470,11 @@
         "assigneeMissing": "User task '{{node}}' has no assignee.",
         "assigneeInvalidJson": "The assignee of '{{node}}' is not valid JSON: {{error}}",
         "assigneeTypeInvalid": "The assignee of '{{node}}' is not valid: its type is missing or unknown.",
+        "startFormInvalid": "The people list on '{{node}}' is not valid: {{error}}",
+        "personFieldDuplicate": "The name '{{name}}' is used for more than one person.",
+        "personFieldUnknown": "Step '{{node}}' follows a person named '{{name}}', but no person field has that name.",
+        "personFieldReserved": "'{{name}}' is reserved and cannot name a person.",
+        "personFieldInvalid": "A person field on '{{node}}' needs a name and a label.",
         "feelOutputInvalid": "Step '{{node}}' has invalid FEEL in output '{{output}}': {{error}}",
         "feelSelectorInvalid": "Step '{{node}}' has invalid FEEL in its document selector: {{error}}",
         "subflowBindingMissing": "Subflow step '{{node}}' is not linked to a subflow.",

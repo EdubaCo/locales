@@ -149,6 +149,7 @@
         "node.failed": "hit an error on a step",
         "task.created": "created this task",
         "task.reopened": "reopened this task",
+        "task.staffingChanged": "changed who does a step",
         "round.started": "started a new round",
         "standards.runFlagged": "flagged a standards update"
       }
@@ -159,6 +160,16 @@
     "readOnlyClaimed": "This step is assigned to {{holder}} — you can view and comment, but not submit.",
     "readOnlyNotAssigned": "You're not the assignee for this step — you can view and comment, but not submit.",
     "someoneElse": "someone else",
+    "personPlaceholder": "Choose a person",
+    "people": {
+      "title": "People",
+      "hint": "These people do the steps that name them. Changing one moves the steps that are still open.",
+      "placeholder": "Choose a person",
+      "save": "Save",
+      "saved": "The person was updated.",
+      "unset": "Not chosen yet",
+      "error": "That person could not be saved."
+    },
     "noOpenStep": "No action required",
     "noOpenStepBody": "There's no step waiting on you for this task right now.",
     "actionIntro": "Review the task and submit your decision. Your decision routes the task forward.",
@@ -331,6 +342,8 @@
       "optional": "Optional",
       "notesLabel": "Notes",
       "notesPlaceholder": "Extra context passed along with the workflow (optional)",
+      "personPlaceholder": "Choose a person",
+      "personEmpty": "Nobody with this role is available",
       "handOffLabel": "Hand off project documents",
       "handOffEmpty": "This project has no documents to hand off yet.",
       "handOffCount_one": "{{count}} document selected",
