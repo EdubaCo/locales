@@ -96,5 +96,18 @@
       "manager": "Managers only",
       "aiKey": "Needs an AI key"
     }
+  },
+  "easyTask": {
+    "back": "Back",
+    "openPro": "Open in Pro mode",
+    "done": "Done. The task moved on to its next step.",
+    "home": "Back to home",
+    "usePro": "This step is done on the full page.",
+    "nothingToDo": "Nothing waits for you on this task right now.",
+    "whyLabel": "What needs fixing?",
+    "cancel": "Cancel",
+    "sendBack": "Send back",
+    "later": "Later",
+    "go": "Send as “{{outcome}}”"
   }
 }
