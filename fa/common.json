@@ -24,7 +24,8 @@
     "collapseGroup": "جمع کردن {{group}}",
     "expandGroup": "باز کردن {{group}}",
     "collapseSidebar": "جمع کردن نوار کناری",
-    "expandSidebar": "باز کردن نوار کناری"
+    "expandSidebar": "باز کردن نوار کناری",
+    "home": "خانه"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
@@ -86,5 +87,12 @@
     "workflow_admin": "مدیر گردش‌کار",
     "task_worker": "انجام‌دهندهٔ وظیفه",
     "run_watcher": "ناظر اجرا"
+  },
+  "uiMode": {
+    "title": "حالت نمایش",
+    "easy": "ساده",
+    "pro": "حرفه‌ای",
+    "easyHint": "فقط کارهای شما و ابزارک‌های خانه. همین صفحه باز می‌ماند.",
+    "proHint": "همهٔ ابزارها، از جمله طراحی گردش‌کار و تنظیمات."
   }
 }
