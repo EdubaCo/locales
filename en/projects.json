@@ -61,6 +61,7 @@
     "customerLabel": "Customer",
     "customerPlaceholder": "e.g. Acme Corp",
     "optional": "optional",
+    "descriptionLabel": "Description",
     "workflowLabel": "Workflow",
     "workflowNone": "No workflow",
     "workflowOption": "{{name}} (v{{number}})",
@@ -69,7 +70,8 @@
     "revisionSeriesDefaultOption": "{{name}} (tenant default)",
     "cancel": "Cancel",
     "submit": "Create project",
-    "error": "Could not create the project. Please try again."
+    "error": "Could not create the project. Please try again.",
+    "errorForbidden": "You don't have permission to create projects. Ask an administrator for access."
   },
   "detail": {
     "breadcrumb": "Breadcrumb",
