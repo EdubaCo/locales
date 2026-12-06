@@ -110,7 +110,8 @@
       "submit": "Send invite",
       "error": {
         "emailExists": "A member with that email already exists.",
-        "generic": "Couldn't send the invite. Please try again."
+        "generic": "Couldn't send the invite. Please try again.",
+        "passwordPolicy": "The initial password doesn't meet your workspace's password rules."
       }
     },
     "inviteLink": {
