@@ -344,6 +344,27 @@
     "draftSaved": "پیش‌نویس در همین دستگاه ذخیره شد",
     "startedOn": "شروع: {{date}}",
     "dropZone": "فایل را اینجا رها کنید یا برای انتخاب کلیک کنید (حداکثر {{limit}})",
+    "filesView": {
+      "label": "نمایش فایل‌ها",
+      "list": "فهرست",
+      "details": "جزئیات",
+      "icons": "نماد",
+      "col": {
+        "name": "نام",
+        "type": "نوع",
+        "size": "اندازه",
+        "revision": "بازنگری",
+        "addedBy": "بارگذاری‌کننده",
+        "actions": "اقدام"
+      },
+      "kind": {
+        "pdf": "سند PDF",
+        "sheet": "صفحه‌گسترده",
+        "cad": "فایل CAD",
+        "image": "تصویر",
+        "other": "فایل"
+      }
+    },
     "saveDraftShort": "پیش‌نویس"
   },
   "createTask": {

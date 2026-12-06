@@ -344,6 +344,27 @@
     "draftSaved": "Draft saved on this device",
     "startedOn": "Started {{date}}",
     "dropZone": "Drop a file here or click to choose (up to {{limit}})",
+    "filesView": {
+      "label": "Show files as",
+      "list": "List",
+      "details": "Details",
+      "icons": "Icons",
+      "col": {
+        "name": "Name",
+        "type": "Type",
+        "size": "Size",
+        "revision": "Revision",
+        "addedBy": "Added by",
+        "actions": "Actions"
+      },
+      "kind": {
+        "pdf": "PDF document",
+        "sheet": "Spreadsheet",
+        "cad": "CAD file",
+        "image": "Image",
+        "other": "File"
+      }
+    },
     "saveDraftShort": "Draft"
   },
   "createTask": {
