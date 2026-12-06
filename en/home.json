@@ -65,6 +65,35 @@
       "name": "Quick start",
       "desc": "Workflows you can start, one click away.",
       "empty": "No workflow is ready for you to start."
+    },
+    "team": {
+      "name": "My team",
+      "desc": "Each team member’s load and overdue steps."
+    },
+    "prepared": {
+      "name": "Prepared for you",
+      "desc": "Forms the assistant filled from files, waiting for your check."
+    }
+  },
+  "library": {
+    "open": "All gadgets",
+    "title": "Gadget library",
+    "sub": "Add a gadget to your home or remove one. The layout is saved for you only.",
+    "close": "Close",
+    "categories": "Categories",
+    "cat": {
+      "all": "All",
+      "work": "Work",
+      "projects": "Projects",
+      "team": "Team",
+      "assistant": "Assistant"
+    },
+    "add": "Add",
+    "remove": "Remove",
+    "builtIn": "Built in",
+    "gate": {
+      "manager": "Only for people with direct reports",
+      "aiKey": "Needs an AI key"
     }
   }
 }
