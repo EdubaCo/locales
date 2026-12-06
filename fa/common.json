@@ -24,7 +24,8 @@
     "collapseGroup": "جمع کردن {{group}}",
     "expandGroup": "باز کردن {{group}}",
     "collapseSidebar": "جمع کردن نوار کناری",
-    "expandSidebar": "باز کردن نوار کناری"
+    "expandSidebar": "باز کردن نوار کناری",
+    "home": "خانه"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
