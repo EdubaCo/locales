@@ -335,7 +335,8 @@
     "saveDraft": "Save draft",
     "draftSaved": "Draft saved on this device",
     "startedOn": "Started {{date}}",
-    "dropZone": "Drop a file here or click to choose (up to {{limit}})"
+    "dropZone": "Drop a file here or click to choose (up to {{limit}})",
+    "saveDraftShort": "Draft"
   },
   "createTask": {
     "title": "New task",
