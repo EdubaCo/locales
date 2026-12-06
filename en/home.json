@@ -106,6 +106,7 @@
     "whyLabel": "What needs fixing?",
     "cancel": "Cancel",
     "sendBack": "Send back",
-    "later": "Later"
+    "later": "Later",
+    "go": "Send as “{{outcome}}”"
   }
 }
