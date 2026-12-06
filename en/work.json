@@ -66,7 +66,8 @@
       "comments": "Comments"
     },
     "you": "you",
-    "assignedTo": "Assigned to",
+    "assignedToPerson": "Assigned to <b>{{name}}</b>",
+    "assignedToYou": "Assigned to <you>you</you>",
     "detailsTitle": "Details",
     "customer": "Customer",
     "status": "Status",
@@ -80,6 +81,37 @@
     "stepsLabel": "Workflow steps",
     "sentBack_one": "Sent back once",
     "sentBack_other": "Sent back {{count}} times",
+    "allSteps": {
+      "title_one": "All steps",
+      "title_other": "All {{count}} steps",
+      "link": "All steps",
+      "close": "Close",
+      "back": "Back to the task",
+      "summary": "Step {{current}} of {{total}} · {{done}} done · {{left}} to go",
+      "filter": {
+        "all": "All",
+        "mine": "Mine",
+        "toGo": "To go",
+        "done": "Done"
+      },
+      "jump": "Jump to current step",
+      "group": {
+        "done": "Done",
+        "now": "Now",
+        "next": "Next",
+        "later": "Later"
+      },
+      "doneSummary": "Last: {{step}}",
+      "parallel": "In parallel: both must finish",
+      "round": "Round {{round}}",
+      "you": "You",
+      "systemNote": "System steps such as “Evaluate conditions” are not listed or counted.",
+      "doneChip_one": "{{count}} step done",
+      "doneChip_other": "{{count}} steps done",
+      "more_one": "{{count}} more step",
+      "more_other": "{{count}} more steps",
+      "empty": "No steps match this filter."
+    },
     "yourTurn": "Your turn",
     "yourTurnCallout": "Your turn — what to do now",
     "extraStepsHeading_one": "You have {{count}} more open step on this run",
@@ -139,6 +171,13 @@
       "unknownActor": "A teammate",
       "empty": "No activity on this task yet.",
       "emptyFilter": "Nothing matches this filter.",
+      "fieldChanged": {
+        "dueAt": "changed the due date",
+        "priority": "changed the priority",
+        "ownerUnitId": "changed the owner unit"
+      },
+      "fieldFromTo": "from {{from}} to {{to}}",
+      "fieldUnset": "not set",
       "system": {
         "run.started": "started the workflow",
         "run.completed": "completed the workflow",
@@ -157,7 +196,7 @@
     "copyLink": "Copy link",
     "openRun": "Open run inspector",
     "readOnly": "Read-only.",
-    "readOnlyClaimed": "This step is assigned to {{holder}} — you can view and comment, but not submit.",
+    "readOnlyClaimed": "This step is assigned to <b>{{holder}}</b> — you can view and comment, but not submit.",
     "readOnlyNotAssigned": "You're not the assignee for this step — you can view and comment, but not submit.",
     "someoneElse": "someone else",
     "personPlaceholder": "Choose a person",
@@ -182,7 +221,7 @@
     "decision": "Decision",
     "fields": {
       "outcome": "Decision",
-      "comment": "Comment",
+      "comment": "Note for the next step",
       "failureOutcome": "Decision"
     },
     "outcome": {
@@ -194,7 +233,7 @@
       "retry": "Retry",
       "abandon": "Abandon"
     },
-    "comment": "Comment",
+    "comment": "Note for the next step",
     "commentPlaceholder": "Add a note for the next reviewer…",
     "attachment": "Attachment",
     "attachmentUploading": "Uploading…",
@@ -206,7 +245,7 @@
       "invalidNumber": "Enter a valid number.",
       "invalidJson": "Enter valid JSON for “{{field}}”."
     },
-    "submit": "Submit",
+    "submit": "Submit and continue",
     "submitting": "Submitting…",
     "submitError": "Couldn't submit your decision. Please try again.",
     "submitErrorEngine": "This step calls a subflow the engine cannot run yet — contact your workflow admin.",
@@ -282,7 +321,7 @@
       "groups": "Groups",
       "gateRoutes": "Gets this gate in: {{steps, list}}",
       "nobody": "Nobody yet",
-      "filterRole": "People with the {{role}} role are listed first, because this step asks for that role. You can still pick anyone.",
+      "filterRole": "People with the <b>{{role}}</b> role are listed first, because this step asks for that role. You can still pick anyone.",
       "filterAll": "Everyone in the workspace is listed, because this step asks for no particular role.",
       "suggested": "With the {{role}} role",
       "others": "Everyone else",
@@ -300,7 +339,12 @@
       "by": "by {{actor}}, {{date}}",
       "on": "{{date}}",
       "reason": "Reason: {{reason}}"
-    }
+    },
+    "saveDraft": "Save draft",
+    "draftSaved": "Draft saved on this device",
+    "startedOn": "Started {{date}}",
+    "dropZone": "Drop a file here or click to choose (up to {{limit}})",
+    "saveDraftShort": "Draft"
   },
   "createTask": {
     "title": "New task",

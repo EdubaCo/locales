@@ -65,6 +65,7 @@
     "started": "شروع: {{when}}",
     "duration": "مدت: {{duration}}",
     "steps": "{{completed}}/{{total}} مرحله",
+    "stepOf": "مرحلهٔ {{current}} از {{total}}",
     "stepsDone": "{{completed}} مرحله انجام شد",
     "roundProgress": "دور {{round}} — {{completed}} از {{enrolled}} وظیفه انجام شده",
     "roundProgressHint": "وظایفی که در دور جاری کامل شده‌اند",
@@ -137,7 +138,8 @@
         },
         "created": "وظیفه ایجاد شد",
         "reopened": "وظیفه دوباره باز شد",
-        "staffingChanged": "فرد عوض شد"
+        "staffingChanged": "فرد عوض شد",
+        "fieldChanged": "جزئیات وظیفه تغییر کرد"
       },
       "round": {
         "started": "دور جدید شروع شد"
