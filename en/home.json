@@ -54,7 +54,8 @@
     },
     "pinned": {
       "name": "Pinned projects",
-      "desc": "The projects you pinned, one click away."
+      "desc": "The projects you pinned, one click away.",
+      "all": "All projects"
     },
     "notifications": {
       "name": "Notifications",
