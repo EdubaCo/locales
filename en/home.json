@@ -92,7 +92,7 @@
     "remove": "Remove",
     "builtIn": "Built in",
     "gate": {
-      "manager": "Only for people with direct reports",
+      "manager": "Managers only",
       "aiKey": "Needs an AI key"
     }
   }
