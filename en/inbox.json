@@ -15,7 +15,10 @@
     "contextWaitingOnYou": "{{context}}, waiting on <you>you</you>",
     "contextWaitingOnPerson": "{{context}}, waiting on <b>{{names}}</b>",
     "waitingOnYou": "Waiting on <you>you</you>",
-    "waitingOnPerson": "Waiting on <b>{{names}}</b>"
+    "waitingOnPerson": "Waiting on <b>{{names}}</b>",
+    "contextInProjectWaitingOnYou": "{{context}} in <b>{{project}}</b>, waiting on <you>you</you>",
+    "contextInProjectWaitingOnPerson": "{{context}} in <b>{{project}}</b>, waiting on <b>{{names}}</b>",
+    "roleAssignedToYou": "Role <b>{{role}}</b>, assigned to <you>you</you>"
   },
   "actions": {
     "menu": "Actions",

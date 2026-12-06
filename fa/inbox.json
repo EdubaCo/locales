@@ -15,7 +15,10 @@
     "contextWaitingOnYou": "{{context}}، منتظر <you>شما</you>",
     "contextWaitingOnPerson": "{{context}}، منتظر <b>{{names}}</b>",
     "waitingOnYou": "منتظر <you>شما</you>",
-    "waitingOnPerson": "منتظر <b>{{names}}</b>"
+    "waitingOnPerson": "منتظر <b>{{names}}</b>",
+    "contextInProjectWaitingOnYou": "{{context}} در <b>{{project}}</b>، منتظر <you>شما</you>",
+    "contextInProjectWaitingOnPerson": "{{context}} در <b>{{project}}</b>، منتظر <b>{{names}}</b>",
+    "roleAssignedToYou": "نقش <b>{{role}}</b>، واگذارشده به <you>شما</you>"
   },
   "actions": {
     "menu": "عملیات",
