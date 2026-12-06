@@ -61,6 +61,7 @@
     "customerLabel": "Customer",
     "customerPlaceholder": "e.g. Acme Corp",
     "optional": "optional",
+    "descriptionLabel": "Description",
     "workflowLabel": "Workflow",
     "workflowNone": "No workflow",
     "workflowOption": "{{name}} (v{{number}})",
@@ -69,7 +70,8 @@
     "revisionSeriesDefaultOption": "{{name}} (tenant default)",
     "cancel": "Cancel",
     "submit": "Create project",
-    "error": "Could not create the project. Please try again."
+    "error": "Could not create the project. Please try again.",
+    "errorForbidden": "You don't have permission to create projects. Ask an administrator for access."
   },
   "detail": {
     "breadcrumb": "Breadcrumb",
@@ -263,5 +265,21 @@
       "error": "Couldn't move the project. Please try again.",
       "success": "The project now uses workflow v{{to}} for its next delivery run."
     }
+  },
+  "progress": {
+    "label": "Progress",
+    "actual": "Actual progress",
+    "planned": "Planned progress",
+    "deviation": "Deviation",
+    "delay": "Schedule delay",
+    "spi": "SPI",
+    "spiHint": "Earned work divided by planned work. Below 1 means behind plan.",
+    "sendBacks": "Send-backs",
+    "overdueSteps": "Overdue steps",
+    "onSchedule": "On schedule",
+    "hoursLate_one": "{{count}} h late",
+    "hoursLate_other": "{{count}} h late",
+    "points": "{{value}} pts",
+    "barLabel": "Actual progress: {{value}}"
   }
 }

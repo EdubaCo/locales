@@ -61,6 +61,7 @@
     "customerLabel": "مشتری",
     "customerPlaceholder": "مثال: شرکت Acme",
     "optional": "اختیاری",
+    "descriptionLabel": "توضیحات",
     "workflowLabel": "گردش‌کار",
     "workflowNone": "بدون گردش‌کار",
     "workflowOption": "{{name}} (نسخهٔ {{number}})",
@@ -69,7 +70,8 @@
     "revisionSeriesDefaultOption": "{{name}} (پیش‌فرض سازمان)",
     "cancel": "انصراف",
     "submit": "ساخت پروژه",
-    "error": "پروژه ساخته نشد. لطفاً دوباره تلاش کنید."
+    "error": "پروژه ساخته نشد. لطفاً دوباره تلاش کنید.",
+    "errorForbidden": "مجوز ساخت پروژه را ندارید. برای دریافت دسترسی با مدیر سازمان صحبت کنید."
   },
   "detail": {
     "breadcrumb": "مسیر صفحه",
@@ -263,5 +265,21 @@
       "error": "پروژه منتقل نشد. دوباره تلاش کنید.",
       "success": "اجرای تحویل بعدی این پروژه با نسخهٔ {{to}} گردش‌کار انجام می‌شود."
     }
+  },
+  "progress": {
+    "label": "پیشرفت",
+    "actual": "پیشرفت واقعی",
+    "planned": "پیشرفت برنامه‌ای",
+    "deviation": "انحراف از برنامه",
+    "delay": "تأخیر زمانی",
+    "spi": "SPI",
+    "spiHint": "کار انجام‌شده تقسیم بر کاری که طبق برنامه باید انجام می‌شد. کمتر از ۱ یعنی پروژه از برنامه عقب است.",
+    "sendBacks": "دفعات برگشت",
+    "overdueSteps": "مراحل دارای تأخیر",
+    "onSchedule": "طبق برنامه",
+    "hoursLate_one": "یک ساعت تأخیر",
+    "hoursLate_other": "{{count}} ساعت تأخیر",
+    "points": "{{value}} واحد درصد",
+    "barLabel": "پیشرفت واقعی: {{value}}"
   }
 }

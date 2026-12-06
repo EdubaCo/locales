@@ -370,7 +370,7 @@
         "op": "نوع عملیات",
         "otherDeadline": "مهلت دیگر",
         "outcome": "نتیجه",
-        "outcomeTones": "رنگ هر نتیجه",
+        "outcomeTones": "رنگ و نماد هر نتیجه",
         "parentCommitRef": "رکورد والد",
         "parentId": "والد",
         "payload": "داده‌ها",
@@ -400,7 +400,28 @@
       "translationsHint": "همین‌طور که می‌نویسید ذخیره می‌شود و همه بدون انتشار آن را می‌بینند.",
       "translationsFailed": "ترجمه‌ها ذخیره نشد. دوباره تلاش کنید.",
       "outcomeNames": "گزینه‌های تصمیم",
-      "fieldNames": "فیلدهای فرم تصمیم"
+      "fieldNames": "فیلدهای فرم تصمیم",
+      "outcomeStyle": {
+        "empty": "اول نتیجه‌ها را اضافه کنید.",
+        "toneLabel": "رنگ {{outcome}}",
+        "iconLabel": "نماد {{outcome}}",
+        "tone": {
+          "none": "بدون رنگ",
+          "success": "مثبت",
+          "warning": "با احتیاط",
+          "error": "منفی",
+          "neutral": "خنثی"
+        },
+        "icon": {
+          "default": "نماد پیش‌فرض رنگ",
+          "check": "تیک",
+          "note": "یادداشت",
+          "back": "برگشت",
+          "pause": "توقف",
+          "up": "ارجاع به بالاتر",
+          "dot": "نقطه"
+        }
+      }
     },
     "validation": {
       "title": "اعتبارسنجی",
