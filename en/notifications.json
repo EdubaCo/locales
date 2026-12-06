@@ -47,11 +47,29 @@
     "saved": "Saved",
     "saveError": "Couldn't save preference",
     "loading": "Loading preferences…",
-    "error": "Couldn't load preferences"
+    "error": "Couldn't load preferences",
+    "columnPush": "Push"
   },
   "channels": {
     "in_app_only": "In-app only",
     "also_email": "In-app and email",
     "muted": "Muted"
+  },
+  "push": {
+    "title": "Push notifications",
+    "description": "Get important notifications on your phone or computer, even when Eduba is closed.",
+    "enableThisDevice": "Get push notifications on this device",
+    "thisDevice": "This device",
+    "devicesTitle": "Your devices",
+    "noDevices": "You have not added a device yet.",
+    "remove": "Remove",
+    "removeDevice": "Remove {{name}}",
+    "unknownDevice": "Unknown device",
+    "unsupported": "This browser can't receive push notifications.",
+    "needsInstall": "On iPhone and iPad, add Eduba to your Home Screen first, then open it from there.",
+    "blocked": "Notifications are blocked for this site. Allow them in your browser settings, then try again.",
+    "error": "Couldn't turn on push notifications. Try again.",
+    "removeError": "Couldn't remove the device. Try again.",
+    "mutedHint": "Muted events never send push notifications."
   }
 }

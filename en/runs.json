@@ -65,6 +65,7 @@
     "started": "Started {{when}}",
     "duration": "Duration {{duration}}",
     "steps": "{{completed}}/{{total}} steps",
+    "stepOf": "Step {{current}} of {{total}}",
     "stepsDone": "{{completed}} steps done",
     "roundProgress": "Round {{round}} — {{completed}} of {{enrolled}} tasks done",
     "roundProgressHint": "Enrolled tasks completed in the current round",
