@@ -138,7 +138,8 @@
         },
         "created": "Task created",
         "reopened": "Task reopened",
-        "staffingChanged": "Person changed"
+        "staffingChanged": "Person changed",
+        "fieldChanged": "Task details changed"
       },
       "round": {
         "started": "Round started"

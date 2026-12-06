@@ -171,6 +171,13 @@
       "unknownActor": "یکی از همکاران",
       "empty": "هنوز فعالیتی روی این وظیفه ثبت نشده.",
       "emptyFilter": "موردی با این فیلتر پیدا نشد.",
+      "fieldChanged": {
+        "dueAt": "تاریخ سررسید را تغییر داد",
+        "priority": "اولویت را تغییر داد",
+        "ownerUnitId": "واحد مسئول را تغییر داد"
+      },
+      "fieldFromTo": "از {{from}} به {{to}}",
+      "fieldUnset": "تنظیم نشده",
       "system": {
         "run.started": "گردش‌کار را شروع کرد",
         "run.completed": "گردش‌کار را کامل کرد",

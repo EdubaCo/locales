@@ -171,6 +171,13 @@
       "unknownActor": "A teammate",
       "empty": "No activity on this task yet.",
       "emptyFilter": "Nothing matches this filter.",
+      "fieldChanged": {
+        "dueAt": "changed the due date",
+        "priority": "changed the priority",
+        "ownerUnitId": "changed the owner unit"
+      },
+      "fieldFromTo": "from {{from}} to {{to}}",
+      "fieldUnset": "not set",
       "system": {
         "run.started": "started the workflow",
         "run.completed": "completed the workflow",
