@@ -11,7 +11,14 @@
   "count_other": "{{count, number}} items",
   "row": {
     "runBadge": "Run",
-    "pending": "Still loading this row's details…"
+    "pending": "Still loading this row's details…",
+    "contextWaitingOnYou": "{{context}}, waiting on <you>you</you>",
+    "contextWaitingOnPerson": "{{context}}, waiting on <b>{{names}}</b>",
+    "waitingOnYou": "Waiting on <you>you</you>",
+    "waitingOnPerson": "Waiting on <b>{{names}}</b>",
+    "contextInProjectWaitingOnYou": "{{context}} in <b>{{project}}</b>, waiting on <you>you</you>",
+    "contextInProjectWaitingOnPerson": "{{context}} in <b>{{project}}</b>, waiting on <b>{{names}}</b>",
+    "roleAssignedToYou": "Role <b>{{role}}</b>, assigned to <you>you</you>"
   },
   "actions": {
     "menu": "Actions",
@@ -122,7 +129,7 @@
     "title": "Quick peek",
     "close": "Close",
     "yourTurn": "Your turn",
-    "yourTurnStep": "\"{{step}}\" is waiting on you.",
+    "yourTurnStep": "\"{{step}}\" is waiting on <you>you</you>.",
     "progress": "Progress",
     "summary": "Summary",
     "round": "Round",
