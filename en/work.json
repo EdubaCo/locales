@@ -81,6 +81,37 @@
     "stepsLabel": "Workflow steps",
     "sentBack_one": "Sent back once",
     "sentBack_other": "Sent back {{count}} times",
+    "allSteps": {
+      "title_one": "All steps",
+      "title_other": "All {{count}} steps",
+      "link": "All steps",
+      "close": "Close",
+      "back": "Back to the task",
+      "summary": "Step {{current}} of {{total}} · {{done}} done · {{left}} to go",
+      "filter": {
+        "all": "All",
+        "mine": "Mine",
+        "toGo": "To go",
+        "done": "Done"
+      },
+      "jump": "Jump to current step",
+      "group": {
+        "done": "Done",
+        "now": "Now",
+        "next": "Next",
+        "later": "Later"
+      },
+      "doneSummary": "Last: {{step}}",
+      "parallel": "In parallel: both must finish",
+      "round": "Round {{round}}",
+      "you": "You",
+      "systemNote": "System steps such as “Evaluate conditions” are not listed or counted.",
+      "doneChip_one": "{{count}} step done",
+      "doneChip_other": "{{count}} steps done",
+      "more_one": "{{count}} more step",
+      "more_other": "{{count}} more steps",
+      "empty": "No steps match this filter."
+    },
     "yourTurn": "Your turn",
     "yourTurnCallout": "Your turn — what to do now",
     "extraStepsHeading_one": "You have {{count}} more open step on this run",
