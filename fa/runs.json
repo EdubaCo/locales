@@ -137,7 +137,8 @@
         },
         "created": "وظیفه ایجاد شد",
         "reopened": "وظیفه دوباره باز شد",
-        "staffingChanged": "فرد عوض شد"
+        "staffingChanged": "فرد عوض شد",
+        "fieldChanged": "جزئیات وظیفه تغییر کرد"
       },
       "round": {
         "started": "دور جدید شروع شد"
