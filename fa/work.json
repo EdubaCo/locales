@@ -329,6 +329,7 @@
       "namePlaceholder": "مثلاً: بازنگری ۵ نقشهٔ P&ID",
       "projectLabel": "پروژه",
       "continueHint": "برای ادامه، نام وظیفه را بنویسید و یک پروژه انتخاب کنید.",
+      "personHint": "برای ادامه، برای هر فیلد الزامی یک نفر را انتخاب کنید.",
       "projectPlaceholder": "یک پروژه انتخاب کنید…",
       "projectLoading": "در حال بارگذاری پروژه‌ها…",
       "projectLocked": "این پروژه",
