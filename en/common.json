@@ -45,6 +45,9 @@
     "thirdPartyNotices": "Third-party notices",
     "signOut": "Sign out",
     "signOutFailed": "Sign out failed — you are still signed in. Please try again.",
+    "whatsNew": "What's new",
+    "versionLabel": "Version",
+    "versionCopied": "Version copied",
     "installApp": "Install app",
     "installAppIos": "To install, tap Share, then Add to Home Screen."
   },
