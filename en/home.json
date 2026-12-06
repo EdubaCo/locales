@@ -1,0 +1,70 @@
+{
+  "number": "{{n, number}}",
+  "loadError": "This did not load. Refresh the page to try again.",
+  "saveError": "Your layout was not saved. Try again.",
+  "loading": "Loading…",
+  "greeting": {
+    "morning": "Good morning, {{name}}",
+    "afternoon": "Good afternoon, {{name}}",
+    "evening": "Good evening, {{name}}",
+    "plain": "Welcome back"
+  },
+  "summary": {
+    "none": "Nothing waits for you today.",
+    "waiting_one": "<0>{{count, number}} thing</0> waits for you today.",
+    "waiting_other": "<0>{{count, number}} things</0> wait for you today.",
+    "overdue_one": "One of them is overdue.",
+    "overdue_other": "{{count, number}} of them are overdue."
+  },
+  "customize": "Customize",
+  "done": "Done",
+  "newTask": "New task",
+  "editHint": "Drag gadgets to move them, or use the arrow buttons. Remove the ones you do not need. The layout is saved for you only.",
+  "emptyLayout": "Your home has no gadgets. Choose Customize to add some.",
+  "moved": "{{name}} moved to position {{position, number}}.",
+  "removed": "{{name}} removed.",
+  "added": "{{name}} added.",
+  "moveEarlier": "Move {{name}} earlier",
+  "moveLater": "Move {{name}} later",
+  "remove": "Remove {{name}}",
+  "addTitle": "Add a gadget",
+  "allAdded": "Every gadget is already on your home.",
+  "stepOf": "Step {{index, number}} of {{total, number}}",
+  "gadget": {
+    "steps": {
+      "name": "My steps",
+      "desc": "What waits for you, each with one main action.",
+      "empty": "Nothing waits for you.",
+      "all": "All my steps",
+      "line": "{{step}} in <0>{{workflow}}</0>",
+      "open": "Open"
+    },
+    "due": {
+      "name": "Due soon",
+      "desc": "How many are overdue, due today and due this week.",
+      "overdue": "Overdue",
+      "today": "Today",
+      "week": "This week"
+    },
+    "waiting": {
+      "name": "Waiting on others",
+      "desc": "Work you take part in that now waits on someone else.",
+      "empty": "Nothing waits on anyone else.",
+      "line": "{{task}} is at <0>{{step}}</0>."
+    },
+    "pinned": {
+      "name": "Pinned projects",
+      "desc": "The projects you pinned, one click away."
+    },
+    "notifications": {
+      "name": "Notifications",
+      "desc": "The latest events on your work and projects.",
+      "empty": "No notifications yet."
+    },
+    "quickStart": {
+      "name": "Quick start",
+      "desc": "Workflows you can start, one click away.",
+      "empty": "No workflow is ready for you to start."
+    }
+  }
+}
