@@ -221,7 +221,7 @@
     "decision": "تصمیم",
     "fields": {
       "outcome": "تصمیم",
-      "comment": "نظر",
+      "comment": "نظر برای مرحلهٔ بعد",
       "failureOutcome": "تصمیم"
     },
     "outcome": {
@@ -233,7 +233,7 @@
       "retry": "تلاش دوباره",
       "abandon": "رها کردن"
     },
-    "comment": "نظر",
+    "comment": "نظر برای مرحلهٔ بعد",
     "commentPlaceholder": "برای بازبین بعدی یادداشتی بنویسید…",
     "attachment": "پیوست",
     "attachmentUploading": "در حال بارگذاری…",
@@ -245,7 +245,7 @@
       "invalidNumber": "یک عدد معتبر وارد کنید.",
       "invalidJson": "برای «{{field}}» یک JSON معتبر وارد کنید."
     },
-    "submit": "ثبت",
+    "submit": "ثبت و ادامه",
     "submitting": "در حال ثبت…",
     "submitError": "تصمیم شما ثبت نشد. دوباره تلاش کنید.",
     "submitErrorEngine": "این مرحله زیرگردشی را فراخوانی می‌کند که موتور هنوز نمی‌تواند اجرا کند. با مدیر گردش‌کار تماس بگیرید.",
@@ -339,7 +339,12 @@
       "by": "{{actor}}، {{date}}",
       "on": "{{date}}",
       "reason": "دلیل: {{reason}}"
-    }
+    },
+    "saveDraft": "ذخیرهٔ پیش‌نویس",
+    "draftSaved": "پیش‌نویس در همین دستگاه ذخیره شد",
+    "startedOn": "شروع: {{date}}",
+    "dropZone": "فایل را اینجا رها کنید یا برای انتخاب کلیک کنید (حداکثر {{limit}})",
+    "saveDraftShort": "پیش‌نویس"
   },
   "createTask": {
     "title": "وظیفهٔ جدید",
