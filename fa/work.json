@@ -80,6 +80,37 @@
     "stepsLabel": "مرحله‌های گردش‌کار",
     "sentBack_one": "یک بار برگشت داده شد",
     "sentBack_other": "{{count}} بار برگشت داده شد",
+    "allSteps": {
+      "title_one": "همهٔ مرحله‌ها",
+      "title_other": "همهٔ {{count}} مرحله",
+      "link": "همهٔ مرحله‌ها",
+      "close": "بستن",
+      "back": "بازگشت به وظیفه",
+      "summary": "مرحلهٔ {{current}} از {{total}} · {{done}} انجام‌شده · {{left}} مانده",
+      "filter": {
+        "all": "همه",
+        "mine": "مال من",
+        "toGo": "مانده",
+        "done": "انجام‌شده"
+      },
+      "jump": "رفتن به مرحلهٔ فعلی",
+      "group": {
+        "done": "انجام‌شده",
+        "now": "اکنون",
+        "next": "مرحله‌های بعدی",
+        "later": "بعدتر"
+      },
+      "doneSummary": "آخرین مرحله: {{step}}",
+      "parallel": "همزمان: هر دو باید تمام شوند",
+      "round": "دور {{round}}",
+      "you": "شما",
+      "systemNote": "مرحله‌های سیستمی مثل «بررسی شرط‌ها» فهرست و شمرده نمی‌شوند.",
+      "doneChip_one": "{{count}} مرحلهٔ انجام‌شده",
+      "doneChip_other": "{{count}} مرحلهٔ انجام‌شده",
+      "more_one": "{{count}} مرحلهٔ دیگر",
+      "more_other": "{{count}} مرحلهٔ دیگر",
+      "empty": "مرحله‌ای در این فهرست نیست."
+    },
     "yourTurn": "نوبت شماست",
     "yourTurnCallout": "نوبت شماست؛ اقدام بعدی شما",
     "extraStepsHeading_one": "یک مرحلهٔ باز دیگر هم در این اجرا دارید",
