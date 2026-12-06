@@ -71,7 +71,9 @@
     "nameLabel": "Display name",
     "namePlaceholder": "e.g. Internal engineering review",
     "create": "Create",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "nameTaken": "A subflow named “{{name}}” already exists. Choose another name.",
+    "failed": "Couldn't create the subflow. Please try again."
   },
   "editor": {
     "loading": "Loading subflow…",
