@@ -122,7 +122,7 @@
     "title": "نگاه سریع",
     "close": "بستن",
     "yourTurn": "نوبت شماست",
-    "yourTurnStep": "«{{step}}» منتظر شماست.",
+    "yourTurnStep": "«{{step}}» منتظر <you>شما</you> است.",
     "progress": "پیشرفت",
     "summary": "خلاصه",
     "round": "دور",
