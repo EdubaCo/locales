@@ -112,7 +112,8 @@
   },
   "step": {
     "counter": "{{current, number}}/{{total, number}}",
-    "progressLabel": "Step {{current, number}} of {{total, number}}"
+    "progressLabel": "Step {{current, number}} of {{total, number}}",
+    "actualLabel": "Task progress: {{value}}"
   },
   "assignees": {
     "label": "Assigned to {{names}}"

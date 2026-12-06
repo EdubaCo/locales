@@ -112,7 +112,8 @@
   },
   "step": {
     "counter": "{{current, number}}/{{total, number}}",
-    "progressLabel": "مرحلهٔ {{current, number}} از {{total, number}}"
+    "progressLabel": "مرحلهٔ {{current, number}} از {{total, number}}",
+    "actualLabel": "پیشرفت وظیفه: {{value}}"
   },
   "assignees": {
     "label": "واگذارشده به {{names}}"
