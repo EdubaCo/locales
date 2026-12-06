@@ -370,7 +370,7 @@
         "op": "Operation",
         "otherDeadline": "Other deadline",
         "outcome": "Outcome",
-        "outcomeTones": "Outcome colours",
+        "outcomeTones": "Outcome colours and icons",
         "parentCommitRef": "Parent record",
         "parentId": "Parent",
         "payload": "Data",
@@ -400,7 +400,28 @@
       "translationsHint": "Saved as you type. Everyone sees it right away, without publishing.",
       "translationsFailed": "Translations weren't saved. Try again.",
       "outcomeNames": "Decision outcomes",
-      "fieldNames": "Decision form fields"
+      "fieldNames": "Decision form fields",
+      "outcomeStyle": {
+        "empty": "Add the outcomes first.",
+        "toneLabel": "Colour of {{outcome}}",
+        "iconLabel": "Icon of {{outcome}}",
+        "tone": {
+          "none": "No colour",
+          "success": "Positive",
+          "warning": "Caution",
+          "error": "Negative",
+          "neutral": "Neutral"
+        },
+        "icon": {
+          "default": "Colour's icon",
+          "check": "Check mark",
+          "note": "Note",
+          "back": "Send back",
+          "pause": "Pause",
+          "up": "Escalate",
+          "dot": "Dot"
+        }
+      }
     },
     "validation": {
       "title": "Validation",
