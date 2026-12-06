@@ -11,7 +11,11 @@
   "count_other": "{{count, number}} مورد",
   "row": {
     "runBadge": "اجرا",
-    "pending": "در حال بارگذاری جزئیات این ردیف…"
+    "pending": "در حال بارگذاری جزئیات این ردیف…",
+    "contextWaitingOnYou": "{{context}}، منتظر <you>شما</you>",
+    "contextWaitingOnPerson": "{{context}}، منتظر <b>{{names}}</b>",
+    "waitingOnYou": "منتظر <you>شما</you>",
+    "waitingOnPerson": "منتظر <b>{{names}}</b>"
   },
   "actions": {
     "menu": "عملیات",

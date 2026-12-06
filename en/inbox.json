@@ -11,7 +11,11 @@
   "count_other": "{{count, number}} items",
   "row": {
     "runBadge": "Run",
-    "pending": "Still loading this row's details…"
+    "pending": "Still loading this row's details…",
+    "contextWaitingOnYou": "{{context}}, waiting on <you>you</you>",
+    "contextWaitingOnPerson": "{{context}}, waiting on <b>{{names}}</b>",
+    "waitingOnYou": "Waiting on <you>you</you>",
+    "waitingOnPerson": "Waiting on <b>{{names}}</b>"
   },
   "actions": {
     "menu": "Actions",
