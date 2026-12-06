@@ -356,7 +356,8 @@
         "image": "تصویر",
         "other": "فایل"
       }
-    }
+    },
+    "saveDraftShort": "پیش‌نویس"
   },
   "createTask": {
     "title": "وظیفهٔ جدید",

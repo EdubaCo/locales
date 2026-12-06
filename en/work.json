@@ -356,7 +356,8 @@
         "image": "Image",
         "other": "File"
       }
-    }
+    },
+    "saveDraftShort": "Draft"
   },
   "createTask": {
     "title": "New task",
