@@ -329,6 +329,7 @@
       "namePlaceholder": "e.g. P&ID revision 5",
       "projectLabel": "Project",
       "continueHint": "Enter a task name and choose a project to continue.",
+      "personHint": "Choose a person for each required person field to continue.",
       "projectPlaceholder": "Select a project…",
       "projectLoading": "Loading projects…",
       "projectLocked": "This project",
