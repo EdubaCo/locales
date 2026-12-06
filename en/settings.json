@@ -1142,7 +1142,9 @@
       "body": "These settings are managed by a tenant admin. You can view them but not make changes."
     },
     "languageLabel": "Default language",
-    "languageHint": "Members who haven't picked a language of their own see the app in this one."
+    "languageHint": "Members who haven't picked a language of their own see the app in this one.",
+    "uiModeLabel": "Default display mode",
+    "uiModeHint": "Members who haven't picked a mode of their own start in this one."
   },
   "branding": {
     "title": "Branding",
@@ -1240,7 +1242,8 @@
       "latin": "Latin",
       "arabic": "Arabic / Persian",
       "both": "All scripts"
-    }
+    },
+    "modeSub": "Easy shows your work and a home of gadgets. Pro adds workflow design and every setting. Neither mode changes what you may open."
   },
   "appearance": {
     "title": "Default typography",
