@@ -44,7 +44,9 @@
     "platformAdmin": "Platform admin",
     "thirdPartyNotices": "Third-party notices",
     "signOut": "Sign out",
-    "signOutFailed": "Sign out failed — you are still signed in. Please try again."
+    "signOutFailed": "Sign out failed — you are still signed in. Please try again.",
+    "installApp": "Install app",
+    "installAppIos": "To install, tap Share, then Add to Home Screen."
   },
   "errorBoundary": {
     "title": "Something went wrong",
