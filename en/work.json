@@ -213,7 +213,7 @@
     "decision": "Decision",
     "fields": {
       "outcome": "Decision",
-      "comment": "Comment",
+      "comment": "Note for the next step",
       "failureOutcome": "Decision"
     },
     "outcome": {
@@ -225,7 +225,7 @@
       "retry": "Retry",
       "abandon": "Abandon"
     },
-    "comment": "Comment",
+    "comment": "Note for the next step",
     "commentPlaceholder": "Add a note for the next reviewer…",
     "attachment": "Attachment",
     "attachmentUploading": "Uploading…",
@@ -237,7 +237,7 @@
       "invalidNumber": "Enter a valid number.",
       "invalidJson": "Enter valid JSON for “{{field}}”."
     },
-    "submit": "Submit",
+    "submit": "Submit and continue",
     "submitting": "Submitting…",
     "submitError": "Couldn't submit your decision. Please try again.",
     "submitErrorEngine": "This step calls a subflow the engine cannot run yet — contact your workflow admin.",
@@ -331,7 +331,11 @@
       "by": "by {{actor}}, {{date}}",
       "on": "{{date}}",
       "reason": "Reason: {{reason}}"
-    }
+    },
+    "saveDraft": "Save draft",
+    "draftSaved": "Draft saved on this device",
+    "startedOn": "Started {{date}}",
+    "dropZone": "Drop a file here or click to choose (up to {{limit}})"
   },
   "createTask": {
     "title": "New task",
