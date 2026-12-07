@@ -69,7 +69,14 @@
     },
     "team": {
       "name": "My team",
-      "desc": "Each team member’s load and overdue steps."
+      "desc": "Each team member’s load and overdue steps.",
+      "open_one": "{{count, number}} open",
+      "open_other": "{{count, number}} open",
+      "overdue_one": "{{count, number}} overdue",
+      "overdue_other": "{{count, number}} overdue",
+      "onTrack": "On track",
+      "empty": "Nobody reports to you yet.",
+      "all": "All team work"
     },
     "prepared": {
       "name": "Prepared for you",
