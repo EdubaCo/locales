@@ -220,24 +220,28 @@
       "comment": "نظر",
       "resolvedBy": "انجام‌دهنده",
       "attachments": "پیوست‌ها",
-      "checkRef": "کنترل"
+      "checkRef": "کنترل",
+      "returnReason": "دلیل برگرداندن"
     },
     "options": {
       "approved": "تأیید",
       "commented": "نظر",
       "rejected": "رد",
-      "skipped": "صرف‌نظر"
+      "skipped": "صرف‌نظر",
+      "returned": "برگرداندن"
     },
     "errors": {
       "required": "این فیلد الزامی است.",
       "invalidNumber": "یک عدد معتبر وارد کنید.",
-      "invalidJson": "برای «{{field}}» یک JSON معتبر وارد کنید."
+      "invalidJson": "برای «{{field}}» یک JSON معتبر وارد کنید.",
+      "reasonRequired": "بنویسید چرا آن را برمی‌گردانید."
     },
     "attachment": {
       "uploading": "در حال بارگذاری…",
       "error": "فایل بارگذاری نشد. دوباره تلاش کنید.",
       "unavailable": "پیوست فایل در این اجرا ممکن نیست."
-    }
+    },
+    "makerCannotReview": "این کار را خودتان انجام داده‌اید؛ بازبینی‌اش با کس دیگری است."
   },
   "designerTab": {
     "intro": "اجرایی از این گردش‌کار را در بخش بازرسی اجرا باز کنید تا خط زمانی، وضعیت گره‌ها و جزئیات هر گره را ببینید.",

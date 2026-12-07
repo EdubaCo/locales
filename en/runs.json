@@ -220,24 +220,28 @@
       "comment": "Comment",
       "resolvedBy": "Resolved by",
       "attachments": "Attachments",
-      "checkRef": "Check"
+      "checkRef": "Check",
+      "returnReason": "Reason for returning"
     },
     "options": {
       "approved": "Approve",
       "commented": "Comment",
       "rejected": "Reject",
-      "skipped": "Skip"
+      "skipped": "Skip",
+      "returned": "Return"
     },
     "errors": {
       "required": "This field is required.",
       "invalidNumber": "Enter a valid number.",
-      "invalidJson": "Enter valid JSON for “{{field}}”."
+      "invalidJson": "Enter valid JSON for “{{field}}”.",
+      "reasonRequired": "Write why you are returning it."
     },
     "attachment": {
       "uploading": "Uploading…",
       "error": "Couldn't upload that file. Please try again.",
       "unavailable": "File attachments aren't available on this run."
-    }
+    },
+    "makerCannotReview": "You did this work, so someone else has to review it."
   },
   "designerTab": {
     "intro": "Open a run of this workflow in the run inspector to see its timeline, node status, and drill-down.",

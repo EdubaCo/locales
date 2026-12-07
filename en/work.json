@@ -231,7 +231,8 @@
       "rejected": "Rejected",
       "skipped": "Skipped",
       "retry": "Retry",
-      "abandon": "Abandon"
+      "abandon": "Abandon",
+      "returned": "Returned"
     },
     "comment": "Note for the next step",
     "commentPlaceholder": "Add a note for the next reviewer…",
@@ -365,7 +366,10 @@
         "other": "File"
       }
     },
-    "saveDraftShort": "Draft"
+    "saveDraftShort": "Draft",
+    "returnReason": "Reason for returning",
+    "returnReasonRequired": "Write why you are returning it, then submit again.",
+    "makerCannotReview": "You did this work, so someone else has to review it."
   },
   "createTask": {
     "title": "New task",

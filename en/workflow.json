@@ -520,7 +520,9 @@
         "subflowOutputTypeMismatch": "'{{source}}' produces '{{type}}', but interface output '{{port}}' expects '{{expected}}'.",
         "aiProviderUnreachable": "The AI service could not be reached. Try again later.",
         "aiOutputInvalid": "The AI answered with something that is not a usable draft. Try rephrasing your request.",
-        "aiNoDraft": "No draft could be made. Try rephrasing your request."
+        "aiNoDraft": "No draft could be made. Try rephrasing your request.",
+        "reviewMakerNotHumanStep": "Review '{{node}}' says its reviewer must not be whoever did '{{maker}}', but '{{maker}}' is not another human step in this workflow.",
+        "paletteEscalationLadderIgnored": "Step '{{node}}' has an escalation ladder, which only runs when the step is inside a subflow or on a service task. Here a missed deadline only reminds the step's own assignee again."
       }
     },
     "collapse": "Collapse",

@@ -231,7 +231,8 @@
       "rejected": "رد شد",
       "skipped": "صرف‌نظر شد",
       "retry": "تلاش دوباره",
-      "abandon": "رها کردن"
+      "abandon": "رها کردن",
+      "returned": "برگردانده شد"
     },
     "comment": "نظر برای مرحلهٔ بعد",
     "commentPlaceholder": "برای بازبین بعدی یادداشتی بنویسید…",
@@ -365,7 +366,10 @@
         "other": "فایل"
       }
     },
-    "saveDraftShort": "پیش‌نویس"
+    "saveDraftShort": "پیش‌نویس",
+    "returnReason": "دلیل برگرداندن",
+    "returnReasonRequired": "بنویسید چرا آن را برمی‌گردانید و دوباره ثبت کنید.",
+    "makerCannotReview": "این کار را خودتان انجام داده‌اید؛ بازبینی‌اش با کس دیگری است."
   },
   "createTask": {
     "title": "وظیفهٔ جدید",
