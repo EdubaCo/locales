@@ -1,0 +1,28 @@
+{
+  "proposal": {
+    "title": {
+      "create_project": "Ready to create a project",
+      "default": "Ready to make a change"
+    },
+    "action": {
+      "create_project": "Create project",
+      "default": "Confirm"
+    },
+    "fields": {
+      "name": "Name",
+      "customer": "Customer",
+      "projectType": "Project type",
+      "description": "Description",
+      "workflowDefinitionId": "Workflow",
+      "workflowRevisionId": "Workflow version",
+      "revisionSeriesId": "Revision series"
+    },
+    "note": "Nothing changes until you confirm.",
+    "discard": "Discard",
+    "working": "Working…",
+    "confirmed": "Done. The assistant made this change for you.",
+    "discarded": "Discarded. Nothing changed.",
+    "expired": "This proposal expired and nothing changed. Ask the assistant again.",
+    "error": "The change was not made. Ask the assistant again."
+  }
+}
