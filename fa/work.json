@@ -471,6 +471,11 @@
     "claim": "برداشتن",
     "release": "رها کردن"
   },
+  "attachment": {
+    "target": "افزودن به‌صورت",
+    "targetNew": "سند جدید",
+    "targetRevision": "نسخهٔ جدید از «{{name}}»"
+  },
   "memberStatus": {
     "invited": "دعوت‌شده",
     "suspended": "غیرفعال‌شده",

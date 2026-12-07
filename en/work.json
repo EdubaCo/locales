@@ -471,6 +471,11 @@
     "claim": "Claim",
     "release": "Release"
   },
+  "attachment": {
+    "target": "Add as",
+    "targetNew": "New document",
+    "targetRevision": "New revision of {{name}}"
+  },
   "memberStatus": {
     "invited": "Invited",
     "suspended": "Suspended",
