@@ -394,7 +394,8 @@
         "reviewerRole": "Reviewer's role",
         "supervisorRole": "Supervisor's role",
         "checkerRole": "Checker's role",
-        "approverRole": "Approver's role"
+        "approverRole": "Approver's role",
+        "notResolverOf": "Reviewer must not have done (step ids)"
       },
       "workflowName": "Workflow name",
       "translationsHint": "Saved as you type. Everyone sees it right away, without publishing.",
