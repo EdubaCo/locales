@@ -410,6 +410,9 @@
       "notesPlaceholder": "توضیح اضافه‌ای که همراه گردش‌کار فرستاده می‌شود (اختیاری)",
       "personPlaceholder": "یک نفر را انتخاب کنید",
       "personEmpty": "کسی با این نقش در دسترس نیست",
+      "personSearch": "جست‌وجو با نام یا ایمیل…",
+      "personNoMatch": "فردی با این مشخصات پیدا نشد.",
+      "personClear": "پاک کردن",
       "handOffLabel": "تحویل اسناد پروژه به این وظیفه",
       "handOffEmpty": "این پروژه هنوز سندی برای تحویل ندارد.",
       "handOffCount_one": "یک سند انتخاب شد",
@@ -467,6 +470,11 @@
     "reassign": "واگذاری دوبارهٔ مرحله…",
     "claim": "برداشتن",
     "release": "رها کردن"
+  },
+  "attachment": {
+    "target": "افزودن به‌صورت",
+    "targetNew": "سند جدید",
+    "targetRevision": "نسخهٔ جدید از «{{name}}»"
   },
   "memberStatus": {
     "invited": "دعوت‌شده",
