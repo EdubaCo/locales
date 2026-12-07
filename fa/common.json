@@ -25,7 +25,8 @@
     "expandGroup": "باز کردن {{group}}",
     "collapseSidebar": "جمع کردن نوار کناری",
     "expandSidebar": "باز کردن نوار کناری",
-    "home": "خانه"
+    "home": "خانه",
+    "team": "کار تیم"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",

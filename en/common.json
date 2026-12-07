@@ -25,7 +25,8 @@
     "expandGroup": "Expand {{group}}",
     "collapseSidebar": "Collapse sidebar",
     "expandSidebar": "Expand sidebar",
-    "home": "Home"
+    "home": "Home",
+    "team": "Team work"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

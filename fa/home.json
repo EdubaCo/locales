@@ -69,7 +69,14 @@
     },
     "team": {
       "name": "تیم من",
-      "desc": "بار کاری و کارهای با تأخیر هر عضو تیم."
+      "desc": "بار کاری و کارهای با تأخیر هر عضو تیم.",
+      "open_one": "{{count, number}} کار باز",
+      "open_other": "{{count, number}} کار باز",
+      "overdue_one": "{{count, number}} با تأخیر",
+      "overdue_other": "{{count, number}} با تأخیر",
+      "onTrack": "طبق برنامه",
+      "empty": "هنوز کسی زیر نظر شما نیست.",
+      "all": "همهٔ کارهای تیم"
     },
     "prepared": {
       "name": "برایتان آماده شد",

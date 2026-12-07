@@ -87,7 +87,9 @@
       "resend": "Resend invite",
       "reactivate": "Reactivate",
       "deactivate": "Deactivate",
-      "erase": "Erase user (GDPR)"
+      "erase": "Erase user (GDPR)",
+      "setPassword": "Set password",
+      "revokeInvite": "Revoke invite"
     },
     "invite": {
       "title": "Invite member",
@@ -133,6 +135,26 @@
       "cancel": "Cancel",
       "confirm": "Deactivate"
     },
+    "setPassword": {
+      "title": "Set a password for {{name}}",
+      "body": "Choose a password for this member. They are signed out everywhere and use it the next time they sign in.",
+      "passwordLabel": "New password",
+      "passwordPlaceholder": "At least {{min}} characters",
+      "passwordTooShort": "Use at least {{min}} characters.",
+      "cancel": "Cancel",
+      "confirm": "Set password",
+      "error": {
+        "passwordPolicy": "This password does not meet your workspace's password rules.",
+        "notActive": "Only an active member can have a password set.",
+        "generic": "The password was not set. Please try again."
+      }
+    },
+    "revokeInvite": {
+      "title": "Revoke the invite for {{name}}?",
+      "body": "The invite link stops working and {{email}} is removed from the member list. You can invite the same address again afterwards.",
+      "cancel": "Cancel",
+      "confirm": "Revoke invite"
+    },
     "erase": {
       "title": "Permanently erase {{name}}?",
       "body": "This permanently deletes their name, email address and login credentials to fulfil a GDPR right-to-erasure request. Unlike deactivating, this cannot be undone.",
@@ -161,7 +183,8 @@
       "actions": {
         "disable": "Disable",
         "enable": "Enable",
-        "retire": "Retire"
+        "retire": "Retire",
+        "tokens": "API tokens"
       },
       "create": {
         "title": "Add machine user",
@@ -183,7 +206,69 @@
         "disabled": "{{name}} was disabled.",
         "enabled": "{{name}} was enabled.",
         "retired": "{{name}} was retired."
-      }
+      },
+      "tokens": {
+        "title": "API tokens for {{name}}",
+        "subtitle": "An agent or script uses a token to call the Eduba API as this machine user, with its roles. Only the workspace administrator manages tokens.",
+        "empty": "No tokens yet.",
+        "table": {
+          "name": "Name",
+          "token": "Token",
+          "scope": "Access",
+          "lastUsed": "Last used",
+          "expires": "Expires",
+          "status": "Status"
+        },
+        "neverUsed": "Never",
+        "scope": {
+          "read": "Read only",
+          "read_write": "Read and write"
+        },
+        "status": {
+          "active": "Active",
+          "expired": "Expired",
+          "revoked": "Revoked"
+        },
+        "rotate": "Rotate",
+        "revoke": "Revoke",
+        "close": "Close",
+        "create": {
+          "title": "New token",
+          "nameLabel": "Name",
+          "namePlaceholder": "Nightly export",
+          "nameRequired": "Enter a name.",
+          "scopeLabel": "Access",
+          "expiryLabel": "Expires after",
+          "expiryDays_one": "{{count}} day",
+          "expiryDays_other": "{{count}} days",
+          "submit": "Create token"
+        },
+        "secret": {
+          "title": "Copy the token now",
+          "body": "This is the only time you can see it. Store it where the agent can read it; if you lose it, rotate the token.",
+          "label": "Token",
+          "copy": "Copy",
+          "copied": "Copied to the clipboard.",
+          "copyError": "The token was not copied. Select it and copy it by hand.",
+          "done": "Done"
+        },
+        "rotateConfirm": {
+          "title": "Rotate {{name}}?",
+          "body": "A new token replaces this one. The old token keeps working for one more hour, so you can move the agent to the new one.",
+          "confirm": "Rotate"
+        },
+        "revokeConfirm": {
+          "title": "Revoke {{name}}?",
+          "body": "The token stops working at once. Any agent that uses it gets an error.",
+          "confirm": "Revoke"
+        },
+        "toast": {
+          "created": "Token {{name}} was created.",
+          "rotated": "Token {{name}} was rotated.",
+          "revoked": "Token {{name}} was revoked."
+        }
+      },
+      "adminRoleRefused": "A machine user cannot hold tenant_admin. Pick other roles."
     },
     "bulkImport": {
       "title": "Bulk import members",
@@ -268,7 +353,10 @@
       "bulkImported_one": "Imported {{count}} member.",
       "bulkImported_other": "Imported {{count}} members.",
       "error": "Something went wrong. Please try again.",
-      "lastAdminGuard": "Can't complete this change — it would leave nobody able to manage users. Assign another member the ability to manage users first."
+      "lastAdminGuard": "Can't complete this change — it would leave nobody able to manage users. Assign another member the ability to manage users first.",
+      "passwordSet": "Password set for {{name}}. They were signed out everywhere.",
+      "inviteRevoked": "Invite for {{email}} revoked.",
+      "inviteInUse": "The invite was not revoked: this member is still in a group or unit, or has work assigned. Remove them from those first, or erase the user."
     }
   },
   "groups": {
@@ -349,7 +437,8 @@
       "addChild": "Add sub-unit",
       "edit": "Rename / move",
       "members": "Manage members",
-      "delete": "Delete unit"
+      "delete": "Delete unit",
+      "head": "Set head"
     },
     "unit": {
       "createRootTitle": "Add root unit",
@@ -391,7 +480,18 @@
       "deleted": "Unit “{{name}}” deleted.",
       "membersSaved": "Members of “{{name}}” updated.",
       "hasChildren": "Move or delete its sub-units first.",
-      "error": "Something went wrong. Please try again."
+      "error": "Something went wrong. Please try again.",
+      "headSaved": "Head of “{{name}}” updated.",
+      "headNotEligible": "Only an active member can head a unit."
+    },
+    "headName": "Head: {{name}}",
+    "head": {
+      "title": "Head of {{name}}",
+      "body": "The head can open the work of everyone in this unit and the units under it. They can read it but not change it.",
+      "label": "Head",
+      "none": "No head",
+      "cancel": "Cancel",
+      "save": "Save"
     }
   },
   "delegations": {
@@ -878,6 +978,14 @@
         "anthropic": "Anthropic",
         "openai": "OpenAI"
       }
+    },
+    "mcp": {
+      "title": "MCP server for agents",
+      "hint": "Lets AI agents and tools work in this workspace over MCP, as a machine user with its API token. They can do only what the machine user's roles allow.",
+      "enterpriseOnly": "Available on the Enterprise plan.",
+      "enabled": "MCP server switched on.",
+      "disabled": "MCP server switched off.",
+      "error": "Couldn't change the MCP server. Please try again."
     }
   },
   "storage": {
