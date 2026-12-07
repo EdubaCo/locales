@@ -1241,7 +1241,7 @@
           "revoked": "لغوشده"
         },
         "rotate": "تعویض",
-        "revoke": "لغو",
+        "revoke": "لغو توکن",
         "close": "بستن",
         "create": {
           "title": "توکن جدید",
