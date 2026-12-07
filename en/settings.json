@@ -349,7 +349,8 @@
       "addChild": "Add sub-unit",
       "edit": "Rename / move",
       "members": "Manage members",
-      "delete": "Delete unit"
+      "delete": "Delete unit",
+      "head": "Set head"
     },
     "unit": {
       "createRootTitle": "Add root unit",
@@ -391,7 +392,18 @@
       "deleted": "Unit “{{name}}” deleted.",
       "membersSaved": "Members of “{{name}}” updated.",
       "hasChildren": "Move or delete its sub-units first.",
-      "error": "Something went wrong. Please try again."
+      "error": "Something went wrong. Please try again.",
+      "headSaved": "Head of “{{name}}” updated.",
+      "headNotEligible": "Only an active member can head a unit."
+    },
+    "headName": "Head: {{name}}",
+    "head": {
+      "title": "Head of {{name}}",
+      "body": "The head can open the work of everyone in this unit and the units under it. They can read it but not change it.",
+      "label": "Head",
+      "none": "No head",
+      "cancel": "Cancel",
+      "save": "Save"
     }
   },
   "delegations": {
