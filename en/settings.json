@@ -87,7 +87,9 @@
       "resend": "Resend invite",
       "reactivate": "Reactivate",
       "deactivate": "Deactivate",
-      "erase": "Erase user (GDPR)"
+      "erase": "Erase user (GDPR)",
+      "setPassword": "Set password",
+      "revokeInvite": "Revoke invite"
     },
     "invite": {
       "title": "Invite member",
@@ -132,6 +134,26 @@
       "sessionsNote": "All of their active sessions will be signed out right away.",
       "cancel": "Cancel",
       "confirm": "Deactivate"
+    },
+    "setPassword": {
+      "title": "Set a password for {{name}}",
+      "body": "Choose a password for this member. They are signed out everywhere and use it the next time they sign in.",
+      "passwordLabel": "New password",
+      "passwordPlaceholder": "At least {{min}} characters",
+      "passwordTooShort": "Use at least {{min}} characters.",
+      "cancel": "Cancel",
+      "confirm": "Set password",
+      "error": {
+        "passwordPolicy": "This password does not meet your workspace's password rules.",
+        "notActive": "Only an active member can have a password set.",
+        "generic": "The password was not set. Please try again."
+      }
+    },
+    "revokeInvite": {
+      "title": "Revoke the invite for {{name}}?",
+      "body": "The invite link stops working and {{email}} is removed from the member list. You can invite the same address again afterwards.",
+      "cancel": "Cancel",
+      "confirm": "Revoke invite"
     },
     "erase": {
       "title": "Permanently erase {{name}}?",
@@ -268,7 +290,10 @@
       "bulkImported_one": "Imported {{count}} member.",
       "bulkImported_other": "Imported {{count}} members.",
       "error": "Something went wrong. Please try again.",
-      "lastAdminGuard": "Can't complete this change — it would leave nobody able to manage users. Assign another member the ability to manage users first."
+      "lastAdminGuard": "Can't complete this change — it would leave nobody able to manage users. Assign another member the ability to manage users first.",
+      "passwordSet": "Password set for {{name}}. They were signed out everywhere.",
+      "inviteRevoked": "Invite for {{email}} revoked.",
+      "inviteInUse": "The invite was not revoked: this member is still in a group or unit, or has work assigned. Remove them from those first, or erase the user."
     }
   },
   "groups": {
