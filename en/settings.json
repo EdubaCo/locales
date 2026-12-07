@@ -267,7 +267,8 @@
           "rotated": "Token {{name}} was rotated.",
           "revoked": "Token {{name}} was revoked."
         }
-      }
+      },
+      "adminRoleRefused": "A machine user cannot hold tenant_admin. Pick other roles."
     },
     "bulkImport": {
       "title": "Bulk import members",
