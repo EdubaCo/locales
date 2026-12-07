@@ -978,6 +978,14 @@
         "anthropic": "Anthropic",
         "openai": "OpenAI"
       }
+    },
+    "mcp": {
+      "title": "MCP server for agents",
+      "hint": "Lets AI agents and tools work in this workspace over MCP, as a machine user with its API token. They can do only what the machine user's roles allow.",
+      "enterpriseOnly": "Available on the Enterprise plan.",
+      "enabled": "MCP server switched on.",
+      "disabled": "MCP server switched off.",
+      "error": "Couldn't change the MCP server. Please try again."
     }
   },
   "storage": {
