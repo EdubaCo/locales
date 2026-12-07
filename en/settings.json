@@ -183,7 +183,8 @@
       "actions": {
         "disable": "Disable",
         "enable": "Enable",
-        "retire": "Retire"
+        "retire": "Retire",
+        "tokens": "API tokens"
       },
       "create": {
         "title": "Add machine user",
@@ -205,6 +206,67 @@
         "disabled": "{{name}} was disabled.",
         "enabled": "{{name}} was enabled.",
         "retired": "{{name}} was retired."
+      },
+      "tokens": {
+        "title": "API tokens for {{name}}",
+        "subtitle": "An agent or script uses a token to call the Eduba API as this machine user, with its roles. Only the workspace administrator manages tokens.",
+        "empty": "No tokens yet.",
+        "table": {
+          "name": "Name",
+          "token": "Token",
+          "scope": "Access",
+          "lastUsed": "Last used",
+          "expires": "Expires",
+          "status": "Status"
+        },
+        "neverUsed": "Never",
+        "scope": {
+          "read": "Read only",
+          "read_write": "Read and write"
+        },
+        "status": {
+          "active": "Active",
+          "expired": "Expired",
+          "revoked": "Revoked"
+        },
+        "rotate": "Rotate",
+        "revoke": "Revoke",
+        "close": "Close",
+        "create": {
+          "title": "New token",
+          "nameLabel": "Name",
+          "namePlaceholder": "Nightly export",
+          "nameRequired": "Enter a name.",
+          "scopeLabel": "Access",
+          "expiryLabel": "Expires after",
+          "expiryDays_one": "{{count}} day",
+          "expiryDays_other": "{{count}} days",
+          "submit": "Create token"
+        },
+        "secret": {
+          "title": "Copy the token now",
+          "body": "This is the only time you can see it. Store it where the agent can read it; if you lose it, rotate the token.",
+          "label": "Token",
+          "copy": "Copy",
+          "copied": "Copied to the clipboard.",
+          "copyError": "The token was not copied. Select it and copy it by hand.",
+          "done": "Done"
+        },
+        "rotateConfirm": {
+          "title": "Rotate {{name}}?",
+          "body": "A new token replaces this one. The old token keeps working for one more hour, so you can move the agent to the new one.",
+          "confirm": "Rotate"
+        },
+        "revokeConfirm": {
+          "title": "Revoke {{name}}?",
+          "body": "The token stops working at once. Any agent that uses it gets an error.",
+          "confirm": "Revoke"
+        },
+        "toast": {
+          "created": "Token {{name}} was created.",
+          "rotated": "Token {{name}} was rotated.",
+          "revoked": "Token {{name}} was revoked."
+        }
       }
     },
     "bulkImport": {
