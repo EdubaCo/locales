@@ -103,6 +103,8 @@
     "empty": "No events yet.",
     "emptyFiltered": "No events for the selected node.",
     "noPayload": "This event carries no payload.",
+    "linkedTask": "Linked task: <task>{{name}}</task>",
+    "linkedTaskHidden": "Linked task: a task you cannot open",
     "loadMore": "Load more",
     "events": {
       "run": {
