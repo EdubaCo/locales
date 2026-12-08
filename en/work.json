@@ -190,7 +190,8 @@
         "task.reopened": "reopened this task",
         "task.staffingChanged": "changed who does a step",
         "round.started": "started a new round",
-        "standards.runFlagged": "flagged a standards update"
+        "standards.runFlagged": "flagged a standards update",
+        "task.linked": "started a linked task"
       }
     },
     "copyLink": "Copy link",
