@@ -465,16 +465,20 @@
       "forbidden": "You don't have permission to assign this task that way.",
       "assigneeNotActive": "One of the people you picked isn't active, so they can't take this task. Pick someone else.",
       "validation": "Please check the highlighted fields.",
-      "generic": "Couldn't create the task. Please try again."
+      "generic": "Couldn't create the task. Please try again.",
+      "linkTargetNotListed": "This task's workflow no longer lets you start that workflow from here. Pick another one."
     },
-    "success": "Task created — {{name}}"
+    "success": "Task created — {{name}}",
+    "linkedTitle": "Start a linked task",
+    "linkedSubtitle": "Pick one of the workflows this task's workflow allows, then set the details. The new task stays linked to this one."
   },
   "actions": {
     "menu": "Actions",
     "assign": "Assign…",
     "reassign": "Reassign step…",
     "claim": "Claim",
-    "release": "Release"
+    "release": "Release",
+    "startLinkedTask": "Start linked task…"
   },
   "attachment": {
     "target": "Add as",
