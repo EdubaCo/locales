@@ -216,6 +216,14 @@
         "generic": "کار وقتی از این مسیر می‌رود که شرط درست باشد؛ مثلاً بعد از مرحلهٔ بررسی: <v>outcome = \"approved\"</v>.",
         "complete": "برای درج، نام مرحله یا فیلد را تایپ کنید."
       },
+      "conditionCheck": {
+          "ok": "معتبر است",
+          "conditionUnknownField": "مرحلهٔ «<v>{{step}}</v>» فیلدی به نام <v>{{field}}</v> ندارد.",
+          "conditionNotBoolean": "این شرط هیچ‌وقت درست یا نادرست نمی‌شود. برای مقایسه فقط یک = بنویسید و هر فیلد را با مقداری از نوع خودش مقایسه کنید.",
+          "conditionUnknownName": "هیچ مرحله‌ای <v>{{name}}</v> را تعیین نمی‌کند. املای آن را بررسی کنید.",
+          "conditionNotUpstream": "<v>{{name}}</v> از مرحلهٔ «<v>{{step}}</v>» می‌آید که پیش از این گیت اجرا نمی‌شود.",
+          "conditionValueNotAllowed": "<v>{{name}}</v> هیچ‌وقت <v>{{value}}</v> نمی‌شود. مقدارهای ممکن: <v>{{values}}</v>."
+      },
       "mappings": "نگاشت‌ها (FEEL)",
       "mappingDirection": "جهت",
       "mappingIn": "ورودی",
@@ -475,6 +483,12 @@
       "errorsBadge": "{{count}} خطا",
       "warningsBadge": "{{count}} هشدار",
       "message": {
+        "conditionUnknownField": "شرط، «{{field}}» را می‌خواند که مرحلهٔ «{{step}}» چنین فیلدی ندارد.",
+        "conditionNotBoolean": "این شرط هیچ‌وقت درست یا نادرست نمی‌شود. برای مقایسه فقط یک = بنویسید و هر فیلد را با مقداری از نوع خودش مقایسه کنید.",
+        "conditionUnknownName": "شرط، «{{name}}» را می‌خواند که هیچ مرحله‌ای آن را تعیین نمی‌کند.",
+        "conditionNotUpstream": "شرط، «{{name}}» را از مرحلهٔ «{{step}}» می‌خواند که پیش از این گیت اجرا نمی‌شود.",
+        "conditionValueNotAllowed": "«{{name}}» با «{{value}}» مقایسه شده، اما فقط این مقدارها را می‌گیرد: {{values}}.",
+        "gatewayNoDefault": "گیت «{{gateway}}» مسیر پیش‌فرض ندارد: اگر هیچ شرطی برقرار نشود، اجرا متوقف می‌شود. یکی از مسیرها را پیش‌فرض کنید.",
         "requiredPortUnwired": "مرحلهٔ «{{node}}» ({{block}}) درگاه ورودی الزامی ({{ports}}) دارد که هیچ اتصالی به آن نرسیده است.",
         "invalidFeelCondition": "شرط FEEL معتبر نیست: {{error}}",
         "feelConditionOffGateway": "روی مسیر خروجی از «{{source}}» شرط FEEL گذاشته شده، اما این عنصر گیت انحصاری یا فراگیر نیست. شرط FEEL پیش از گیت ارزیابی می‌شود؛ پس شرط شاخه‌ها را روی مسیرهای خروجی گیت بنویسید (ADR-0049).",
