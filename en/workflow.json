@@ -216,6 +216,10 @@
         "generic": "Work takes this path when the condition is true, for example <v>outcome = \"approved\"</v> after a review step.",
         "complete": "Type a step or field name to insert it."
       },
+      "otherwise": {
+          "label": "Otherwise (default path)",
+          "hint": "Work takes this path when no other condition at this gate is true."
+      },
       "conditionCheck": {
           "ok": "Valid",
           "conditionUnknownField": "Step “<v>{{step}}</v>” has no field <v>{{field}}</v>.",
