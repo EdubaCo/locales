@@ -190,7 +190,8 @@
         "task.reopened": "این وظیفه را دوباره باز کرد",
         "task.staffingChanged": "مسئول یک مرحله را عوض کرد",
         "round.started": "دور جدیدی را شروع کرد",
-        "standards.runFlagged": "نسخهٔ جدید یک استاندارد مرتبط را علامت زد"
+        "standards.runFlagged": "نسخهٔ جدید یک استاندارد مرتبط را علامت زد",
+        "task.linked": "یک وظیفهٔ مرتبط را شروع کرد"
       }
     },
     "copyLink": "کپی لینک",
