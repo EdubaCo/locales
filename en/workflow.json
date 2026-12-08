@@ -422,6 +422,12 @@
           "up": "Escalate",
           "dot": "Dot"
         }
+      },
+      "linkTargets": {
+        "heading": "Linked tasks",
+        "hint": "People working on a task of this workflow can start a linked task on the workflows you tick.",
+        "empty": "There are no other published workflows yet.",
+        "unknown": "A workflow that is no longer published"
       }
     },
     "validation": {
@@ -528,7 +534,11 @@
         "linkedTaskPublisherCannotCreate": "Step '{{node}}' starts a linked task. Only someone who may create tasks can publish this workflow.",
         "linkedTaskTargetSelf": "Step '{{node}}' starts a task on this same workflow. Pick another workflow.",
         "linkedTaskTargetNotFound": "The workflow step '{{node}}' starts was not found. Pick another workflow.",
-        "linkedTaskTargetNotPublished": "The workflow step '{{node}}' starts is not published. Publish it first, or pick another workflow."
+        "linkedTaskTargetNotPublished": "The workflow step '{{node}}' starts is not published. Publish it first, or pick another workflow.",
+        "linkTargetsPublisherCannotCreate": "People may start linked tasks from this workflow. Only someone who may create tasks can publish it.",
+        "linkTargetsSelf": "The linked-task list names this same workflow. Untick it.",
+        "linkTargetsNotFound": "The linked-task list names a workflow that was not found ({{target}}). Untick it.",
+        "linkTargetsNotPublished": "The linked-task list names a workflow that is not published ({{target}}). Publish it first, or untick it."
       }
     },
     "collapse": "Collapse",
