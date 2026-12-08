@@ -721,7 +721,14 @@
       "none": "بدون مدیر",
       "cancel": "انصراف",
       "save": "ذخیره"
-    }
+    },
+    "expandAll": "باز کردن همه",
+    "collapseAll": "بستن همه",
+    "expandUnit": "نمایش واحدهای زیرمجموعهٔ {{name}}",
+    "collapseUnit": "پنهان کردن واحدهای زیرمجموعهٔ {{name}}",
+    "moreMembers": "{{count}} نفر دیگر",
+    "membersListTitle": "اعضای {{name}}",
+    "close": "بستن"
   },
   "delegations": {
     "title": "تفویض‌ها",

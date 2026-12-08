@@ -483,7 +483,8 @@
   "memberStatus": {
     "invited": "Invited",
     "suspended": "Suspended",
-    "retired": "Retired"
+    "retired": "Retired",
+    "unavailable": "Inactive"
   },
   "assign": {
     "title": "Assign task",

@@ -492,7 +492,14 @@
       "none": "No head",
       "cancel": "Cancel",
       "save": "Save"
-    }
+    },
+    "expandAll": "Expand all",
+    "collapseAll": "Collapse all",
+    "expandUnit": "Show the units under {{name}}",
+    "collapseUnit": "Hide the units under {{name}}",
+    "moreMembers": "+{{count}} more",
+    "membersListTitle": "Members of {{name}}",
+    "close": "Close"
   },
   "delegations": {
     "title": "Delegations",

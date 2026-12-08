@@ -483,7 +483,8 @@
   "memberStatus": {
     "invited": "دعوت‌شده",
     "suspended": "غیرفعال‌شده",
-    "retired": "از رده خارج"
+    "retired": "از رده خارج",
+    "unavailable": "غیرفعال"
   },
   "assign": {
     "title": "واگذاری وظیفه",
