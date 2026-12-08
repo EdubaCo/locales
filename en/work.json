@@ -190,7 +190,8 @@
         "task.reopened": "reopened this task",
         "task.staffingChanged": "changed who does a step",
         "round.started": "started a new round",
-        "standards.runFlagged": "flagged a standards update"
+        "standards.runFlagged": "flagged a standards update",
+        "task.linked": "started a linked task"
       }
     },
     "copyLink": "Copy link",
@@ -200,6 +201,14 @@
     "readOnlyNotAssigned": "You're not the assignee for this step — you can view and comment, but not submit.",
     "someoneElse": "someone else",
     "personPlaceholder": "Choose a person",
+    "linkedWork": {
+      "title": "Linked work",
+      "startedFrom": "Started from <task>{{name}}</task>",
+      "startedFromHidden": "Started from a task you cannot open",
+      "linkedHint": "Tasks started from this one",
+      "byStep": "Started by the step <name>{{step}}</name>",
+      "byPerson": "Started by <name>{{person}}</name>"
+    },
     "people": {
       "title": "People",
       "hint": "These people do the steps that name them. Changing one moves the steps that are still open.",
@@ -398,6 +407,7 @@
       "namePlaceholder": "e.g. P&ID revision 5",
       "projectLabel": "Project",
       "continueHint": "Enter a task name and choose a project to continue.",
+      "linkedContinueHint": "Enter a task name to continue.",
       "personHint": "Choose a person for each required person field to continue.",
       "projectPlaceholder": "Select a project…",
       "projectLoading": "Loading projects…",
@@ -464,16 +474,20 @@
       "forbidden": "You don't have permission to assign this task that way.",
       "assigneeNotActive": "One of the people you picked isn't active, so they can't take this task. Pick someone else.",
       "validation": "Please check the highlighted fields.",
-      "generic": "Couldn't create the task. Please try again."
+      "generic": "Couldn't create the task. Please try again.",
+      "linkTargetNotListed": "This task's workflow no longer lets you start that workflow from here. Pick another one."
     },
-    "success": "Task created — {{name}}"
+    "success": "Task created — {{name}}",
+    "linkedTitle": "Start a linked task",
+    "linkedSubtitle": "Pick one of the workflows this task's workflow allows, then set the details. The new task stays linked to this one."
   },
   "actions": {
     "menu": "Actions",
     "assign": "Assign…",
     "reassign": "Reassign step…",
     "claim": "Claim",
-    "release": "Release"
+    "release": "Release",
+    "startLinkedTask": "Start linked task…"
   },
   "attachment": {
     "target": "Add as",
