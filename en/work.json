@@ -201,6 +201,14 @@
     "readOnlyNotAssigned": "You're not the assignee for this step — you can view and comment, but not submit.",
     "someoneElse": "someone else",
     "personPlaceholder": "Choose a person",
+    "linkedWork": {
+      "title": "Linked work",
+      "startedFrom": "Started from <task>{{name}}</task>",
+      "startedFromHidden": "Started from a task you cannot open",
+      "linkedHint": "Tasks started from this one",
+      "byStep": "Started by the step <name>{{step}}</name>",
+      "byPerson": "Started by <name>{{person}}</name>"
+    },
     "people": {
       "title": "People",
       "hint": "These people do the steps that name them. Changing one moves the steps that are still open.",
