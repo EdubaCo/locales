@@ -191,7 +191,13 @@
         "task.staffingChanged": "changed who does a step",
         "round.started": "started a new round",
         "standards.runFlagged": "flagged a standards update",
-        "task.linked": "started a linked task"
+        "task.linked": "started a linked task",
+        "task.claimed": "claimed",
+        "task.released": "released",
+        "task.releasedForced": "took back",
+        "task.reassigned": "reassigned",
+        "task.assignmentChanged": "changed who is assigned to this task",
+        "task.bulkAssignmentChanged": "changed who is assigned to this task in a bulk assign"
       }
     },
     "copyLink": "Copy link",
@@ -487,6 +493,7 @@
     "reassign": "Reassign step…",
     "claim": "Claim",
     "release": "Release",
+    "forceRelease": "Take back step…",
     "startLinkedTask": "Start linked task…"
   },
   "attachment": {
@@ -542,7 +549,8 @@
     "sameRole": "same role",
     "policyOverride": "requires policy override",
     "reasonLabel": "Reason",
-    "reasonHint": "Visible in the audit log",
+    "reasonHint": "Shown on the task's Activity tab and in the audit log",
+    "reasonRequired": "Required. Shown on the task's Activity tab",
     "reasonPlaceholder": "e.g. Original assignee is out of office until next week.",
     "noCandidates": "No other active users are available to take this step.",
     "noStep": "There's no step waiting on this task to reassign.",
@@ -556,6 +564,12 @@
   "claim": {
     "error": "Couldn't claim this step. Please try again.",
     "success": "Step claimed — it's yours now."
+  },
+  "forceRelease": {
+    "title": "Take back step",
+    "body": "{{holder}} has claimed {{step}}. Taking it back returns the step to its pool, so another member can claim it.",
+    "submit": "Take back",
+    "error": "The step was not taken back. Try again."
   },
   "release": {
     "error": "Couldn't release this step. Please try again.",
