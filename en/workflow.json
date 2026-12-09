@@ -235,6 +235,41 @@
           "taken": "“{{by}}” already uses this name."
         }
       },
+      "builder": {
+        "field": "Field",
+        "operator": "Comparison",
+        "value": "Value",
+        "chooseField": "Choose a field",
+        "chooseValue": "Choose a value",
+        "valuePlaceholder": "Type a value",
+        "numberPlaceholder": "Type a number",
+        "listPlaceholder": "Values, separated by commas",
+        "addRow": "Add a condition",
+        "addGroup": "Add a group",
+        "removeRow": "Remove this condition",
+        "matchLabel": "Work takes this path when",
+        "matchAll": "all of these are true",
+        "matchAny": "any one of these is true",
+        "advanced": "Advanced (FEEL text)",
+        "rows": "Back to rows",
+        "tooComplex": "This condition is more than rows can show, so it stays as written. You can still edit the text.",
+        "unknownField": "{{name}} (unknown field)",
+        "empty": "No conditions yet.",
+        "joinAll": "and",
+        "joinAny": "or",
+        "op": {
+          "eq": "is",
+          "ne": "is not",
+          "lt": "is less than",
+          "le": "is at most",
+          "gt": "is more than",
+          "ge": "is at least",
+          "in": "is one of",
+          "notIn": "is none of",
+          "isTrue": "is ticked",
+          "isFalse": "is not ticked"
+        }
+      },
       "conditionCheck": {
           "ok": "Valid",
           "conditionUnknownField": "Step “<v>{{step}}</v>” has no field <v>{{field}}</v>.",
