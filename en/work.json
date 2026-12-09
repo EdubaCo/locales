@@ -191,7 +191,12 @@
         "task.staffingChanged": "changed who does a step",
         "round.started": "started a new round",
         "standards.runFlagged": "flagged a standards update",
-        "task.linked": "started a linked task"
+        "task.linked": "started a linked task",
+        "task.claimed": "claimed",
+        "task.released": "released",
+        "task.reassigned": "reassigned",
+        "task.assignmentChanged": "changed who is assigned to this task",
+        "task.bulkAssignmentChanged": "changed who is assigned to this task in a bulk assign"
       }
     },
     "copyLink": "Copy link",

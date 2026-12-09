@@ -142,7 +142,12 @@
         "reopened": "Task reopened",
         "staffingChanged": "Person changed",
         "fieldChanged": "Task details changed",
-        "linked": "Linked task started"
+        "linked": "Linked task started",
+        "claimed": "Step claimed",
+        "released": "Step released",
+        "reassigned": "Step reassigned",
+        "assignmentChanged": "Assignment changed",
+        "bulkAssignmentChanged": "Assignment changed in bulk"
       },
       "round": {
         "started": "Round started"

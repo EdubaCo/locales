@@ -191,7 +191,12 @@
         "task.staffingChanged": "مسئول یک مرحله را عوض کرد",
         "round.started": "دور جدیدی را شروع کرد",
         "standards.runFlagged": "نسخهٔ جدید یک استاندارد مرتبط را علامت زد",
-        "task.linked": "یک وظیفهٔ مرتبط را شروع کرد"
+        "task.linked": "یک وظیفهٔ مرتبط را شروع کرد",
+        "task.claimed": "برداشت",
+        "task.released": "رها کرد",
+        "task.reassigned": "دوباره واگذار کرد",
+        "task.assignmentChanged": "افراد این وظیفه را عوض کرد",
+        "task.bulkAssignmentChanged": "افراد این وظیفه را در واگذاری گروهی عوض کرد"
       }
     },
     "copyLink": "کپی لینک",

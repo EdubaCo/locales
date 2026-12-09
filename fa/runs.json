@@ -142,7 +142,12 @@
         "reopened": "وظیفه دوباره باز شد",
         "staffingChanged": "فرد عوض شد",
         "fieldChanged": "جزئیات وظیفه تغییر کرد",
-        "linked": "وظیفهٔ مرتبط شروع شد"
+        "linked": "وظیفهٔ مرتبط شروع شد",
+        "claimed": "مرحله برداشته شد",
+        "released": "مرحله رها شد",
+        "reassigned": "مرحله دوباره واگذار شد",
+        "assignmentChanged": "واگذاری عوض شد",
+        "bulkAssignmentChanged": "واگذاری گروهی عوض شد"
       },
       "round": {
         "started": "دور جدید شروع شد"
