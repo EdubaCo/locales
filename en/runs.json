@@ -41,6 +41,7 @@
     "notified": "An administrator has been notified."
   },
   "nodeFailure": {
+    "noConditionMatched": "No path after this gate matched what was entered, and there is no default path, so the run stopped. An administrator has been notified.",
     "short": "Could not run",
     "cause": "This step could not run. An administrator has been notified and will look into it.",
     "referenceLabel": "Reference",

@@ -213,7 +213,20 @@
       "conditionHint": {
         "values": "Work takes this path when the condition is true. The step before the gateway sets <v>{{variable}}</v> to one of <v>{{values}}</v>.",
         "variable": "Work takes this path when the condition is true. The step before the gateway sets <v>{{variable}}</v>.",
-        "generic": "Work takes this path when the condition is true, for example <v>outcome = \"approved\"</v> after a review step."
+        "generic": "Work takes this path when the condition is true, for example <v>outcome = \"approved\"</v> after a review step.",
+        "complete": "Type a step or field name to insert it."
+      },
+      "otherwise": {
+          "label": "Otherwise (default path)",
+          "hint": "Work takes this path when no other condition at this gate is true."
+      },
+      "conditionCheck": {
+          "ok": "Valid",
+          "conditionUnknownField": "Step “<v>{{step}}</v>” has no field <v>{{field}}</v>.",
+          "conditionNotBoolean": "This condition is never true or false. Compare with a single =, and each field with a value of its type.",
+          "conditionUnknownName": "No step is known to set <v>{{name}}</v>. Check the spelling.",
+          "conditionNotUpstream": "<v>{{name}}</v> comes from step “<v>{{step}}</v>”, which does not run before this gate.",
+          "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>."
       },
       "mappings": "Mappings (FEEL)",
       "mappingDirection": "Direction",
@@ -474,6 +487,12 @@
       "errorsBadge": "{{count}} error(s)",
       "warningsBadge": "{{count}} warning(s)",
       "message": {
+        "conditionUnknownField": "The condition reads '{{field}}', which step '{{step}}' does not have.",
+        "conditionNotBoolean": "The condition is never true or false. Compare with a single =, and each field with a value of its type.",
+        "conditionUnknownName": "The condition reads '{{name}}', which no step is known to set.",
+        "conditionNotUpstream": "The condition reads '{{name}}' from step '{{step}}', which does not run before this gate.",
+        "conditionValueNotAllowed": "'{{name}}' is compared with '{{value}}', but it can only be: {{values}}.",
+        "gatewayNoDefault": "Gateway '{{gateway}}' has no default path: if no condition matches, the run stops. Make one path the default.",
         "requiredPortUnwired": "Step '{{node}}' ({{block}}) has a required input port ({{ports}}) with no incoming connection.",
         "invalidFeelCondition": "Invalid FEEL condition: {{error}}",
         "feelConditionOffGateway": "A FEEL condition sits on a flow leaving '{{source}}', which is not an exclusive or inclusive gateway. A FEEL condition is evaluated before its gateway, so put branch conditions on the gateway's outgoing flows (ADR-0049).",
