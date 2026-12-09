@@ -194,6 +194,7 @@
         "task.linked": "started a linked task",
         "task.claimed": "claimed",
         "task.released": "released",
+        "task.releasedForced": "took back",
         "task.reassigned": "reassigned",
         "task.assignmentChanged": "changed who is assigned to this task",
         "task.bulkAssignmentChanged": "changed who is assigned to this task in a bulk assign"

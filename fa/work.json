@@ -194,6 +194,7 @@
         "task.linked": "یک وظیفهٔ مرتبط را شروع کرد",
         "task.claimed": "برداشت",
         "task.released": "رها کرد",
+        "task.releasedForced": "پس گرفت",
         "task.reassigned": "دوباره واگذار کرد",
         "task.assignmentChanged": "افراد این وظیفه را عوض کرد",
         "task.bulkAssignmentChanged": "افراد این وظیفه را در واگذاری گروهی عوض کرد"
