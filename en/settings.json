@@ -1225,7 +1225,7 @@
     "openCta": "Open"
   },
   "links": {
-    "notificationsDesc": "Tenant notification routing and per-type channel defaults.",
+    "notificationsDesc": "Choose how you're notified for each kind of event.",
     "inboundEmailDesc": "Operate the parked inbound-email queue — release, reassign, or discard messages.",
     "designerDesc": "Open the workflow designer to model and publish process definitions.",
     "subflowsDesc": "Browse and manage reusable subflow building blocks."
