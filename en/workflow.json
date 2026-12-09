@@ -235,6 +235,12 @@
           "taken": "“{{by}}” already uses this name."
         }
       },
+      "exits": {
+        "heading": "Paths from this gateway",
+        "hint": "Select a path to edit its condition. The steps a condition reads are outlined on the canvas.",
+        "to": "to {{target}}",
+        "noCondition": "No condition yet"
+      },
       "builder": {
         "field": "Field",
         "operator": "Comparison",
@@ -243,6 +249,8 @@
         "chooseValue": "Choose a value",
         "valuePlaceholder": "Type a value",
         "numberPlaceholder": "Type a number",
+        "reads": "Reads:",
+        "showStep": "Show this step on the canvas",
         "listPlaceholder": "Values, separated by commas",
         "addRow": "Add a condition",
         "addGroup": "Add a group",
