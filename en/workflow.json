@@ -220,6 +220,21 @@
           "label": "Otherwise (default path)",
           "hint": "Work takes this path when no other condition at this gate is true."
       },
+      "referenceName": {
+        "label": "Reference name",
+        "hint": "A condition reads this step's values as <v>{{id}}__</v> followed by the field name. Changing the name updates every condition that reads it.",
+        "locked": "The product itself looks this step up by name, so the name cannot change.",
+        "error": {
+          "empty": "Type a name.",
+          "characters": "Use only English letters, digits and _.",
+          "start": "Start with a letter or _.",
+          "doubleUnderscore": "Do not put two _ in a row: conditions use them to separate the step from its field.",
+          "sla": "Do not end the name with Sla: the product uses that ending for time limits.",
+          "reserved": "This word is reserved. Choose another name.",
+          "tooLong": "Use at most 64 characters.",
+          "taken": "“{{by}}” already uses this name."
+        }
+      },
       "conditionCheck": {
           "ok": "Valid",
           "conditionUnknownField": "Step “<v>{{step}}</v>” has no field <v>{{field}}</v>.",
@@ -493,6 +508,7 @@
         "conditionNotUpstream": "The condition reads '{{name}}' from step '{{step}}', which does not run before this gate.",
         "conditionValueNotAllowed": "'{{name}}' is compared with '{{value}}', but it can only be: {{values}}.",
         "gatewayNoDefault": "Gateway '{{gateway}}' has no default path: if no condition matches, the run stops. Make one path the default.",
+        "stepNameUnusable": "Step '{{step}}' has the reference name '{{id}}', which a condition cannot read. Rename it in the step's properties.",
         "requiredPortUnwired": "Step '{{node}}' ({{block}}) has a required input port ({{ports}}) with no incoming connection.",
         "invalidFeelCondition": "Invalid FEEL condition: {{error}}",
         "feelConditionOffGateway": "A FEEL condition sits on a flow leaving '{{source}}', which is not an exclusive or inclusive gateway. A FEEL condition is evaluated before its gateway, so put branch conditions on the gateway's outgoing flows (ADR-0049).",
