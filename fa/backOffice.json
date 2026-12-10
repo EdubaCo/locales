@@ -20,6 +20,7 @@
     "groupPlatform": "پلتفرم",
     "ai": "پیش‌فرض هوش مصنوعی",
     "connectorNetwork": "شبکهٔ کانکتورها",
+    "dependencies": "وابستگی‌ها",
     "accessRequests": "درخواست‌های دسترسی",
     "accessRequestsPendingCount_one": "یک درخواست در انتظار",
     "accessRequestsPendingCount_other": "{{count}} درخواست در انتظار"
@@ -799,6 +800,40 @@
     "save": "ذخیره تغییرات",
     "saved": "تنظیمات شبکهٔ کانکتورها ذخیره شد.",
     "saveError": "تغییرات ذخیره نشد. لطفاً دوباره تلاش کنید."
+  },
+  "dependencies": {
+    "title": "وابستگی‌ها",
+    "sub": "کتابخانه‌ها، ایمیج‌ها و ابزارهایی که این نسخه از آن‌ها استفاده می‌کند و اینکه چقدر از آخرین نسخه عقب‌اند. فقط برای اطلاع است.",
+    "liveOff": "بررسی آنلاین خاموش است؛ این صفحه فقط نسخه‌هایی را نشان می‌دهد که الان استفاده می‌شوند. برای مقایسه با npm، Maven Central و OSV.dev، در worker مقدار DEPENDENCY_STATUS_ENABLED=true را تنظیم کنید.",
+    "loadError": "وضعیت وابستگی‌ها بارگیری نشد.",
+    "search": "جستجو با نام",
+    "checkedAt": "آخرین بررسی: {{time}}",
+    "notChecked": "هنوز بررسی نشده است. worker یک بار هنگام شروع و بعد هر روز بررسی می‌کند.",
+    "loading": "در حال بارگیری",
+    "empty": "موردی برای نمایش نیست.",
+    "dev": "فقط هنگام ساخت",
+    "fixedIn": "رفع‌شده در {{version}}",
+    "col": {
+      "name": "نام",
+      "inUse": "نسخهٔ فعلی",
+      "latest": "آخرین نسخه",
+      "status": "به‌روزرسانی",
+      "usedBy": "استفاده در",
+      "fixes": "هشدارهای امنیتی"
+    },
+    "status": {
+      "all": "همه",
+      "critical": "به‌روزرسانی فوری",
+      "recommended": "پیشنهادی",
+      "current": "به‌روز",
+      "unknown": "بررسی‌نشده"
+    },
+    "ecosystem": {
+      "npm": "npm",
+      "maven": "Maven",
+      "image": "ایمیج",
+      "tool": "ابزار"
+    }
   },
   "roles": {
     "tenant_admin": "مدیر فضای کاری (tenant_admin)",
