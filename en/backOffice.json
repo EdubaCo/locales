@@ -20,6 +20,7 @@
     "groupPlatform": "Platform",
     "ai": "AI default",
     "connectorNetwork": "Connector network",
+    "dependencies": "Dependencies",
     "accessRequests": "Access requests",
     "accessRequestsPendingCount_one": "{{count}} pending request",
     "accessRequestsPendingCount_other": "{{count}} pending requests"
@@ -799,6 +800,40 @@
     "save": "Save changes",
     "saved": "Connector network saved.",
     "saveError": "Couldn't save your changes. Please try again."
+  },
+  "dependencies": {
+    "title": "Dependencies",
+    "sub": "The libraries, images and tools this build uses, and how far behind they are. For information only.",
+    "liveOff": "The live check is off, so only the versions in use are listed. Set DEPENDENCY_STATUS_ENABLED=true on the worker to compare them with npm, Maven Central and OSV.dev.",
+    "loadError": "The dependency status could not be loaded.",
+    "search": "Search by name",
+    "checkedAt": "Last checked {{time}}",
+    "notChecked": "Not checked yet. The worker checks once when it starts, then daily.",
+    "loading": "Loading",
+    "empty": "Nothing to show.",
+    "dev": "build only",
+    "fixedIn": "fixed in {{version}}",
+    "col": {
+      "name": "Name",
+      "inUse": "In use",
+      "latest": "Latest",
+      "status": "Upgrade",
+      "usedBy": "Used by",
+      "fixes": "Advisories"
+    },
+    "status": {
+      "all": "All",
+      "critical": "Upgrade now",
+      "recommended": "Recommended",
+      "current": "Up to date",
+      "unknown": "Not checked"
+    },
+    "ecosystem": {
+      "npm": "npm",
+      "maven": "Maven",
+      "image": "image",
+      "tool": "tool"
+    }
   },
   "roles": {
     "tenant_admin": "Workspace admin (tenant_admin)",
