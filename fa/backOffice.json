@@ -661,8 +661,8 @@
     "kind": {
       "invite": "دعوت",
       "invite_resend": "دعوت (ارسال مجدد)",
-      "password_reset": "بازنشانی گذرواژه",
-      "magic_link": "پیوند ورود",
+      "password_reset": "بازنشانی رمز عبور",
+      "magic_link": "لینک ورود",
       "notification": "اعلان"
     },
     "filter": {
