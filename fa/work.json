@@ -140,7 +140,7 @@
       "unknownUploader": "فرد نامشخص",
       "sizeKb": "{{size}} KB",
       "downloadRevision": "دانلود این نسخه",
-      "viewRevision": "نمایش این نسخه",
+      "viewRevision": "نمایش این بازنگری",
       "downloadDenied": "اجازهٔ دانلود این نسخه را ندارید.",
       "downloadError": "این نسخه دانلود نشد. لطفاً دوباره تلاش کنید.",
       "source": {
@@ -500,7 +500,7 @@
   "attachment": {
     "target": "افزودن به‌صورت",
     "targetNew": "سند جدید",
-    "targetRevision": "نسخهٔ جدید از «{{name}}»"
+    "targetRevision": "بازنگری جدید از «{{name}}»"
   },
   "memberStatus": {
     "invited": "دعوت‌شده",
