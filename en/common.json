@@ -95,5 +95,9 @@
     "pro": "Pro",
     "easyHint": "Only your work and the home gadgets. You stay on this page.",
     "proHint": "Every tool, including workflow design and settings."
+  },
+  "people": {
+    "deletedUser": "Deleted user",
+    "unknownUser": "Unknown user"
   }
 }
