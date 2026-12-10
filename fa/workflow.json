@@ -143,6 +143,8 @@
     "fit": "نمای کامل",
     "moreSteps_one": "{{n}} مرحلهٔ دیگر در سمت راست",
     "moreSteps_other": "{{n}} مرحلهٔ دیگر در سمت راست",
+    "moreStepsLeft_one": "{{n}} مرحلهٔ دیگر در سمت چپ",
+    "moreStepsLeft_other": "{{n}} مرحلهٔ دیگر در سمت چپ",
     "incompatibleWiring": "اتصال ناسازگار: {{reason}}",
     "edit": "ویرایش",
     "revision": {

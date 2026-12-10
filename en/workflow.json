@@ -143,6 +143,8 @@
     "fit": "Fit",
     "moreSteps_one": "{{n}} more step to the right",
     "moreSteps_other": "{{n}} more steps to the right",
+    "moreStepsLeft_one": "{{n}} more step to the left",
+    "moreStepsLeft_other": "{{n}} more steps to the left",
     "incompatibleWiring": "Incompatible connection: {{reason}}",
     "edit": "Edit",
     "revision": {
