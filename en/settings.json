@@ -117,7 +117,7 @@
         "generic": "Couldn't send the invite. Please try again.",
         "passwordPolicy": "The initial password doesn't meet your workspace's password rules."
       },
-      "pictureLabel": "Picture (optional)",
+      "pictureLabel": "Picture",
       "pictureFailed": "{{email}} was added, but the picture could not be saved. Set it from Edit profile."
     },
     "inviteLink": {
@@ -371,7 +371,8 @@
       "nameRequired": "Enter a display name.",
       "saved": "{{name}}'s profile was saved.",
       "failed": "The profile could not be saved. Try again.",
-      "loadError": "This member's profile could not be loaded."
+      "loadError": "This member's profile could not be loaded.",
+      "save": "Save"
     }
   },
   "groups": {
