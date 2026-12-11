@@ -632,7 +632,10 @@
         "linkTargetsPublisherCannotCreate": "People may start linked tasks from this workflow. Only someone who may create tasks can publish it.",
         "linkTargetsSelf": "The linked-task list names this same workflow. Untick it.",
         "linkTargetsNotFound": "The linked-task list names a workflow that was not found ({{target}}). Untick it.",
-        "linkTargetsNotPublished": "The linked-task list names a workflow that is not published ({{target}}). Publish it first, or untick it."
+        "linkTargetsNotPublished": "The linked-task list names a workflow that is not published ({{target}}). Publish it first, or untick it.",
+        "callableInterfaceInvalid": "This workflow is set up to be used as a step, but its inputs and outputs are not valid. Open Use as a step and save them again.",
+        "callableOneProcess": "A workflow used as a step must hold exactly one process.",
+        "callableOneStart": "A workflow used as a step must have exactly one start."
       }
     },
     "collapse": "Collapse",
@@ -641,6 +644,16 @@
     "minimap": {
       "open": "Open minimap",
       "close": "Close minimap"
+    },
+    "callable": {
+      "action": "Use as a step",
+      "title": "Use this workflow as a step",
+      "subtitle": "Once published, other workflows can add this one as a single step from their subflow list. It runs inside their run and ends before they go on.",
+      "toggle": "Other workflows can use this one as a step",
+      "hint": "A step that uses this workflow passes each input under its name. When this workflow ends, each output is the value it holds under that name. Its start form and automatic starts do not run then.",
+      "save": "Save",
+      "cancel": "Cancel",
+      "close": "Close"
     },
     "tidyUp": "Tidy up",
     "tidyUpHint": "Re-arrange the steps in rows, the steps inside phases too. Undo puts them back.",
