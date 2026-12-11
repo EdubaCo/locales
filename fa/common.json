@@ -51,7 +51,10 @@
     "versionLabel": "نسخه",
     "versionCopied": "نسخه کپی شد",
     "installApp": "نصب برنامه",
-    "installAppIos": "برای نصب، دکمهٔ اشتراک‌گذاری را بزنید و «افزودن به صفحهٔ اصلی» را انتخاب کنید."
+    "installAppIos": "برای نصب، دکمهٔ اشتراک‌گذاری را بزنید و «افزودن به صفحهٔ اصلی» را انتخاب کنید.",
+    "allNotifications": "همهٔ اعلان‌ها",
+    "notificationSettings": "تنظیمات اعلان‌ها",
+    "displayPreferences": "ترجیحات نمایش"
   },
   "errorBoundary": {
     "title": "مشکلی پیش آمد",

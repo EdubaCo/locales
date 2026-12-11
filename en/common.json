@@ -51,7 +51,10 @@
     "versionLabel": "Version",
     "versionCopied": "Version copied",
     "installApp": "Install app",
-    "installAppIos": "To install, tap Share, then Add to Home Screen."
+    "installAppIos": "To install, tap Share, then Add to Home Screen.",
+    "allNotifications": "All notifications",
+    "notificationSettings": "Notification settings",
+    "displayPreferences": "Display preferences"
   },
   "errorBoundary": {
     "title": "Something went wrong",

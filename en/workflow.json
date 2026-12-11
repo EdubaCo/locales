@@ -12,7 +12,10 @@
     "activeRuns": "{{count}} active runs",
     "edit": "Edit",
     "continue": "Continue",
-    "noMatches": "No workflows match your search."
+    "noMatches": "No workflows match your search.",
+    "noActiveRuns": "No active runs",
+    "filterStatusActive": "All but archived",
+    "showArchived": "Show archived"
   },
   "table": {
     "name": "Name",
@@ -52,7 +55,8 @@
   },
   "version": {
     "none": "—",
-    "label": "v{{number}}"
+    "label": "v{{number}}",
+    "liveWithDraft": "v{{live}} live · draft of v{{next}}"
   },
   "loading": "Loading workflows…",
   "error": "Failed to load workflows.",
@@ -103,6 +107,8 @@
   "modeler": {
     "loading": "Loading designer…",
     "loadError": "Failed to load the workflow designer.",
+    "loadNotFound": "We couldn't find this workflow. Check the link.",
+    "loadNoAccess": "You don't have access to this workflow.",
     "save": "Save",
     "saving": "Saving…",
     "saved": "Saved",
