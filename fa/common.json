@@ -98,6 +98,21 @@
   },
   "people": {
     "deletedUser": "کاربر حذف‌شده",
-    "unknownUser": "کاربر ناشناس"
+    "unknownUser": "کاربر ناشناس",
+    "admin": "مدیر فضای کاری",
+    "automation": "خودکار",
+    "unit": "واحد سازمانی",
+    "unitHead": "مدیر واحد",
+    "unitHeadLine": "مدیر واحد: {{name}}",
+    "email": "ایمیل",
+    "phone": "تلفن",
+    "location": "محل کار",
+    "cardUnavailable": "اطلاعات این فرد دریافت نشد.",
+    "address": {
+      "mr": "آقای {{name}}",
+      "ms": "خانم {{name}}",
+      "dr": "دکتر {{name}}",
+      "eng": "مهندس {{name}}"
+    }
   }
 }
