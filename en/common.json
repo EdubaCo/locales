@@ -118,6 +118,31 @@
       "dr": "Dr. {{name}}",
       "eng": "Eng. {{name}}"
     },
-    "editProfile": "Edit profile"
+    "editProfile": "Edit profile",
+    "away": "Away",
+    "awayUntil": "Away until {{date}}",
+    "coveredBy": "Covered by {{names}}",
+    "status": {
+      "set": "Set status",
+      "none": "No status",
+      "clearsAt": "Clears {{date}}",
+      "emojiLabel": "Emoji",
+      "emojiHint": "Pick one, or type one with your keyboard's emoji picker.",
+      "textLabel": "Status",
+      "textPlaceholder": "In a meeting, on site…",
+      "clearAfter": "Clear after",
+      "never": "Don't clear",
+      "in30m": "30 minutes",
+      "in1h": "1 hour",
+      "in4h": "4 hours",
+      "today": "Today",
+      "keep": "No change (clears {{date}})",
+      "save": "Save status",
+      "clear": "Clear status",
+      "oneEmoji": "Use a single emoji.",
+      "failed": "The status could not be saved. Try again.",
+      "loadError": "Your status could not be loaded.",
+      "locked": "Your admin has turned off status editing for you."
+    }
   }
 }

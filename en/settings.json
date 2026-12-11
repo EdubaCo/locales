@@ -372,7 +372,9 @@
       "saved": "{{name}}'s profile was saved.",
       "failed": "The profile could not be saved. Try again.",
       "loadError": "This member's profile could not be loaded.",
-      "save": "Save"
+      "save": "Save",
+      "clearStatus": "Clear status",
+      "statusCleared": "{{name}}'s status was cleared."
     }
   },
   "groups": {
@@ -1624,7 +1626,8 @@
     "save": "Save profile",
     "saved": "Profile saved.",
     "saveFailed": "The profile could not be saved. Try again.",
-    "lockedNow": "Your admin now manages some of these fields, so nothing was saved. The page shows the current rules."
+    "lockedNow": "Your admin now manages some of these fields, so nothing was saved. The page shows the current rules.",
+    "statusSub": "A short note colleagues see on your card."
   },
   "profileFields": {
     "title": "Profile fields",
