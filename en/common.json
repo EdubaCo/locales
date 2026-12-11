@@ -34,7 +34,8 @@
     "editor": "Editor",
     "preferences": "Preferences",
     "display": "Display",
-    "language": "Language & region"
+    "language": "Language & region",
+    "profile": "Profile"
   },
   "topbar": {
     "home": "Home",
@@ -113,6 +114,7 @@
       "ms": "Ms. {{name}}",
       "dr": "Dr. {{name}}",
       "eng": "Eng. {{name}}"
-    }
+    },
+    "editProfile": "Edit profile"
   }
 }
