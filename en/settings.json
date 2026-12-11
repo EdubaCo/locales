@@ -1473,7 +1473,7 @@
     "allow": "Yes, allow",
     "decline": "No thanks",
     "adminsTitle": "What workspace admins can see",
-    "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues."
+    "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues. Your online status is the exception: when you hide it, admins do not see it either."
   },
   "connectors": {
     "title": "Connectors",
@@ -1616,11 +1616,12 @@
     "fromAccount": "From your sign-in account",
     "visibility": {
       "title": "Who can see what",
-      "sub": "A hidden field is left off your card entirely. Workspace admins can always see it.",
+      "sub": "A hidden field is left off your card entirely. Workspace admins can always see it, except your online status: when you hide that, nobody else sees it.",
       "label": "Who can see: {{field}}",
       "default": "Workspace default ({{audience}})",
       "members": "Everyone in the workspace",
       "restricted": "Only you and admins",
+      "presenceRestricted": "Only you",
       "lockedValue": "{{audience}}, set by your admin"
     },
     "save": "Save profile",
@@ -1637,9 +1638,14 @@
       "title": "What members may change themselves",
       "sub": "A field you untick shows as locked on each member's Profile page. Display name and job title are always set by an admin."
     },
+    "presence": {
+      "title": "Online status",
+      "sub": "A person's card shows whether they have Eduba open. Nothing is recorded, and there is no \"last seen\" time.",
+      "enabled": "Show who is online"
+    },
     "visibility": {
       "title": "Who sees each field",
-      "sub": "Admins and the person always see every field.",
+      "sub": "Admins and the person always see every field, except online status: when it is hidden, only the person sees it.",
       "field": "Field",
       "audience": "Seen by",
       "userMayChange": "Members may change this",
@@ -1648,7 +1654,8 @@
     },
     "audience": {
       "members": "Everyone in the workspace",
-      "restricted": "Only the person and admins"
+      "restricted": "Only the person and admins",
+      "presenceRestricted": "Only the person"
     },
     "save": "Save profile settings",
     "saved": "Profile settings saved.",
