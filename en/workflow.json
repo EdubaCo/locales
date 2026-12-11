@@ -635,7 +635,8 @@
       "close": "Close minimap"
     },
     "tidyUp": "Tidy up",
-    "tidyUpHint": "Re-arrange the steps left to right. Undo puts them back.",
+    "tidyUpHint": "Re-arrange the steps in rows, the steps inside phases too. Undo puts them back.",
+    "tidyUpViewHint": "Re-arrange this view. Nothing is saved.",
     "relayoutOffer": {
       "body": "This diagram was drawn for the old step size. Re-arrange it so names fit and no line crosses a step? You can undo it.",
       "accept": "Re-arrange",
