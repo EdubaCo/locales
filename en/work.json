@@ -23,6 +23,7 @@
     "noAccessTitle": "You don't have access to this task",
     "noAccessBody": "Ask the task's assignee or a workspace admin for access, or check that you have the right link.",
     "backToWork": "Back to My Work",
+    "loading": "Loading task…",
     "breadcrumb": "Task location",
     "myWork": "My Work",
     "context": "Context",
