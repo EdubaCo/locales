@@ -34,7 +34,8 @@
     "editor": "ویرایشگر",
     "preferences": "ترجیحات",
     "display": "نمایش",
-    "language": "زبان و منطقه"
+    "language": "زبان و منطقه",
+    "profile": "پروفایل"
   },
   "topbar": {
     "home": "خانه",
@@ -113,6 +114,7 @@
       "ms": "خانم {{name}}",
       "dr": "دکتر {{name}}",
       "eng": "مهندس {{name}}"
-    }
+    },
+    "editProfile": "ویرایش پروفایل"
   }
 }

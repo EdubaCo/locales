@@ -45,7 +45,9 @@
     "language": "Language & region",
     "delegations": "Delegations",
     "myDelegation": "Away & delegation",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "profile": "Profile",
+    "profileFields": "Profile fields"
   },
   "comingSoon": {
     "title": "{{section}} coming soon",
@@ -114,7 +116,9 @@
         "emailExists": "A member with that email already exists.",
         "generic": "Couldn't send the invite. Please try again.",
         "passwordPolicy": "The initial password doesn't meet your workspace's password rules."
-      }
+      },
+      "pictureLabel": "Picture (optional)",
+      "pictureFailed": "{{email}} was added, but the picture could not be saved. Set it from Edit profile."
     },
     "inviteLink": {
       "title": "Invite link ready",
@@ -357,6 +361,17 @@
       "passwordSet": "Password set for {{name}}. They were signed out everywhere.",
       "inviteRevoked": "Invite for {{email}} revoked.",
       "inviteInUse": "The invite was not revoked: this member is still in a group or unit, or has work assigned. Remove them from those first, or erase the user."
+    },
+    "edit": {
+      "action": "Edit profile",
+      "title": "Edit member: {{name}}",
+      "setPicture": "Set picture",
+      "removePicture": "Remove picture",
+      "pictureHint": "The picture changes at once. The other fields change when you save.",
+      "nameRequired": "Enter a display name.",
+      "saved": "{{name}}'s profile was saved.",
+      "failed": "The profile could not be saved. Try again.",
+      "loadError": "This member's profile could not be loaded."
     }
   },
   "groups": {
@@ -1453,7 +1468,9 @@
     "bannerTitle": "Help improve Eduba?",
     "bannerBody": "With your permission we record which screens you open and which actions you finish. We never record names, e-mails, file names or anything you type. You can change this at any time under Privacy in Settings.",
     "allow": "Yes, allow",
-    "decline": "No thanks"
+    "decline": "No thanks",
+    "adminsTitle": "What workspace admins can see",
+    "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues."
   },
   "connectors": {
     "title": "Connectors",
@@ -1550,5 +1567,87 @@
       "deleted": "{{name}} was deleted.",
       "error": "Something went wrong. Please try again."
     }
+  },
+  "profile": {
+    "title": "Profile",
+    "sub": "What colleagues see about you on your card.",
+    "loadError": "Your profile could not be loaded.",
+    "picture": {
+      "title": "Picture",
+      "hint": "JPEG, PNG or WebP. The middle square of the image is kept and shown as a circle.",
+      "upload": "Upload picture",
+      "remove": "Remove picture",
+      "removeHint": "Without a picture you get a pattern drawn from your account.",
+      "saved": "Picture updated.",
+      "removed": "Picture removed.",
+      "unreadable": "This file could not be read as a picture. Choose a JPEG, PNG or WebP image.",
+      "failed": "The picture could not be saved. Try again."
+    },
+    "about": {
+      "title": "About you"
+    },
+    "contact": {
+      "title": "Contact details"
+    },
+    "field": {
+      "displayName": "Display name",
+      "formOfAddress": "Form of address",
+      "jobTitle": "Job title",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "status": "Status",
+      "presence": "Online status",
+      "picture": "Picture"
+    },
+    "address": {
+      "none": "None",
+      "mr": "Mr.",
+      "ms": "Ms.",
+      "dr": "Dr.",
+      "eng": "Eng."
+    },
+    "addressHint": "Shown on your card and on this page.",
+    "locked": "Managed by your admin",
+    "notSet": "Not set",
+    "fromAccount": "From your sign-in account",
+    "visibility": {
+      "title": "Who can see what",
+      "sub": "A hidden field is left off your card entirely. Workspace admins can always see it.",
+      "label": "Who can see: {{field}}",
+      "default": "Workspace default ({{audience}})",
+      "members": "Everyone in the workspace",
+      "restricted": "Only you and admins",
+      "lockedValue": "{{audience}}, set by your admin"
+    },
+    "save": "Save profile",
+    "saved": "Profile saved.",
+    "saveFailed": "The profile could not be saved. Try again.",
+    "lockedNow": "Your admin now manages some of these fields, so nothing was saved. The page shows the current rules."
+  },
+  "profileFields": {
+    "title": "Profile fields",
+    "sub": "What members may change about themselves, and who sees each field on a person's card.",
+    "loadError": "The profile settings could not be loaded.",
+    "editable": {
+      "title": "What members may change themselves",
+      "sub": "A field you untick shows as locked on each member's Profile page. Display name and job title are always set by an admin."
+    },
+    "visibility": {
+      "title": "Who sees each field",
+      "sub": "Admins and the person always see every field.",
+      "field": "Field",
+      "audience": "Seen by",
+      "userMayChange": "Members may change this",
+      "userMayChangeFor": "Members may change who sees: {{field}}",
+      "audienceFor": "Who sees: {{field}}"
+    },
+    "audience": {
+      "members": "Everyone in the workspace",
+      "restricted": "Only the person and admins"
+    },
+    "save": "Save profile settings",
+    "saved": "Profile settings saved.",
+    "saveFailed": "The profile settings could not be saved. Try again."
   }
 }
