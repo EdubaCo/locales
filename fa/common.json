@@ -122,6 +122,8 @@
     "away": "غایب",
     "awayUntil": "تا {{date}} حضور ندارد",
     "coveredBy": "جانشین: {{names}}",
+    "online": "آنلاین",
+    "offline": "آفلاین",
     "status": {
       "set": "تنظیم وضعیت",
       "none": "بدون وضعیت",

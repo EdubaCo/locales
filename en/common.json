@@ -122,6 +122,8 @@
     "away": "Away",
     "awayUntil": "Away until {{date}}",
     "coveredBy": "Covered by {{names}}",
+    "online": "Online",
+    "offline": "Offline",
     "status": {
       "set": "Set status",
       "none": "No status",
