@@ -634,6 +634,20 @@
       "body": "This diagram was drawn for the old step size. Re-arrange it so names fit and no line crosses a step? You can undo it.",
       "accept": "Re-arrange",
       "dismiss": "Keep as is"
+    },
+    "phase": {
+      "group": "Group into phase",
+      "groupHint": "Select the steps of one stage. They become one named phase you can click into. Undo puts them back.",
+      "defaultName": "New phase",
+      "dismiss": "Close",
+      "refused": {
+        "empty": "Select the steps you want in the phase first.",
+        "startOrEnd": "The workflow's start and end can't go inside a phase.",
+        "noEntry": "Nothing leads into these steps. Select steps the workflow reaches.",
+        "manyEntries": "The workflow enters these steps in more than one place. A phase can have only one way in.",
+        "noExit": "Nothing leads out of these steps. A phase needs one way out.",
+        "manyExits": "More than one line leaves these steps, and a phase can have only one way out. Also select the step a return loop goes back to, or leave the extra exit out."
+      }
     }
   },
   "fieldHints": {
