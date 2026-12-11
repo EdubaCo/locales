@@ -635,7 +635,8 @@
         "linkTargetsNotPublished": "The linked-task list names a workflow that is not published ({{target}}). Publish it first, or untick it.",
         "callableInterfaceInvalid": "This workflow is set up to be used as a step, but its inputs and outputs are not valid. Open Use as a step and save them again.",
         "callableOneProcess": "A workflow used as a step must hold exactly one process.",
-        "callableOneStart": "A workflow used as a step must have exactly one start."
+        "callableOneStart": "A workflow used as a step must have exactly one start.",
+        "callableLinkedTaskStart": "Step '{{node}}' starts a linked task, which a workflow used as a step cannot do. Move that step to the workflow that uses this one, or turn off Use as a step."
       }
     },
     "collapse": "Collapse",
