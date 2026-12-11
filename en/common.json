@@ -139,7 +139,7 @@
       "oneEmoji": "Use a single emoji.",
       "failed": "The status could not be saved. Try again.",
       "loadError": "Your status could not be loaded.",
-      "locked": "Your admin manages statuses in this workspace."
+      "locked": "Your admin has turned off status editing for you."
     }
   }
 }
