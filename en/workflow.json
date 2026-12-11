@@ -205,6 +205,8 @@
       "runsTab": "Runs",
       "assistantTab": "Assistant",
       "runsPlaceholder": "Run history appears here once this definition is published (E1.2).",
+"openSubflow": "Open the subflow",
+"openSubflowRevision": "Open the subflow (revision {{revision}})",
       "empty": "Select an element to edit its properties.",
       "name": "Name",
       "configuration": "Configuration",
