@@ -296,6 +296,8 @@
   "diagram": {
     "title": "Where the run is",
     "label": "Diagram of this run's workflow",
+    "tidyUp": "Tidy up",
+    "tidyUpHint": "Re-arrange this view. Nothing is saved.",
     "legend": {
       "done": "Done",
       "active": "Waiting",
