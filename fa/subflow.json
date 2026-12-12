@@ -79,6 +79,8 @@
     "loading": "در حال بارگذاری زیرگردش…",
     "loadError": "این زیرگردش بارگذاری نشد.",
     "back": "بازگشت به کتابخانه",
+    "openedFrom": "باز شده از",
+    "openedFromWorkflow": "گردش‌کار",
     "readOnly": "فقط‌خواندنی",
     "draftBadge": "پیش‌نویس",
     "publishedBadge": "منتشرشده · بازنگری {{number}}",

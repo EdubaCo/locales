@@ -205,6 +205,8 @@
       "runsTab": "Runs",
       "assistantTab": "Assistant",
       "runsPlaceholder": "Run history appears here once this definition is published (E1.2).",
+      "openSubflow": "Open the subflow",
+      "openSubflowRevision": "Open the subflow (revision {{revision}})",
       "empty": "Select an element to edit its properties.",
       "name": "Name",
       "configuration": "Configuration",
@@ -660,6 +662,26 @@
         "manyEntries": "The workflow enters these steps in more than one place. A phase can have only one way in.",
         "noExit": "Nothing leads out of these steps. A phase needs one way out.",
         "manyExits": "More than one line leaves these steps, and a phase can have only one way out. Also select the step a return loop goes back to, or leave the extra exit out."
+      }
+    },
+    "extract": {
+      "action": "Extract into subflow",
+      "hint": "Select the steps of one stage. They move into a new subflow draft, and one step here calls it. Undo puts them back; the draft stays.",
+      "defaultName": "Extracted steps",
+      "working": "Creating the subflow…",
+      "dismiss": "Close",
+      "changed": "The diagram changed while the subflow was being created. The subflow draft was saved, but nothing here moved.",
+      "failed": "The subflow could not be created. Nothing here moved.",
+      "refused": {
+        "empty": "Select the steps you want to move into a subflow first.",
+        "startOrEnd": "The workflow's start and end can't move into a subflow.",
+        "noEntry": "Nothing leads into these steps. Select steps the workflow reaches.",
+        "manyEntries": "The workflow enters these steps in more than one place. A subflow can have only one way in.",
+        "noExit": "Nothing leads out of these steps. A subflow needs one way out.",
+        "manyExits": "More than one line leaves these steps, and a subflow can have only one way out. Also select the step a return loop goes back to, or leave the extra exit out.",
+        "lockedStep": "One of these steps can't move: other parts of Eduba look it up by its reference name.",
+        "separationOfDuties": "A four-eyes rule links a step inside to a step outside. Select both steps, or neither.",
+        "ambiguousValue": "A later step reads a value that steps both inside and outside write, so it isn't clear which one it means. Select both writers, or neither."
       }
     }
   },
