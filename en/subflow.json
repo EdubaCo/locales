@@ -171,5 +171,27 @@
     "subtitle": "This workflow embeds more than one subflow with a newer revision available. Pick which node to bump.",
     "optionMeta": "{{subflowId}} · rev {{from}} → {{to}}",
     "cancel": "Cancel"
+  },
+  "cascade": {
+    "open": "Update callers",
+    "title": "Move callers to revision {{revision}}",
+    "subtitle": "These subflows and workflows still call an older revision, directly or through another subflow. Each gets a draft that calls the new one. Work already running keeps the revision it started with.",
+    "loading": "Loading callers…",
+    "empty": "Nothing calls an older revision of this subflow.",
+    "level": "Level {{level}}",
+    "kindSubflow": "Subflow",
+    "kindWorkflow": "Workflow",
+    "revision": "Revision {{revision}}",
+    "needsMapping": "Mapping changed",
+    "breaking": "The inputs or outputs changed for at least one call. Update those calls by hand first, then come back.",
+    "order": "Publish the drafts level by level, starting at level 1. Each level picks up the revision published below it.",
+    "apply_one": "Create 1 draft",
+    "apply_other": "Create {{count}} drafts",
+    "success_one": "1 draft created. Publish it to finish.",
+    "success_other": "{{count}} drafts created. Publish them level by level, starting at level 1.",
+    "previewError": "Could not list the callers.",
+    "applyError": "The drafts were not created. Nothing changed.",
+    "cancel": "Cancel",
+    "done": "Done"
   }
 }
