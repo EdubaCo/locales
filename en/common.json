@@ -81,7 +81,7 @@
   },
   "localizedName": {
     "legend": "Name in other languages",
-    "hint": "Optional. An empty field shows the name as written.",
+    "hint": "Optional. An empty field shows the grey text.",
     "field": {
       "en": "Name in English",
       "fa": "Name in Persian"
