@@ -790,9 +790,9 @@
   },
   "connectorEgress": {
     "title": "Connector network",
-    "sub": "Which servers on private networks connectors may reach.",
+    "sub": "Which servers on private networks connectors and tenants' own storage may reach.",
     "section": "Private hosts",
-    "sectionSub": "Connectors never connect to a private, loopback or link-local address, such as a server on an office network, unless the server is listed here.",
+    "sectionSub": "Connectors and a tenant's own storage never reach a private, loopback or link-local address, such as a server on an office network, unless the server is listed here.",
     "hostsLabel": "Allowed private hosts",
     "hostsHint": "One per line: a name such as mail.lan.example.com, an address such as 10.0.0.25, host:port, or *.lan.example.com for every subdomain. The host must also be in the allowed hosts of the connector’s secret.",
     "invalid": "Not a valid host: {{hosts}}",

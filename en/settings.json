@@ -1050,6 +1050,26 @@
     "enterpriseOnly": {
       "title": "Your own storage is available on Enterprise",
       "body": "Documents are kept on our managed storage, within your plan's quota. To keep them on your own S3-compatible server, contact us about the Enterprise plan."
+    },
+    "checkReport": {
+      "failedTitle": "This store can't be used yet. Nothing was changed.",
+      "warningTitle": "Saved. This store lacks some behaviour Eduba may need later.",
+      "failedToast": "The store failed the connection checks.",
+      "corsRule": "Add this CORS rule to the bucket:"
+    },
+    "check": {
+      "address": "This address isn't allowed. Use a public address, or ask Eduba support to allow your private one.",
+      "https": "Use an https address. Browsers block uploads from a secure page to an http store.",
+      "access": "The bucket couldn't be opened. Check the address, region, bucket name and keys, and that the bucket exists.",
+      "objects": "These keys can't write, read, list, copy and delete files in the bucket.",
+      "multipart": "Multipart uploads don't work. Allow the keys to start, list and complete them.",
+      "upload_integrity": "The store accepts a file that doesn't match its signed checksum and size.",
+      "signed_upload": "Uploading through a signed link doesn't work.",
+      "signed_read": "Downloading through a signed link doesn't apply the file type and download name.",
+      "cors_upload": "Browsers can't upload from your workspace. Add the CORS rule below.",
+      "cors_download": "Browsers can't download from your workspace. Add the CORS rule below.",
+      "range_read": "Partial downloads ignore the file type and download name.",
+      "cors_headers": "The bucket doesn't expose every header in the CORS rule below."
     }
   },
   "dbConnector": {
