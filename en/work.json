@@ -238,7 +238,8 @@
     "fields": {
       "outcome": "Decision",
       "comment": "Note for the next step",
-      "failureOutcome": "Decision"
+      "failureOutcome": "Decision",
+      "attachments": "Attachments"
     },
     "outcome": {
       "approved": "Approved",

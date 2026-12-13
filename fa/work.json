@@ -238,7 +238,8 @@
     "fields": {
       "outcome": "تصمیم",
       "comment": "نظر برای مرحلهٔ بعد",
-      "failureOutcome": "تصمیم"
+      "failureOutcome": "تصمیم",
+      "attachments": "پیوست‌ها"
     },
     "outcome": {
       "approved": "تأیید شد",
