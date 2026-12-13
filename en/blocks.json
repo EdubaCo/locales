@@ -1,0 +1,186 @@
+{
+  "ai": {
+    "checklistEvaluator": {
+      "name": "AI checklist evaluator",
+      "description": "AI goes through a checklist and says, for each item, whether it is met. It only advises, so put a human step after it."
+    },
+    "checkpoint": {
+      "name": "AI checkpoint",
+      "description": "AI judges the work so far against your criteria and returns pass, fail or needs a person, for a later condition to route on."
+    },
+    "documentReview": {
+      "name": "AI document review",
+      "description": "AI reads an attached document and writes a summary and a list of findings. It only advises, so put a human step after it."
+    },
+    "summarizer": {
+      "name": "AI summarizer",
+      "description": "AI writes a plain summary of a task's history for the reviewer. It decides nothing."
+    }
+  },
+  "doc": {
+    "issueRevision": {
+      "name": "Issue document revision",
+      "description": "Gives the task's selected documents their next revision label."
+    },
+    "markAfc": {
+      "name": "Mark documents AFC",
+      "description": "Marks the delivered documents AFC (approved for construction), so they can no longer be changed."
+    },
+    "packageDeliverables": {
+      "name": "Package deliverables (transmittal)",
+      "description": "Collects the latest documents of the finished tasks into one numbered transmittal you can download."
+    },
+    "publishToProject": {
+      "name": "Publish to project",
+      "description": "Copies a task document into the project's permanent documents. The action is logged."
+    }
+  },
+  "eduba": {
+    "approve": {
+      "name": "Approve",
+      "description": "Marks the workflow approved and ends the run. No one is asked; use Decision when a person must decide."
+    },
+    "request-review": {
+      "name": "Request Review",
+      "description": "Waits for a reviewer to approve or reject."
+    }
+  },
+  "eng": {
+    "applyTaskLock": {
+      "name": "Apply task lock",
+      "description": "Lets only the person working this step edit the task, and takes or releases the lock."
+    },
+    "commentThread": {
+      "name": "Comment thread",
+      "description": "Adds to or reads the comments on a record."
+    },
+    "createProjectTree": {
+      "name": "Create project tree",
+      "description": "Sets up a new project with its folders and a first files task. The inquiry number must be new."
+    },
+    "createTaskTree": {
+      "name": "Create task tree",
+      "description": "Creates a main task with its sub-tasks and folders. Duplicate names are refused."
+    },
+    "deadlineExtension": {
+      "name": "Inquiry deadline extension",
+      "description": "Asks for more time on an inquiry and records the answer."
+    },
+    "directoryTree": {
+      "name": "Directory tree",
+      "description": "Creates and reads the project's folders."
+    },
+    "documentManagerQueue": {
+      "name": "Document-manager queue",
+      "description": "Holds an approved task until a document manager handles it, then moves it on to the customer handover."
+    },
+    "externalReview": {
+      "name": "External review",
+      "description": "Waits while you get sign-off from a customer or another outside party. The due date only sends reminders."
+    },
+    "fileContainer": {
+      "name": "File container",
+      "description": "Creates, reads and adds revisions to the files of a task or project."
+    },
+    "historyLine": {
+      "name": "History line",
+      "description": "Adds a permanent line to the record's history."
+    },
+    "inquiryAccept": {
+      "name": "Inquiry accept",
+      "description": "Moves an inquiry from Qualification to Proposal."
+    },
+    "inquiryChecklist": {
+      "name": "Inquiry checklist",
+      "description": "Attaches or reads the checklist used to qualify an inquiry."
+    },
+    "inquiryDecline": {
+      "name": "Inquiry decline",
+      "description": "Declines an inquiry, with a reason."
+    },
+    "inquiryStageChange": {
+      "name": "Inquiry stage change",
+      "description": "Moves a project to another inquiry stage."
+    },
+    "judgeReview": {
+      "name": "Judge review",
+      "description": "Applies the result of a supervise, check or approval step: passes the task on, or sends it back for rework."
+    },
+    "notification": {
+      "name": "Notification",
+      "description": "Sends a notification and goes on without waiting."
+    },
+    "projectCheckEligibility": {
+      "name": "Project check eligibility",
+      "description": "Checks that a project can be checked: it is open for records and has at least one task."
+    },
+    "projectCommitGate": {
+      "name": "Project commit gate",
+      "description": "Stops new records while the project is waiting for a check or approval."
+    },
+    "recordCheck": {
+      "name": "Record check",
+      "description": "Adds a check record to a task or project and marks it as waiting for that check."
+    },
+    "recordCommit": {
+      "name": "Record commit",
+      "description": "Saves a permanent point in the history of a record."
+    },
+    "requestApprove": {
+      "name": "Request approve",
+      "description": "Asks a person, role or group for the final internal approval."
+    },
+    "requestCheck": {
+      "name": "Request check",
+      "description": "Asks a person, role or group to check the work after supervision."
+    },
+    "requestSupervise": {
+      "name": "Request supervise",
+      "description": "Asks a person, role or group to supervise a task's work."
+    },
+    "revisionList": {
+      "name": "Revision list",
+      "description": "Reads a task's revisions and can add one."
+    },
+    "specialRequestCoversheet": {
+      "name": "Special request (coversheet)",
+      "description": "Puts the task on hold for documents, and restores it when they are in."
+    },
+    "specialRequestQc": {
+      "name": "Special request (QC)",
+      "description": "Puts the task on hold for QC, and restores it when QC is done."
+    }
+  },
+  "human": {
+    "decision": {
+      "name": "Decision",
+      "description": "A person picks one of the outcomes you set, and the workflow follows it."
+    },
+    "review": {
+      "name": "Review",
+      "description": "A person approves the work or returns it with a reason. You can require a different person from an earlier step."
+    },
+    "task": {
+      "name": "Task",
+      "description": "A person does one piece of work, fills in your fields or adds files, and marks it done."
+    }
+  },
+  "work": {
+    "assignTeam": {
+      "name": "Assign team",
+      "description": "One person picks who is responsible, who reviews and the due date. Later steps go to those people."
+    },
+    "awaitLinkedTasks": {
+      "name": "Await linked tasks",
+      "description": "Waits until this task's linked tasks meet a condition. By default, until none is open."
+    },
+    "awaitTasks": {
+      "name": "Await enrolled tasks",
+      "description": "Waits until the project's enrolled tasks are finished, or until enough of them are."
+    },
+    "startLinkedTask": {
+      "name": "Start linked task",
+      "description": "Starts a task on another published workflow, linked to this one, and goes on without waiting."
+    }
+  }
+}
