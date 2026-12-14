@@ -122,9 +122,11 @@
     "redo": "Redo",
     "inspectorRail": "Inspector: select a step",
     "viewOnlyNarrow": "Editing needs a wider screen. Here you can only view the workflow.",
+    "subflowViewOnlyNarrow": "Editing needs a wider screen. Here you can only view the subflow.",
     "editAsRevision": "Edit as revision {{number}}",
     "empty": {
       "title": "Start this workflow",
+      "subflowTitle": "Start this subflow",
       "firstStep": "Add the first step",
       "firstStepHint": "Opens the list of blocks. Click one to add it, or drag it onto the canvas.",
       "describe": "Describe it",
@@ -160,6 +162,7 @@
     "publish": {
       "button": "Publish",
       "dialogTitle": "Publish this workflow?",
+      "subflowDialogTitle": "Publish this subflow?",
       "fixErrors_one": "Fix {{n}} error to publish",
       "fixErrors_other": "Fix {{n}} errors to publish",
       "dialogBody": "Publishing validates and deploys the current diagram as a new immutable revision. The deployed version cannot be changed afterward — choose Edit later to start the next revision.",
@@ -674,6 +677,7 @@
       "action": "Use as a step",
       "title": "Use this workflow as a step",
       "subtitle": "Once published, other workflows can add this one as a single step from their subflow list. It runs inside their run and ends before they go on.",
+      "portsSubtitle": "Say what a step that uses this workflow passes in and gets back.",
       "toggle": "Other workflows can use this one as a step",
       "hint": "A step that uses this workflow passes each input under its name. When this workflow ends, each output is the value it holds under that name. Its start form and automatic starts do not run then.",
       "save": "Save",
