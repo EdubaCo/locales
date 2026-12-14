@@ -83,8 +83,7 @@
     "openedFromWorkflow": "گردش‌کار",
     "readOnly": "فقط‌خواندنی",
     "draftBadge": "پیش‌نویس",
-    "publishedBadge": "منتشرشده · بازنگری {{number}}",
-    "edit": "ویرایش پیش‌نویس"
+    "publishedBadge": "منتشرشده · بازنگری {{number}}"
   },
   "interface": {
     "title": "رابط",

@@ -83,8 +83,7 @@
     "openedFromWorkflow": "Workflow",
     "readOnly": "Read-only",
     "draftBadge": "Draft",
-    "publishedBadge": "Published rev {{number}}",
-    "edit": "Edit draft"
+    "publishedBadge": "Published rev {{number}}"
   },
   "interface": {
     "title": "Interface",
