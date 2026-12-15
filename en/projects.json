@@ -30,7 +30,6 @@
     "runs": "Runs",
     "breaches": "Breaches",
     "dates": "Start – target",
-    "noCustomer": "No customer",
     "pin": "Pin project",
     "unpin": "Unpin project"
   },
@@ -75,8 +74,7 @@
     "pin": "Pin",
     "unpin": "Unpin",
     "edit": "Edit",
-    "editHint": "Edit the project description",
-    "started": "Started {{date}}",
+    "editProject": "Edit project",
     "loadError": "Failed to load this project.",
     "notFound": "Project not found",
     "notFoundBody": "This project may have been removed, or you may not have access to it.",
@@ -175,17 +173,13 @@
       "workflowRevision": "v{{from}} → v{{to}}"
     },
     "description": "Description",
-    "noDescription": "No description yet.",
-    "editDescription": "Edit description",
+    "showDescription": "Show description",
+    "hideDescription": "Hide description",
     "descriptionPlaceholder": "Add a short project brief…",
     "save": "Save",
     "saving": "Saving…",
     "cancel": "Cancel",
-    "editError": "Couldn't save the description. Please try again.",
-    "roundProgress": {
-      "label": "Round {{round}} — {{completed}} of {{enrolled}} done",
-      "hint": "Enrolled tasks completed in the current round"
-    },
+    "editError": "Couldn't save the project. Please try again.",
     "reopen": {
       "selectColumn": "Select for reopening",
       "selectTask": "Select {{name}} to reopen",

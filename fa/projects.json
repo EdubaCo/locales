@@ -30,7 +30,6 @@
     "runs": "اجراها",
     "breaches": "نقض‌ها",
     "dates": "شروع – پایان",
-    "noCustomer": "بدون مشتری",
     "pin": "سنجاق کردن پروژه",
     "unpin": "لغو سنجاق پروژه"
   },
@@ -75,8 +74,7 @@
     "pin": "سنجاق کردن",
     "unpin": "لغو سنجاق",
     "edit": "ویرایش",
-    "editHint": "ویرایش توضیحات پروژه",
-    "started": "شروع: {{date}}",
+    "editProject": "ویرایش پروژه",
     "loadError": "پروژه بارگذاری نشد.",
     "notFound": "پروژه پیدا نشد",
     "notFoundBody": "ممکن است این پروژه حذف شده باشد یا به آن دسترسی نداشته باشید.",
@@ -175,17 +173,13 @@
       "workflowRevision": "نسخهٔ {{from}} ← نسخهٔ {{to}}"
     },
     "description": "توضیحات",
-    "noDescription": "هنوز توضیحی ثبت نشده است.",
-    "editDescription": "ویرایش توضیحات",
+    "showDescription": "نمایش توضیحات",
+    "hideDescription": "پنهان کردن توضیحات",
     "descriptionPlaceholder": "یک توضیح کوتاه دربارهٔ پروژه بنویسید…",
     "save": "ذخیره",
     "saving": "در حال ذخیره…",
     "cancel": "انصراف",
-    "editError": "توضیحات ذخیره نشد. لطفاً دوباره تلاش کنید.",
-    "roundProgress": {
-      "label": "دور {{round}} — {{completed}} از {{enrolled}} انجام شد",
-      "hint": "وظایفی که در دور جاری کامل شده‌اند"
-    },
+    "editError": "تغییرات پروژه ذخیره نشد. لطفاً دوباره تلاش کنید.",
     "reopen": {
       "selectColumn": "انتخاب برای بازگشایی",
       "selectTask": "انتخاب {{name}} برای بازگشایی",
