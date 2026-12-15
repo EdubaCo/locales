@@ -7,7 +7,16 @@
     "activeProjects": "پروژه‌های فعال",
     "openTasks": "وظایف باز",
     "runningRuns": "اجراهای فعال",
-    "slaBreaches": "موارد نقض SLA"
+    "slaBreaches": "موارد نقض SLA",
+    "short": {
+      "activeProjects": "فعال",
+      "openTasks": "وظایف باز",
+      "runningRuns": "در جریان",
+      "slaBreaches": "نقض SLA"
+    }
+  },
+  "counters": {
+    "label": "خلاصه"
   },
   "filters": {
     "heading": "فیلترها",
@@ -18,7 +27,32 @@
     "from": "از",
     "to": "تا",
     "count": "{{count}} پروژه",
-    "clear": "پاک کردن فیلترها"
+    "clear": "پاک کردن فیلترها",
+    "button": "فیلتر",
+    "clearAll": "پاک کردن همه",
+    "remove": "حذف {{label}}"
+  },
+  "chips": {
+    "status": "وضعیت: {{value}}",
+    "customer": "مشتری: {{value}}",
+    "from": "از {{date}}",
+    "to": "تا {{date}}",
+    "search": "جست‌وجو: {{value}}"
+  },
+  "sort": {
+    "label": "مرتب‌سازی",
+    "trigger": "مرتب‌سازی: {{key}}",
+    "targetDate": "تاریخ پایان",
+    "startDate": "تاریخ شروع",
+    "timeRemaining": "زمان باقی‌مانده",
+    "delay": "تأخیر",
+    "critical": "فعالیت‌های بحرانی",
+    "progress": "پیشرفت",
+    "budget": "بودجه",
+    "later": "به‌زودی",
+    "asc": "صعودی",
+    "desc": "نزولی",
+    "direction": "جهت مرتب‌سازی"
   },
   "status": {
     "active": "فعال",

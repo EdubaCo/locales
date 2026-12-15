@@ -7,7 +7,16 @@
     "activeProjects": "Active projects",
     "openTasks": "Open tasks",
     "runningRuns": "Running runs",
-    "slaBreaches": "SLA breaches"
+    "slaBreaches": "SLA breaches",
+    "short": {
+      "activeProjects": "Active",
+      "openTasks": "Open tasks",
+      "runningRuns": "Running",
+      "slaBreaches": "Breaches"
+    }
+  },
+  "counters": {
+    "label": "Summary"
   },
   "filters": {
     "heading": "Filters",
@@ -18,7 +27,32 @@
     "from": "From",
     "to": "To",
     "count": "{{count}} projects",
-    "clear": "Clear filters"
+    "clear": "Clear filters",
+    "button": "Filter",
+    "clearAll": "Clear all",
+    "remove": "Remove {{label}}"
+  },
+  "chips": {
+    "status": "Status: {{value}}",
+    "customer": "Customer: {{value}}",
+    "from": "From {{date}}",
+    "to": "To {{date}}",
+    "search": "Search: {{value}}"
+  },
+  "sort": {
+    "label": "Sort",
+    "trigger": "Sort: {{key}}",
+    "targetDate": "Target date",
+    "startDate": "Start date",
+    "timeRemaining": "Time remaining",
+    "delay": "Delay",
+    "critical": "Critical activities",
+    "progress": "Progress",
+    "budget": "Budget",
+    "later": "Later",
+    "asc": "Asc",
+    "desc": "Desc",
+    "direction": "Sort direction"
   },
   "status": {
     "active": "Active",
