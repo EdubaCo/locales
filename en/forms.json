@@ -196,5 +196,42 @@
       "separator": "Separator",
       "attachment": "File upload"
     }
+  },
+  "runtime": {
+    "required": "Field is required.",
+    "email": "Field must be a valid email.",
+    "phone": "Field must be a valid international phone number (for example +989121234567).",
+    "minLength": "Field must have minimum length of {{value}}.",
+    "maxLength": "Field must have maximum length of {{value}}.",
+    "min": "Field must have minimum value of {{value}}.",
+    "max": "Field must have maximum value of {{value}}.",
+    "dateTimeBoth": "Date and time must both be entered.",
+    "integer": "Value is expected to be an integer.",
+    "decimalOne": "Value is expected to have at most 1 decimal digit.",
+    "decimalN": "Value is expected to have at most {{value}} decimal digits.",
+    "notNumber": "Value is not a number.",
+    "step": "Please select a valid value, the two nearest valid values are {{previousValue}} and {{nextValue}}.",
+    "increment": "Increment",
+    "decrement": "Decrement",
+    "search": "Search",
+    "select": "Select",
+    "noResults": "No results",
+    "allSelected": "All values selected",
+    "skipToSearch": "Skip to search",
+    "noContent": "No content to show.",
+    "nothingToShow": "Nothing to show.",
+    "components": "Components",
+    "searchComponents": "Search components",
+    "noComponents": "No components found.",
+    "dragStart": "Drag and drop components here to start designing.",
+    "dragHere": "Drag and drop components here.",
+    "createElement": "Create {{label}} element",
+    "removeElement": "Remove {{label}}",
+    "groups": {
+      "input": "Input",
+      "selection": "Selection",
+      "presentation": "Presentation",
+      "containers": "Containers"
+    }
   }
 }
