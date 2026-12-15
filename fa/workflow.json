@@ -418,7 +418,9 @@
         "role": "محدود به نقش",
         "anyMember": "هر عضو فضای کاری",
         "remove": "حذف",
-        "add": "افزودن فرد"
+        "add": "افزودن فرد",
+        "convert": "تبدیل به فرم",
+        "formHeading": "فرم"
       },
       "waitTimer": {
         "heading": "تایمر انتظار",
@@ -628,6 +630,7 @@
         "assigneeInvalidJson": "مسئول وظیفهٔ «{{node}}» JSON معتبر نیست: {{error}}",
         "assigneeTypeInvalid": "مسئول وظیفهٔ «{{node}}» معتبر نیست؛ نوع آن مشخص نشده یا ناشناخته است.",
         "startFormInvalid": "فهرست افراد در «{{node}}» درست نیست: {{error}}",
+        "startFormConflict": "مرحلهٔ شروع «{{node}}» هم فرم دارد و هم فهرست افراد؛ فقط یکی را نگه دارید.",
         "personFieldDuplicate": "نام «{{name}}» برای بیش از یک نفر به کار رفته است.",
         "personFieldUnknown": "مرحلهٔ «{{node}}» فردی به نام «{{name}}» می‌خواهد، اما چنین فیلدی تعریف نشده است.",
         "personFieldReserved": "«{{name}}» نامی رزروشده است و نمی‌تواند فیلد شخص باشد.",
