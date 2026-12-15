@@ -223,6 +223,7 @@
     "rejected": "The submitted values were rejected — check the fields and try again.",
     "failed": "Submitting your action failed. Try again.",
     "engineUnavailable": "This step calls a subflow the engine cannot run yet — contact your workflow admin.",
+    "formInvalid": "Some answers are not valid. Check the form and send it again.",
     "jsonPlaceholder": "JSON value",
     "fields": {
       "outcome": "Decision",

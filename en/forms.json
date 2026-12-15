@@ -1,0 +1,237 @@
+{
+  "list": {
+    "title": "Forms",
+    "new": "New form",
+    "loading": "Loading forms…",
+    "error": "The forms could not be loaded.",
+    "tabs": {
+      "forms": "Forms",
+      "archived": "Archived"
+    },
+    "empty": {
+      "title": "No forms yet",
+      "archived": "No archived forms."
+    },
+    "version": {
+      "none": "Not published yet",
+      "live": "v{{version}}",
+      "liveWithDraft": "v{{version}} live · draft of v{{next}}"
+    },
+    "status": {
+      "draft": "Draft",
+      "published": "Published",
+      "archived": "Archived"
+    },
+    "actions": {
+      "edit": "Edit",
+      "continue": "Continue",
+      "archive": "Archive",
+      "restore": "Restore",
+      "duplicate": "Duplicate"
+    },
+    "create": {
+      "title": "New form",
+      "nameLabel": "Name",
+      "namePlaceholder": "Inspection report",
+      "submit": "Create",
+      "cancel": "Cancel",
+      "error": "The form could not be created."
+    },
+    "actionError": "The form could not be changed.",
+    "summary": "{{published}} published · {{drafts}} draft",
+    "search": "Search…",
+    "duplicate": {
+      "name": "{{name}} (copy)"
+    },
+    "usage": {
+      "none": "Not used",
+      "count_one": "{{count}} workflow",
+      "count_other": "{{count}} workflows"
+    }
+  },
+  "editor": {
+    "back": "Forms",
+    "untitled": "Untitled form",
+    "loading": "Loading the form…",
+    "loadError": "The form could not be loaded.",
+    "notFound": "This form was not found.",
+    "archivedNotice": "This form is archived. Restore it from the list to edit it.",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "saveFailed": "Not saved",
+    "retry": "Try again",
+    "undo": "Undo",
+    "redo": "Redo",
+    "modeEdit": "Edit",
+    "modePreview": "Preview",
+    "publish": "Publish",
+    "badge": {
+      "draft": "Draft",
+      "draftOf": "Draft of v{{next}}",
+      "published": "v{{version}}"
+    },
+    "nameLabel": "Form name",
+    "preview": {
+      "dataTitle": "Test data",
+      "dataInvalid": "This is not valid JSON.",
+      "valuesTitle": "Values this form would save",
+      "empty": "Fill in the form to see its values.",
+      "errorsTitle": "Problems",
+      "errorCount_one": "{{count}} error",
+      "errorCount_other": "{{count}} errors"
+    },
+    "issues": {
+      "title": "This form cannot be published yet",
+      "schemaNotObject": "The form is empty or damaged.",
+      "schemaVersion": "The form was made with an unsupported editor version.",
+      "componentType": "The field type “{{type}}” is not supported.",
+      "groupPath": "A group cannot save its fields under a path.",
+      "optionsNotStatic": "Options must be a fixed list. Options read from a variable are not supported.",
+      "validateNotAllowed": "A validation rule here is not supported.",
+      "keyInvalid": "The key “{{key}}” must start with a letter and use only letters, digits and underscores.",
+      "keyReserved": "The key “{{key}}” is reserved by the workflow.",
+      "keyDuplicate": "The key “{{key}}” is used by more than one field.",
+      "componentIdDuplicate": "Two fields share the same internal id."
+    },
+    "save": "Save",
+    "liveVersion": "Live version"
+  },
+  "publish": {
+    "loading": "Checking what this changes…",
+    "error": "The check could not be run.",
+    "invalid": "Fix the problems in the form first.",
+    "nothing": "There is nothing new to publish.",
+    "diff": {
+      "first": "This is the first version.",
+      "none": "The fields are the same; only layout or labels changed.",
+      "added": "Added",
+      "removed": "Removed",
+      "changed": "Changed",
+      "typeChanged": "type changed",
+      "optionsRemoved": "options removed: {{values}}",
+      "optionsAdded": "options added: {{values}}",
+      "since": "Changes since v{{version}}"
+    },
+    "usage": {
+      "title": "Used by",
+      "workflow": "Workflow",
+      "subflow": "Subflow",
+      "draft": "draft",
+      "revision": "revision {{revision}}",
+      "latest": "Latest",
+      "pinned": "v{{version}}",
+      "latestMoves": "Latest v{{from}} → v{{to}}"
+    },
+    "breaks": {
+      "removedKey": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, which this version removes.",
+      "typeChanged": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, whose type this version changes.",
+      "removedOption": "{{usedBy}}, step “{{step}}”: a condition compares “{{key}}” with “{{value}}”, which this version removes.",
+      "show": "Show"
+    },
+    "cancel": "Cancel",
+    "done": "Published as v{{version}}.",
+    "failed": "The form could not be published.",
+    "titleNamed": "Publish {{name}} v{{version}}?",
+    "confirmVersion": "Publish v{{version}}"
+  },
+  "panel": {
+    "tabs": {
+      "properties": "Properties",
+      "variables": "Variables"
+    },
+    "noSelection": "Select a field",
+    "label": "Label",
+    "text": "Text",
+    "otherLanguages": "Label in other languages",
+    "labelIn": {
+      "en": "Label in English",
+      "fa": "Label in Persian"
+    },
+    "textIn": {
+      "en": "Text in English",
+      "fa": "Text in Persian"
+    },
+    "key": "Key",
+    "keyTip": "Variable name",
+    "keyDuplicate": "Another field already uses this key: {{field}}.",
+    "keyInvalid": "Start with a letter; use letters, digits and underscores.",
+    "keyReserved": "The workflow reserves this key.",
+    "validation": "Validation",
+    "required": "Required",
+    "min": "Minimum",
+    "max": "Maximum",
+    "minLength": "Minimum length",
+    "maxLength": "Maximum length",
+    "rangeError": "Maximum must be at least the minimum.",
+    "lengthError": "Maximum length must be at least the minimum length.",
+    "decimalDigits": "Decimal digits",
+    "step": "Step",
+    "format": "Format",
+    "formatNone": "Any text",
+    "formatEmail": "Email",
+    "formatPhone": "Phone",
+    "defaultValue": "Default value",
+    "none": "None",
+    "options": "Options",
+    "optionValue": "Value",
+    "optionValueDuplicate": "Another option already uses this value.",
+    "addOption": "Add option",
+    "removeOption": "Remove option",
+    "condition": "Condition",
+    "hideIf": "Hide if",
+    "conditionValid": "Valid",
+    "conditionInvalid": "Not a valid expression",
+    "types": {
+      "textfield": "Text field",
+      "textarea": "Text area",
+      "number": "Number",
+      "checkbox": "Checkbox",
+      "checklist": "Checklist",
+      "radio": "Radio",
+      "select": "Select",
+      "datetime": "Date & time",
+      "group": "Group",
+      "text": "Text",
+      "spacer": "Spacer",
+      "separator": "Separator",
+      "attachment": "File upload"
+    }
+  },
+  "runtime": {
+    "required": "Field is required.",
+    "email": "Field must be a valid email.",
+    "phone": "Field must be a valid international phone number (for example +989121234567).",
+    "minLength": "Field must have minimum length of {{value}}.",
+    "maxLength": "Field must have maximum length of {{value}}.",
+    "min": "Field must have minimum value of {{value}}.",
+    "max": "Field must have maximum value of {{value}}.",
+    "dateTimeBoth": "Date and time must both be entered.",
+    "integer": "Value is expected to be an integer.",
+    "decimalOne": "Value is expected to have at most 1 decimal digit.",
+    "decimalN": "Value is expected to have at most {{value}} decimal digits.",
+    "notNumber": "Value is not a number.",
+    "step": "Please select a valid value, the two nearest valid values are {{previousValue}} and {{nextValue}}.",
+    "increment": "Increment",
+    "decrement": "Decrement",
+    "search": "Search",
+    "select": "Select",
+    "noResults": "No results",
+    "allSelected": "All values selected",
+    "skipToSearch": "Skip to search",
+    "noContent": "No content to show.",
+    "nothingToShow": "Nothing to show.",
+    "components": "Components",
+    "searchComponents": "Search components",
+    "noComponents": "No components found.",
+    "dragStart": "Drag and drop components here to start designing.",
+    "dragHere": "Drag and drop components here.",
+    "createElement": "Create {{label}} element",
+    "removeElement": "Remove {{label}}",
+    "groups": {
+      "input": "Input",
+      "selection": "Selection",
+      "presentation": "Presentation",
+      "containers": "Containers"
+    }
+  }
+}

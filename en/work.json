@@ -267,6 +267,7 @@
     "submitting": "Submitting…",
     "submitError": "Couldn't submit your decision. Please try again.",
     "submitErrorEngine": "This step calls a subflow the engine cannot run yet — contact your workflow admin.",
+    "formInvalid": "Some answers are not valid. Check the form and send it again.",
     "submittedTitle": "Submitted",
     "submittedBody": "Your decision has been recorded and the task has advanced.",
     "submittedClosedTitle": "Decision recorded",

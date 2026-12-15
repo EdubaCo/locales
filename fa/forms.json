@@ -1,0 +1,237 @@
+{
+  "list": {
+    "title": "فرم‌ها",
+    "new": "فرم جدید",
+    "loading": "در حال بارگذاری فرم‌ها…",
+    "error": "فرم‌ها بارگذاری نشدند.",
+    "tabs": {
+      "forms": "فرم‌ها",
+      "archived": "بایگانی‌شده"
+    },
+    "empty": {
+      "title": "هنوز فرمی ندارید",
+      "archived": "فرم بایگانی‌شده‌ای نیست."
+    },
+    "version": {
+      "none": "هنوز منتشر نشده",
+      "live": "نسخهٔ {{version}}",
+      "liveWithDraft": "نسخهٔ {{version}} فعال · پیش‌نویس نسخهٔ {{next}}"
+    },
+    "status": {
+      "draft": "پیش‌نویس",
+      "published": "منتشرشده",
+      "archived": "بایگانی‌شده"
+    },
+    "actions": {
+      "edit": "ویرایش",
+      "continue": "ادامه",
+      "archive": "بایگانی",
+      "restore": "بازیابی",
+      "duplicate": "ایجاد کپی"
+    },
+    "create": {
+      "title": "فرم جدید",
+      "nameLabel": "نام",
+      "namePlaceholder": "گزارش بازرسی",
+      "submit": "ایجاد",
+      "cancel": "انصراف",
+      "error": "فرم ساخته نشد."
+    },
+    "actionError": "تغییر فرم انجام نشد.",
+    "summary": "{{published}} منتشرشده · {{drafts}} پیش‌نویس",
+    "search": "جست‌وجو…",
+    "duplicate": {
+      "name": "{{name}} (کپی)"
+    },
+    "usage": {
+      "none": "استفاده نشده",
+      "count_one": "{{count}} گردش‌کار",
+      "count_other": "{{count}} گردش‌کار"
+    }
+  },
+  "editor": {
+    "back": "فرم‌ها",
+    "untitled": "فرم بدون نام",
+    "loading": "در حال بارگذاری فرم…",
+    "loadError": "فرم بارگذاری نشد.",
+    "notFound": "این فرم پیدا نشد.",
+    "archivedNotice": "این فرم بایگانی شده است. برای ویرایش، آن را از فهرست بازیابی کنید.",
+    "saving": "در حال ذخیره…",
+    "saved": "ذخیره شد",
+    "saveFailed": "ذخیره نشد",
+    "retry": "تلاش دوباره",
+    "undo": "واگرد",
+    "redo": "انجام دوباره",
+    "modeEdit": "ویرایش",
+    "modePreview": "پیش‌نمایش",
+    "publish": "انتشار",
+    "badge": {
+      "draft": "پیش‌نویس",
+      "draftOf": "پیش‌نویس نسخهٔ {{next}}",
+      "published": "نسخهٔ {{version}}"
+    },
+    "nameLabel": "نام فرم",
+    "preview": {
+      "dataTitle": "داده‌های آزمایشی",
+      "dataInvalid": "این JSON معتبر نیست.",
+      "valuesTitle": "مقدارهایی که این فرم ذخیره می‌کند",
+      "empty": "فرم را پر کنید تا مقدارها را ببینید.",
+      "errorsTitle": "مشکل‌ها",
+      "errorCount_one": "{{count}} خطا",
+      "errorCount_other": "{{count}} خطا"
+    },
+    "issues": {
+      "title": "این فرم هنوز قابل انتشار نیست",
+      "schemaNotObject": "فرم خالی یا خراب است.",
+      "schemaVersion": "فرم با نسخهٔ پشتیبانی‌نشدهٔ ویرایشگر ساخته شده است.",
+      "componentType": "نوع فیلد «{{type}}» پشتیبانی نمی‌شود.",
+      "groupPath": "گروه نمی‌تواند فیلدهایش را زیر یک مسیر ذخیره کند.",
+      "optionsNotStatic": "گزینه‌ها باید فهرست ثابت باشند. گزینه‌هایی که از یک متغیر خوانده می‌شوند پشتیبانی نمی‌شوند.",
+      "validateNotAllowed": "یکی از قانون‌های اعتبارسنجی اینجا پشتیبانی نمی‌شود.",
+      "keyInvalid": "کلید «{{key}}» باید با حرف شروع شود و فقط حرف، رقم و زیرخط داشته باشد.",
+      "keyReserved": "کلید «{{key}}» برای گردش‌کار رزرو شده است.",
+      "keyDuplicate": "کلید «{{key}}» در بیش از یک فیلد استفاده شده است.",
+      "componentIdDuplicate": "دو فیلد شناسهٔ داخلی یکسان دارند."
+    },
+    "save": "ذخیره",
+    "liveVersion": "نسخهٔ منتشرشده"
+  },
+  "publish": {
+    "loading": "در حال بررسی اثر این تغییر…",
+    "error": "بررسی انجام نشد.",
+    "invalid": "اول مشکل‌های فرم را برطرف کنید.",
+    "nothing": "چیز جدیدی برای انتشار نیست.",
+    "diff": {
+      "first": "این نخستین نسخه است.",
+      "none": "فیلدها همان‌اند؛ فقط چیدمان یا برچسب‌ها تغییر کرده است.",
+      "added": "اضافه شد",
+      "removed": "حذف شد",
+      "changed": "تغییر کرد",
+      "typeChanged": "نوع تغییر کرد",
+      "optionsRemoved": "گزینه‌های حذف‌شده: {{values}}",
+      "optionsAdded": "گزینه‌های اضافه‌شده: {{values}}",
+      "since": "تغییرها نسبت به نسخهٔ {{version}}"
+    },
+    "usage": {
+      "title": "مورد استفاده در",
+      "workflow": "گردش‌کار",
+      "subflow": "زیرگردش",
+      "draft": "پیش‌نویس",
+      "revision": "بازنگری {{revision}}",
+      "latest": "آخرین نسخه",
+      "pinned": "نسخهٔ {{version}}",
+      "latestMoves": "آخرین نسخه · {{from}} ← {{to}}"
+    },
+    "breaks": {
+      "removedKey": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را می‌خواند و این نسخه آن را حذف می‌کند.",
+      "typeChanged": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را می‌خواند و این نسخه نوع آن را عوض می‌کند.",
+      "removedOption": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را با گزینهٔ «{{value}}» مقایسه می‌کند که در این نسخه حذف می‌شود.",
+      "show": "نمایش"
+    },
+    "cancel": "انصراف",
+    "done": "به‌صورت نسخهٔ {{version}} منتشر شد.",
+    "failed": "فرم منتشر نشد.",
+    "titleNamed": "انتشار نسخهٔ {{version}} فرم {{name}}؟",
+    "confirmVersion": "انتشار نسخهٔ {{version}}"
+  },
+  "panel": {
+    "tabs": {
+      "properties": "ویژگی‌ها",
+      "variables": "متغیرها"
+    },
+    "noSelection": "یک فیلد را انتخاب کنید",
+    "label": "برچسب",
+    "text": "متن",
+    "otherLanguages": "برچسب به زبان‌های دیگر",
+    "labelIn": {
+      "en": "برچسب به انگلیسی",
+      "fa": "برچسب به فارسی"
+    },
+    "textIn": {
+      "en": "متن به انگلیسی",
+      "fa": "متن به فارسی"
+    },
+    "key": "کلید (نام متغیر)",
+    "keyTip": "نام متغیر",
+    "keyDuplicate": "فیلد دیگری از این کلید استفاده می‌کند: {{field}}.",
+    "keyInvalid": "با حرف شروع کنید؛ فقط حرف، رقم و زیرخط مجاز است.",
+    "keyReserved": "این کلید برای گردش‌کار رزرو شده است.",
+    "validation": "اعتبارسنجی",
+    "required": "الزامی",
+    "min": "حداقل",
+    "max": "حداکثر",
+    "minLength": "حداقل طول",
+    "maxLength": "حداکثر طول",
+    "rangeError": "حداکثر نباید از حداقل کمتر باشد.",
+    "lengthError": "حداکثر طول نباید از حداقل طول کمتر باشد.",
+    "decimalDigits": "ارقام اعشار",
+    "step": "گام",
+    "format": "قالب",
+    "formatNone": "هر متن",
+    "formatEmail": "ایمیل",
+    "formatPhone": "تلفن",
+    "defaultValue": "مقدار پیش‌فرض",
+    "none": "هیچ‌کدام",
+    "options": "گزینه‌ها",
+    "optionValue": "مقدار",
+    "optionValueDuplicate": "گزینهٔ دیگری از این مقدار استفاده می‌کند.",
+    "addOption": "افزودن گزینه",
+    "removeOption": "حذف گزینه",
+    "condition": "شرط",
+    "hideIf": "شرط پنهان شدن",
+    "conditionValid": "معتبر",
+    "conditionInvalid": "عبارت معتبر نیست",
+    "types": {
+      "textfield": "فیلد متن",
+      "textarea": "متن چندخطی",
+      "number": "عدد",
+      "checkbox": "کادر انتخاب",
+      "checklist": "چندانتخابی",
+      "radio": "گزینهٔ رادیویی",
+      "select": "فهرست کشویی",
+      "datetime": "تاریخ و زمان",
+      "group": "گروه",
+      "text": "متن ثابت",
+      "spacer": "فاصله",
+      "separator": "جداکننده",
+      "attachment": "بارگذاری فایل"
+    }
+  },
+  "runtime": {
+    "required": "پر کردن این فیلد الزامی است.",
+    "email": "یک ایمیل معتبر وارد کنید.",
+    "phone": "یک شمارهٔ تلفن بین‌المللی معتبر وارد کنید (مثلاً ‎+989121234567).",
+    "minLength": "طول متن باید دست‌کم {{value}} نویسه باشد.",
+    "maxLength": "طول متن نباید بیشتر از {{value}} نویسه باشد.",
+    "min": "مقدار نباید کمتر از {{value}} باشد.",
+    "max": "مقدار نباید بیشتر از {{value}} باشد.",
+    "dateTimeBoth": "هم تاریخ و هم ساعت را وارد کنید.",
+    "integer": "مقدار باید عدد صحیح باشد.",
+    "decimalOne": "حداکثر یک رقم اعشار مجاز است.",
+    "decimalN": "حداکثر {{value}} رقم اعشار مجاز است.",
+    "notNumber": "مقدار باید عدد باشد.",
+    "step": "مقدار معتبر نیست؛ نزدیک‌ترین مقدارهای مجاز {{previousValue}} و {{nextValue}} هستند.",
+    "increment": "افزایش",
+    "decrement": "کاهش",
+    "search": "جست‌وجو",
+    "select": "انتخاب",
+    "noResults": "نتیجه‌ای پیدا نشد",
+    "allSelected": "همهٔ مقدارها انتخاب شده‌اند",
+    "skipToSearch": "رفتن به جست‌وجو",
+    "noContent": "محتوایی برای نمایش نیست.",
+    "nothingToShow": "چیزی برای نمایش نیست.",
+    "components": "اجزا",
+    "searchComponents": "جست‌وجوی اجزا",
+    "noComponents": "جزئی پیدا نشد.",
+    "dragStart": "برای شروع طراحی، اجزا را به اینجا بکشید و رها کنید.",
+    "dragHere": "اجزا را به اینجا بکشید و رها کنید.",
+    "createElement": "افزودن {{label}}",
+    "removeElement": "حذف {{label}}",
+    "groups": {
+      "input": "ورودی",
+      "selection": "انتخاب",
+      "presentation": "نمایش",
+      "containers": "گروه‌بندی"
+    }
+  }
+}

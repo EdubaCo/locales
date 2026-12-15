@@ -140,6 +140,7 @@
     },
     "chips": {
       "noAssignee": "No assignee",
+      "form": "Form",
       "hours": "{{n}} h",
       "person": "A person",
       "group": "A group",
@@ -215,6 +216,18 @@
       "configuration": "Configuration",
       "noConfig": "This block has no configuration.",
       "selectPlaceholder": "Select…",
+      "form": {
+        "title": "Form",
+        "none": "None",
+        "unavailable": "Form not available",
+        "version": "Version",
+        "latestPublished": "Latest published · v{{n}}",
+        "versionN": "v{{n}}",
+        "open": "Open in form editor",
+        "variables": "Variables",
+        "convert": "Convert to form",
+        "convertFailed": "The form could not be created."
+      },
       "selector": {
         "all": "All of the task's documents",
         "tag": "Documents in one folder",
@@ -427,6 +440,7 @@
         "definitionId": "Workflow",
         "definitionIds": "Workflows",
         "fields": "Fields",
+        "form": "Form",
         "inputs": "Inputs",
         "nodeIds": "Steps",
         "outcomeIcons": "Outcome icons",

@@ -140,6 +140,7 @@
     },
     "chips": {
       "noAssignee": "بدون مسئول",
+      "form": "فرم",
       "hours": "{{n}} ساعت",
       "person": "یک نفر",
       "group": "یک گروه",
@@ -215,6 +216,18 @@
       "configuration": "پیکربندی",
       "noConfig": "این بلوک تنظیماتی ندارد.",
       "selectPlaceholder": "انتخاب…",
+      "form": {
+        "title": "فرم",
+        "none": "هیچ‌کدام",
+        "unavailable": "فرم در دسترس نیست",
+        "version": "نسخه",
+        "latestPublished": "آخرین نسخهٔ منتشرشده · {{n}}",
+        "versionN": "نسخهٔ {{n}}",
+        "open": "باز کردن در ویرایشگر فرم",
+        "variables": "متغیرها",
+        "convert": "تبدیل به فرم",
+        "convertFailed": "فرم ساخته نشد."
+      },
       "selector": {
         "all": "همهٔ اسناد این وظیفه",
         "tag": "اسناد یک پوشه",
@@ -427,6 +440,7 @@
         "definitionId": "گردش‌کار",
         "definitionIds": "گردش‌کارها",
         "fields": "فیلدها",
+        "form": "فرم",
         "inputs": "ورودی‌ها",
         "nodeIds": "مرحله‌ها",
         "outcomeIcons": "نمادهای نتیجه",
