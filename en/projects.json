@@ -1,18 +1,13 @@
 {
   "title": "Projects",
-  "subtitle": "Containers grouping tasks and product runs.",
   "newProject": "New project",
   "search": "Search projects…",
   "error": "Failed to load projects.",
   "stats": {
     "activeProjects": "Active projects",
-    "activeProjectsSub": "not archived",
     "openTasks": "Open tasks",
-    "openTasksSub": "across all projects",
     "runningRuns": "Running runs",
-    "runningRunsSub": "engine-backed",
-    "slaBreaches": "SLA breaches",
-    "slaBreachesSub": "needs attention"
+    "slaBreaches": "SLA breaches"
   },
   "filters": {
     "heading": "Filters",
@@ -27,13 +22,14 @@
   },
   "status": {
     "active": "Active",
+    "done": "Done",
     "archived": "Archived"
   },
   "card": {
     "tasks": "Tasks",
     "runs": "Runs",
     "breaches": "Breaches",
-    "started": "Started {{date}}",
+    "dates": "Start – target",
     "noCustomer": "No customer",
     "pin": "Pin project",
     "unpin": "Unpin project"
@@ -48,8 +44,7 @@
     "body": "No projects match the current filters. Try widening or clearing them."
   },
   "newProjectCard": {
-    "title": "New project",
-    "sub": "Add a portfolio container"
+    "title": "New project"
   },
   "create": {
     "title": "New project",
@@ -62,6 +57,7 @@
     "customerPlaceholder": "e.g. Acme Corp",
     "optional": "optional",
     "descriptionLabel": "Description",
+    "targetDateLabel": "Target date",
     "workflowLabel": "Workflow",
     "workflowNone": "No workflow",
     "workflowOption": "{{name}} (v{{number}})",

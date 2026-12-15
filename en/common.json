@@ -147,5 +147,10 @@
       "loadError": "Your status could not be loaded.",
       "locked": "Your admin has turned off status editing for you."
     }
+  },
+  "deadlines": {
+    "onTime": "On time",
+    "dueSoon": "Due soon",
+    "late": "Late"
   }
 }

@@ -1,18 +1,13 @@
 {
   "title": "پروژه‌ها",
-  "subtitle": "هر پروژه وظایف و اجراهای محصول مرتبط را کنار هم نگه می‌دارد.",
   "newProject": "پروژهٔ جدید",
   "search": "جست‌وجوی پروژه‌ها…",
   "error": "بارگذاری پروژه‌ها ناموفق بود.",
   "stats": {
     "activeProjects": "پروژه‌های فعال",
-    "activeProjectsSub": "بایگانی‌نشده",
     "openTasks": "وظایف باز",
-    "openTasksSub": "در همهٔ پروژه‌ها",
     "runningRuns": "اجراهای فعال",
-    "runningRunsSub": "روی موتور گردش‌کار",
-    "slaBreaches": "موارد نقض SLA",
-    "slaBreachesSub": "نیاز به رسیدگی"
+    "slaBreaches": "موارد نقض SLA"
   },
   "filters": {
     "heading": "فیلترها",
@@ -27,13 +22,14 @@
   },
   "status": {
     "active": "فعال",
+    "done": "تکمیل‌شده",
     "archived": "بایگانی‌شده"
   },
   "card": {
     "tasks": "وظایف",
     "runs": "اجراها",
     "breaches": "نقض‌ها",
-    "started": "شروع: {{date}}",
+    "dates": "شروع – پایان",
     "noCustomer": "بدون مشتری",
     "pin": "سنجاق کردن پروژه",
     "unpin": "لغو سنجاق پروژه"
@@ -48,8 +44,7 @@
     "body": "پروژه‌ای با فیلترهای فعلی پیدا نشد. فیلترها را کمتر کنید یا پاک کنید."
   },
   "newProjectCard": {
-    "title": "پروژهٔ جدید",
-    "sub": "افزودن یک پروژهٔ تازه"
+    "title": "پروژهٔ جدید"
   },
   "create": {
     "title": "پروژهٔ جدید",
@@ -62,6 +57,7 @@
     "customerPlaceholder": "مثال: شرکت Acme",
     "optional": "اختیاری",
     "descriptionLabel": "توضیحات",
+    "targetDateLabel": "تاریخ پایان",
     "workflowLabel": "گردش‌کار",
     "workflowNone": "بدون گردش‌کار",
     "workflowOption": "{{name}} (نسخهٔ {{number}})",
