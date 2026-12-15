@@ -440,6 +440,7 @@
         "definitionId": "Workflow",
         "definitionIds": "Workflows",
         "fields": "Fields",
+        "form": "Form",
         "inputs": "Inputs",
         "nodeIds": "Steps",
         "outcomeIcons": "Outcome icons",
