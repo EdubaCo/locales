@@ -224,7 +224,9 @@
         "latest": "Latest",
         "versionN": "v{{n}}",
         "open": "Open in editor",
-        "variables": "Variables"
+        "variables": "Variables",
+        "convert": "Convert to form",
+        "convertFailed": "The form could not be created."
       },
       "selector": {
         "all": "All of the task's documents",

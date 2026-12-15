@@ -224,7 +224,9 @@
         "latest": "آخرین",
         "versionN": "نسخهٔ {{n}}",
         "open": "باز کردن در ویرایشگر",
-        "variables": "متغیرها"
+        "variables": "متغیرها",
+        "convert": "تبدیل به فرم",
+        "convertFailed": "فرم ساخته نشد."
       },
       "selector": {
         "all": "همهٔ اسناد این وظیفه",
