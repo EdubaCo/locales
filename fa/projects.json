@@ -56,19 +56,19 @@
     "pick": "برچسب‌های دیگر شما",
     "remove": "حذف #{{tag}}",
     "done": "تمام",
-    "saveError": "برچسب‌ها ذخیره نشد. دوباره امتحان کنید."
+    "saveError": "برچسب‌ها ذخیره نشدند. دوباره امتحان کنید."
   },
   "sort": {
     "label": "مرتب‌سازی",
     "trigger": "مرتب‌سازی: {{key}}",
-    "targetDate": "تاریخ پایان",
+    "targetDate": "تاریخ پایان برنامه‌ریزی‌شده",
     "startDate": "تاریخ شروع",
     "timeRemaining": "زمان باقی‌مانده",
     "delay": "تأخیر",
     "critical": "فعالیت‌های بحرانی",
     "progress": "پیشرفت",
     "budget": "بودجه",
-    "later": "به‌زودی",
+    "later": "در آینده",
     "asc": "صعودی",
     "desc": "نزولی",
     "direction": "جهت مرتب‌سازی"
@@ -82,7 +82,7 @@
     "tasks": "وظایف",
     "runs": "اجراها",
     "breaches": "نقض‌ها",
-    "dates": "شروع – پایان",
+    "dates": "شروع – پایان برنامه‌ریزی‌شده",
     "pin": "سنجاق کردن پروژه",
     "unpin": "لغو سنجاق پروژه",
     "menu": "کارهای پروژه"
@@ -110,7 +110,7 @@
     "customerPlaceholder": "مثال: شرکت Acme",
     "optional": "اختیاری",
     "descriptionLabel": "توضیحات",
-    "targetDateLabel": "تاریخ پایان",
+    "targetDateLabel": "تاریخ پایان برنامه‌ریزی‌شده",
     "owningUnitLabel": "واحد مالک",
     "owningUnitNone": "بدون واحد",
     "workflowLabel": "گردش‌کار",
