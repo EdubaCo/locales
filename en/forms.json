@@ -195,6 +195,31 @@
       "spacer": "Spacer",
       "separator": "Separator",
       "attachment": "File upload"
+    },
+    "source": {
+      "label": "Options come from",
+      "static": "A list I write",
+      "member": "People",
+      "role": "Roles",
+      "group": "Groups",
+      "document": "Task documents",
+      "project": "Projects",
+      "task": "Tasks",
+      "limitRole": "Only people with this role",
+      "limitGroup": "Only people in this group"
+    },
+    "prefill": {
+      "label": "Starting value",
+      "none": "Nothing",
+      "me": {
+        "name": "Name of the person filling in the form"
+      },
+      "task": {
+        "name": "Task name"
+      },
+      "today": "Today's date",
+      "answer": "An earlier answer",
+      "answerKey": "Key of that answer"
     }
   },
   "runtime": {

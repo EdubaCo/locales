@@ -418,7 +418,9 @@
         "role": "Limit to role",
         "anyMember": "Anyone in the workspace",
         "remove": "Remove",
-        "add": "Add a person"
+        "add": "Add a person",
+        "convert": "Convert to form",
+        "formHeading": "Form"
       },
       "waitTimer": {
         "heading": "Wait timer",
@@ -628,6 +630,7 @@
         "assigneeInvalidJson": "The assignee of '{{node}}' is not valid JSON: {{error}}",
         "assigneeTypeInvalid": "The assignee of '{{node}}' is not valid: its type is missing or unknown.",
         "startFormInvalid": "The people list on '{{node}}' is not valid: {{error}}",
+        "startFormConflict": "The start step '{{node}}' has both a form and a people list. Keep one.",
         "personFieldDuplicate": "The name '{{name}}' is used for more than one person.",
         "personFieldUnknown": "Step '{{node}}' follows a person named '{{name}}', but no person field has that name.",
         "personFieldReserved": "'{{name}}' is reserved and cannot name a person.",
