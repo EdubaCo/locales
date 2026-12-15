@@ -15,7 +15,7 @@
     "version": {
       "none": "هنوز منتشر نشده",
       "live": "نسخهٔ {{version}}",
-      "liveWithDraft": "نسخهٔ {{version}} در دسترس · پیش‌نویس نسخهٔ {{next}}"
+      "liveWithDraft": "نسخهٔ {{version}} فعال · پیش‌نویس نسخهٔ {{next}}"
     },
     "status": {
       "draft": "پیش‌نویس",
@@ -39,7 +39,7 @@
     },
     "actionError": "تغییر فرم انجام نشد.",
     "summary": "{{published}} منتشرشده · {{drafts}} پیش‌نویس",
-    "search": "جستجو…",
+    "search": "جست‌وجو…",
     "duplicate": {
       "name": "{{name}} (کپی)"
     },
@@ -61,7 +61,7 @@
     "saveFailed": "ذخیره نشد",
     "retry": "تلاش دوباره",
     "undo": "واگرد",
-    "redo": "ازنو",
+    "redo": "انجام دوباره",
     "modeEdit": "ویرایش",
     "modePreview": "پیش‌نمایش",
     "publish": "انتشار",
@@ -125,7 +125,7 @@
     "breaks": {
       "removedKey": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را می‌خواند و این نسخه آن را حذف می‌کند.",
       "typeChanged": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را می‌خواند و این نسخه نوع آن را عوض می‌کند.",
-      "removedOption": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را با «{{value}}» مقایسه می‌کند و این نسخه آن را حذف می‌کند.",
+      "removedOption": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را با گزینهٔ «{{value}}» مقایسه می‌کند که در این نسخه حذف می‌شود.",
       "show": "نمایش"
     },
     "cancel": "انصراف",
@@ -178,7 +178,7 @@
     "addOption": "افزودن گزینه",
     "removeOption": "حذف گزینه",
     "condition": "شرط",
-    "hideIf": "پنهان شود اگر",
+    "hideIf": "شرط پنهان شدن",
     "conditionValid": "معتبر",
     "conditionInvalid": "عبارت معتبر نیست",
     "types": {
@@ -213,18 +213,18 @@
     "step": "مقدار معتبر نیست؛ نزدیک‌ترین مقدارهای مجاز {{previousValue}} و {{nextValue}} هستند.",
     "increment": "افزایش",
     "decrement": "کاهش",
-    "search": "جستجو",
+    "search": "جست‌وجو",
     "select": "انتخاب",
     "noResults": "نتیجه‌ای پیدا نشد",
     "allSelected": "همهٔ مقدارها انتخاب شده‌اند",
-    "skipToSearch": "رفتن به جستجو",
+    "skipToSearch": "رفتن به جست‌وجو",
     "noContent": "محتوایی برای نمایش نیست.",
     "nothingToShow": "چیزی برای نمایش نیست.",
     "components": "اجزا",
-    "searchComponents": "جستجوی اجزا",
+    "searchComponents": "جست‌وجوی اجزا",
     "noComponents": "جزئی پیدا نشد.",
-    "dragStart": "برای شروع طراحی، اجزا را به اینجا بکشید.",
-    "dragHere": "اجزا را به اینجا بکشید.",
+    "dragStart": "برای شروع طراحی، اجزا را به اینجا بکشید و رها کنید.",
+    "dragHere": "اجزا را به اینجا بکشید و رها کنید.",
     "createElement": "افزودن {{label}}",
     "removeElement": "حذف {{label}}",
     "groups": {
