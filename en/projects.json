@@ -1,18 +1,22 @@
 {
   "title": "Projects",
-  "subtitle": "Containers grouping tasks and product runs.",
   "newProject": "New project",
   "search": "Search projects…",
   "error": "Failed to load projects.",
   "stats": {
     "activeProjects": "Active projects",
-    "activeProjectsSub": "not archived",
     "openTasks": "Open tasks",
-    "openTasksSub": "across all projects",
     "runningRuns": "Running runs",
-    "runningRunsSub": "engine-backed",
     "slaBreaches": "SLA breaches",
-    "slaBreachesSub": "needs attention"
+    "short": {
+      "activeProjects": "Active",
+      "openTasks": "Open tasks",
+      "runningRuns": "Running",
+      "slaBreaches": "Breaches"
+    }
+  },
+  "counters": {
+    "label": "Summary"
   },
   "filters": {
     "heading": "Filters",
@@ -23,20 +27,65 @@
     "from": "From",
     "to": "To",
     "count": "{{count}} projects",
-    "clear": "Clear filters"
+    "clear": "Clear filters",
+    "button": "Filter",
+    "clearAll": "Clear all",
+    "remove": "Remove {{label}}"
+  },
+  "chips": {
+    "status": "Status: {{value}}",
+    "customer": "Customer: {{value}}",
+    "from": "From {{date}}",
+    "to": "To {{date}}",
+    "search": "Search: {{value}}"
+  },
+  "folders": {
+    "heading": "Folders",
+    "asideLabel": "Folders and tags",
+    "all": "All projects",
+    "expand": "Expand {{name}}",
+    "collapse": "Collapse {{name}}",
+    "close": "Close",
+    "unknown": "Folder"
+  },
+  "tags": {
+    "mine": "My tags",
+    "edit": "Edit tags",
+    "placeholder": "New tag",
+    "add": "Add",
+    "pick": "Your other tags",
+    "remove": "Remove #{{tag}}",
+    "done": "Done",
+    "saveError": "Could not save the tags. Please try again."
+  },
+  "sort": {
+    "label": "Sort",
+    "trigger": "Sort: {{key}}",
+    "targetDate": "Target date",
+    "startDate": "Start date",
+    "timeRemaining": "Time remaining",
+    "delay": "Delay",
+    "critical": "Critical activities",
+    "progress": "Progress",
+    "budget": "Budget",
+    "later": "Later",
+    "asc": "Asc",
+    "desc": "Desc",
+    "direction": "Sort direction"
   },
   "status": {
     "active": "Active",
+    "done": "Done",
     "archived": "Archived"
   },
   "card": {
     "tasks": "Tasks",
     "runs": "Runs",
     "breaches": "Breaches",
-    "started": "Started {{date}}",
-    "noCustomer": "No customer",
+    "dates": "Start – target",
     "pin": "Pin project",
-    "unpin": "Unpin project"
+    "unpin": "Unpin project",
+    "menu": "Project actions"
   },
   "empty": {
     "title": "No projects yet",
@@ -48,8 +97,7 @@
     "body": "No projects match the current filters. Try widening or clearing them."
   },
   "newProjectCard": {
-    "title": "New project",
-    "sub": "Add a portfolio container"
+    "title": "New project"
   },
   "create": {
     "title": "New project",
@@ -62,6 +110,9 @@
     "customerPlaceholder": "e.g. Acme Corp",
     "optional": "optional",
     "descriptionLabel": "Description",
+    "targetDateLabel": "Target date",
+    "owningUnitLabel": "Owning unit",
+    "owningUnitNone": "No unit",
     "workflowLabel": "Workflow",
     "workflowNone": "No workflow",
     "workflowOption": "{{name}} (v{{number}})",
@@ -79,8 +130,7 @@
     "pin": "Pin",
     "unpin": "Unpin",
     "edit": "Edit",
-    "editHint": "Edit the project description",
-    "started": "Started {{date}}",
+    "editProject": "Edit project",
     "loadError": "Failed to load this project.",
     "notFound": "Project not found",
     "notFoundBody": "This project may have been removed, or you may not have access to it.",
@@ -179,17 +229,13 @@
       "workflowRevision": "v{{from}} → v{{to}}"
     },
     "description": "Description",
-    "noDescription": "No description yet.",
-    "editDescription": "Edit description",
+    "showDescription": "Show description",
+    "hideDescription": "Hide description",
     "descriptionPlaceholder": "Add a short project brief…",
     "save": "Save",
     "saving": "Saving…",
     "cancel": "Cancel",
-    "editError": "Couldn't save the description. Please try again.",
-    "roundProgress": {
-      "label": "Round {{round}} — {{completed}} of {{enrolled}} done",
-      "hint": "Enrolled tasks completed in the current round"
-    },
+    "editError": "Couldn't save the project. Please try again.",
     "reopen": {
       "selectColumn": "Select for reopening",
       "selectTask": "Select {{name}} to reopen",

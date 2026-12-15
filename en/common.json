@@ -108,8 +108,7 @@
     "admin": "Admin",
     "automation": "Automation",
     "unit": "Org unit",
-    "unitHead": "Unit head",
-    "unitHeadLine": "Unit head: {{name}}",
+    "unitWithHead": "Org unit · unit head",
     "email": "Email",
     "phone": "Phone",
     "location": "Location",
@@ -148,5 +147,10 @@
       "loadError": "Your status could not be loaded.",
       "locked": "Your admin has turned off status editing for you."
     }
+  },
+  "deadlines": {
+    "onTime": "On time",
+    "dueSoon": "Due soon",
+    "late": "Late"
   }
 }

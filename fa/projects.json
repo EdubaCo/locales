@@ -1,18 +1,22 @@
 {
   "title": "پروژه‌ها",
-  "subtitle": "هر پروژه وظایف و اجراهای محصول مرتبط را کنار هم نگه می‌دارد.",
   "newProject": "پروژهٔ جدید",
   "search": "جست‌وجوی پروژه‌ها…",
   "error": "بارگذاری پروژه‌ها ناموفق بود.",
   "stats": {
     "activeProjects": "پروژه‌های فعال",
-    "activeProjectsSub": "بایگانی‌نشده",
     "openTasks": "وظایف باز",
-    "openTasksSub": "در همهٔ پروژه‌ها",
     "runningRuns": "اجراهای فعال",
-    "runningRunsSub": "روی موتور گردش‌کار",
     "slaBreaches": "موارد نقض SLA",
-    "slaBreachesSub": "نیاز به رسیدگی"
+    "short": {
+      "activeProjects": "فعال",
+      "openTasks": "وظایف باز",
+      "runningRuns": "در جریان",
+      "slaBreaches": "نقض SLA"
+    }
+  },
+  "counters": {
+    "label": "خلاصه"
   },
   "filters": {
     "heading": "فیلترها",
@@ -23,20 +27,65 @@
     "from": "از",
     "to": "تا",
     "count": "{{count}} پروژه",
-    "clear": "پاک کردن فیلترها"
+    "clear": "پاک کردن فیلترها",
+    "button": "فیلتر",
+    "clearAll": "پاک کردن همه",
+    "remove": "حذف {{label}}"
+  },
+  "chips": {
+    "status": "وضعیت: {{value}}",
+    "customer": "مشتری: {{value}}",
+    "from": "از {{date}}",
+    "to": "تا {{date}}",
+    "search": "جست‌وجو: {{value}}"
+  },
+  "folders": {
+    "heading": "پوشه‌ها",
+    "asideLabel": "پوشه‌ها و برچسب‌ها",
+    "all": "همهٔ پروژه‌ها",
+    "expand": "باز کردن {{name}}",
+    "collapse": "بستن {{name}}",
+    "close": "بستن",
+    "unknown": "پوشه"
+  },
+  "tags": {
+    "mine": "برچسب‌های من",
+    "edit": "ویرایش برچسب‌ها",
+    "placeholder": "برچسب تازه",
+    "add": "افزودن",
+    "pick": "برچسب‌های دیگر شما",
+    "remove": "حذف #{{tag}}",
+    "done": "تمام",
+    "saveError": "برچسب‌ها ذخیره نشدند. دوباره امتحان کنید."
+  },
+  "sort": {
+    "label": "مرتب‌سازی",
+    "trigger": "مرتب‌سازی: {{key}}",
+    "targetDate": "تاریخ پایان برنامه‌ریزی‌شده",
+    "startDate": "تاریخ شروع",
+    "timeRemaining": "زمان باقی‌مانده",
+    "delay": "تأخیر",
+    "critical": "فعالیت‌های بحرانی",
+    "progress": "پیشرفت",
+    "budget": "بودجه",
+    "later": "در آینده",
+    "asc": "صعودی",
+    "desc": "نزولی",
+    "direction": "جهت مرتب‌سازی"
   },
   "status": {
     "active": "فعال",
+    "done": "تکمیل‌شده",
     "archived": "بایگانی‌شده"
   },
   "card": {
     "tasks": "وظایف",
     "runs": "اجراها",
     "breaches": "نقض‌ها",
-    "started": "شروع: {{date}}",
-    "noCustomer": "بدون مشتری",
+    "dates": "شروع – پایان برنامه‌ریزی‌شده",
     "pin": "سنجاق کردن پروژه",
-    "unpin": "لغو سنجاق پروژه"
+    "unpin": "لغو سنجاق پروژه",
+    "menu": "کارهای پروژه"
   },
   "empty": {
     "title": "هنوز پروژه‌ای ندارید",
@@ -48,8 +97,7 @@
     "body": "پروژه‌ای با فیلترهای فعلی پیدا نشد. فیلترها را کمتر کنید یا پاک کنید."
   },
   "newProjectCard": {
-    "title": "پروژهٔ جدید",
-    "sub": "افزودن یک پروژهٔ تازه"
+    "title": "پروژهٔ جدید"
   },
   "create": {
     "title": "پروژهٔ جدید",
@@ -62,6 +110,9 @@
     "customerPlaceholder": "مثال: شرکت Acme",
     "optional": "اختیاری",
     "descriptionLabel": "توضیحات",
+    "targetDateLabel": "تاریخ پایان برنامه‌ریزی‌شده",
+    "owningUnitLabel": "واحد مالک",
+    "owningUnitNone": "بدون واحد",
     "workflowLabel": "گردش‌کار",
     "workflowNone": "بدون گردش‌کار",
     "workflowOption": "{{name}} (نسخهٔ {{number}})",
@@ -79,8 +130,7 @@
     "pin": "سنجاق کردن",
     "unpin": "لغو سنجاق",
     "edit": "ویرایش",
-    "editHint": "ویرایش توضیحات پروژه",
-    "started": "شروع: {{date}}",
+    "editProject": "ویرایش پروژه",
     "loadError": "پروژه بارگذاری نشد.",
     "notFound": "پروژه پیدا نشد",
     "notFoundBody": "ممکن است این پروژه حذف شده باشد یا به آن دسترسی نداشته باشید.",
@@ -179,17 +229,13 @@
       "workflowRevision": "نسخهٔ {{from}} ← نسخهٔ {{to}}"
     },
     "description": "توضیحات",
-    "noDescription": "هنوز توضیحی ثبت نشده است.",
-    "editDescription": "ویرایش توضیحات",
+    "showDescription": "نمایش توضیحات",
+    "hideDescription": "پنهان کردن توضیحات",
     "descriptionPlaceholder": "یک توضیح کوتاه دربارهٔ پروژه بنویسید…",
     "save": "ذخیره",
     "saving": "در حال ذخیره…",
     "cancel": "انصراف",
-    "editError": "توضیحات ذخیره نشد. لطفاً دوباره تلاش کنید.",
-    "roundProgress": {
-      "label": "دور {{round}} — {{completed}} از {{enrolled}} انجام شد",
-      "hint": "وظایفی که در دور جاری کامل شده‌اند"
-    },
+    "editError": "تغییرات پروژه ذخیره نشد. لطفاً دوباره تلاش کنید.",
     "reopen": {
       "selectColumn": "انتخاب برای بازگشایی",
       "selectTask": "انتخاب {{name}} برای بازگشایی",
