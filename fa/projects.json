@@ -39,6 +39,25 @@
     "to": "تا {{date}}",
     "search": "جست‌وجو: {{value}}"
   },
+  "folders": {
+    "heading": "پوشه‌ها",
+    "asideLabel": "پوشه‌ها و برچسب‌ها",
+    "all": "همهٔ پروژه‌ها",
+    "expand": "باز کردن {{name}}",
+    "collapse": "بستن {{name}}",
+    "close": "بستن",
+    "unknown": "پوشه"
+  },
+  "tags": {
+    "mine": "برچسب‌های من",
+    "edit": "ویرایش برچسب‌ها",
+    "placeholder": "برچسب تازه",
+    "add": "افزودن",
+    "pick": "برچسب‌های دیگر شما",
+    "remove": "حذف #{{tag}}",
+    "done": "تمام",
+    "saveError": "برچسب‌ها ذخیره نشد. دوباره امتحان کنید."
+  },
   "sort": {
     "label": "مرتب‌سازی",
     "trigger": "مرتب‌سازی: {{key}}",
@@ -65,7 +84,8 @@
     "breaches": "نقض‌ها",
     "dates": "شروع – پایان",
     "pin": "سنجاق کردن پروژه",
-    "unpin": "لغو سنجاق پروژه"
+    "unpin": "لغو سنجاق پروژه",
+    "menu": "کارهای پروژه"
   },
   "empty": {
     "title": "هنوز پروژه‌ای ندارید",
@@ -91,6 +111,8 @@
     "optional": "اختیاری",
     "descriptionLabel": "توضیحات",
     "targetDateLabel": "تاریخ پایان",
+    "owningUnitLabel": "واحد مالک",
+    "owningUnitNone": "بدون واحد",
     "workflowLabel": "گردش‌کار",
     "workflowNone": "بدون گردش‌کار",
     "workflowOption": "{{name}} (نسخهٔ {{number}})",

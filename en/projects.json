@@ -39,6 +39,25 @@
     "to": "To {{date}}",
     "search": "Search: {{value}}"
   },
+  "folders": {
+    "heading": "Folders",
+    "asideLabel": "Folders and tags",
+    "all": "All projects",
+    "expand": "Expand {{name}}",
+    "collapse": "Collapse {{name}}",
+    "close": "Close",
+    "unknown": "Folder"
+  },
+  "tags": {
+    "mine": "My tags",
+    "edit": "Edit tags",
+    "placeholder": "New tag",
+    "add": "Add",
+    "pick": "Your other tags",
+    "remove": "Remove #{{tag}}",
+    "done": "Done",
+    "saveError": "Could not save the tags. Please try again."
+  },
   "sort": {
     "label": "Sort",
     "trigger": "Sort: {{key}}",
@@ -65,7 +84,8 @@
     "breaches": "Breaches",
     "dates": "Start – target",
     "pin": "Pin project",
-    "unpin": "Unpin project"
+    "unpin": "Unpin project",
+    "menu": "Project actions"
   },
   "empty": {
     "title": "No projects yet",
@@ -91,6 +111,8 @@
     "optional": "optional",
     "descriptionLabel": "Description",
     "targetDateLabel": "Target date",
+    "owningUnitLabel": "Owning unit",
+    "owningUnitNone": "No unit",
     "workflowLabel": "Workflow",
     "workflowNone": "No workflow",
     "workflowOption": "{{name}} (v{{number}})",
