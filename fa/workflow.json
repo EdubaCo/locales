@@ -215,6 +215,16 @@
       "configuration": "پیکربندی",
       "noConfig": "این بلوک تنظیماتی ندارد.",
       "selectPlaceholder": "انتخاب…",
+      "form": {
+        "title": "فرم",
+        "none": "بدون فرم",
+        "unavailable": "فرم در دسترس نیست",
+        "version": "نسخه",
+        "latest": "آخرین",
+        "versionN": "نسخهٔ {{n}}",
+        "open": "باز کردن در ویرایشگر",
+        "variables": "متغیرها"
+      },
       "selector": {
         "all": "همهٔ اسناد این وظیفه",
         "tag": "اسناد یک پوشه",

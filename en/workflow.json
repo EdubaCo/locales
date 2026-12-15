@@ -215,6 +215,16 @@
       "configuration": "Configuration",
       "noConfig": "This block has no configuration.",
       "selectPlaceholder": "Select…",
+      "form": {
+        "title": "Form",
+        "none": "No form",
+        "unavailable": "Form not available",
+        "version": "Version",
+        "latest": "Latest",
+        "versionN": "v{{n}}",
+        "open": "Open in editor",
+        "variables": "Variables"
+      },
       "selector": {
         "all": "All of the task's documents",
         "tag": "Documents in one folder",
