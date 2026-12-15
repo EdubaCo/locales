@@ -140,6 +140,7 @@
     },
     "chips": {
       "noAssignee": "No assignee",
+      "form": "Form",
       "hours": "{{n}} h",
       "person": "A person",
       "group": "A group",
