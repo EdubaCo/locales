@@ -1,0 +1,143 @@
+{
+  "list": {
+    "title": "Forms",
+    "subtitle": "Design the forms people fill in when they do a step.",
+    "new": "New form",
+    "loading": "Loading forms…",
+    "error": "The forms could not be loaded.",
+    "tabs": {
+      "forms": "Forms",
+      "archived": "Archived"
+    },
+    "empty": {
+      "title": "No forms yet",
+      "body": "A form collects the values a step needs. Workflows can branch on them.",
+      "archived": "No archived forms."
+    },
+    "version": {
+      "none": "Not published yet",
+      "live": "v{{version}}",
+      "liveWithDraft": "v{{version}} live · draft of v{{next}}"
+    },
+    "updated": "Updated {{date}}",
+    "status": {
+      "draft": "Draft",
+      "published": "Published",
+      "archived": "Archived"
+    },
+    "actions": {
+      "edit": "Edit",
+      "continue": "Continue",
+      "archive": "Archive",
+      "restore": "Restore"
+    },
+    "create": {
+      "title": "New form",
+      "nameLabel": "Name",
+      "namePlaceholder": "Inspection report",
+      "submit": "Create",
+      "cancel": "Cancel",
+      "error": "The form could not be created."
+    },
+    "actionError": "The form could not be changed."
+  },
+  "editor": {
+    "back": "Forms",
+    "untitled": "Untitled form",
+    "loading": "Loading the form…",
+    "loadError": "The form could not be loaded.",
+    "notFound": "This form was not found.",
+    "archivedNotice": "This form is archived. Restore it from the list to edit it.",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "saveFailed": "Not saved",
+    "retry": "Try again",
+    "undo": "Undo",
+    "redo": "Redo",
+    "modeEdit": "Edit",
+    "modePreview": "Preview",
+    "publish": "Publish",
+    "translations": "Translations",
+    "badge": {
+      "draft": "Draft",
+      "draftOf": "Draft of v{{next}}",
+      "published": "v{{version}}"
+    },
+    "paletteTitle": "Fields",
+    "propertiesTitle": "Properties",
+    "nameLabel": "Form name",
+    "preview": {
+      "dataTitle": "Test data",
+      "dataHint": "JSON that the form opens with. Nothing is saved.",
+      "dataInvalid": "This is not valid JSON.",
+      "valuesTitle": "Values this form would save",
+      "empty": "Fill in the form to see its values.",
+      "errorsTitle": "Problems"
+    },
+    "issues": {
+      "title": "This form cannot be published yet",
+      "schemaNotObject": "The form is empty or damaged.",
+      "schemaVersion": "The form was made with an unsupported editor version.",
+      "componentType": "The field type “{{type}}” is not supported.",
+      "groupPath": "A group cannot save its fields under a path.",
+      "optionsNotStatic": "Options must be a fixed list. Options read from a variable are not supported.",
+      "validateNotAllowed": "A validation rule here is not supported.",
+      "keyInvalid": "The key “{{key}}” must start with a letter and use only letters, digits and underscores.",
+      "keyReserved": "The key “{{key}}” is reserved by the workflow.",
+      "keyDuplicate": "The key “{{key}}” is used by more than one field.",
+      "componentIdDuplicate": "Two fields share the same internal id."
+    }
+  },
+  "translations": {
+    "title": "Translations",
+    "intro": "Labels in another language. A field with no translation shows the original.",
+    "original": "Original",
+    "label": "Label",
+    "text": "Text",
+    "option": "Option “{{value}}”",
+    "empty": "Add a field first.",
+    "locale": {
+      "en": "English",
+      "fa": "Persian"
+    },
+    "close": "Close"
+  },
+  "publish": {
+    "title": "Publish this form",
+    "loading": "Checking what this changes…",
+    "error": "The check could not be run.",
+    "invalid": "Fix the problems in the form first.",
+    "nothing": "There is nothing new to publish.",
+    "diff": {
+      "title": "Changes",
+      "first": "This is the first version.",
+      "none": "The fields are the same; only layout or labels changed.",
+      "added": "Added",
+      "removed": "Removed",
+      "changed": "Changed",
+      "typeChanged": "type changed",
+      "optionsRemoved": "options removed: {{values}}",
+      "optionsAdded": "options added: {{values}}"
+    },
+    "usage": {
+      "title": "Used by",
+      "none": "No workflow uses this form yet.",
+      "workflow": "Workflow",
+      "subflow": "Subflow",
+      "draft": "draft",
+      "revision": "revision {{revision}}",
+      "latest": "Latest",
+      "pinned": "v{{version}}"
+    },
+    "breaks": {
+      "title": "This change would break a workflow",
+      "removedKey": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, which this version removes.",
+      "typeChanged": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, whose type this version changes.",
+      "removedOption": "{{usedBy}}, step “{{step}}”: a condition compares “{{key}}” with “{{value}}”, which this version removes."
+    },
+    "confirm": "Publish",
+    "cancel": "Cancel",
+    "done": "Published as v{{version}}.",
+    "failed": "The form could not be published."
+  }
+}
