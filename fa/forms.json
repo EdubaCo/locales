@@ -1,7 +1,6 @@
 {
   "list": {
     "title": "فرم‌ها",
-    "subtitle": "فرمی را که افراد هنگام انجام یک مرحله پر می‌کنند، اینجا طراحی کنید.",
     "new": "فرم جدید",
     "loading": "در حال بارگذاری فرم‌ها…",
     "error": "فرم‌ها بارگذاری نشدند.",
@@ -11,7 +10,6 @@
     },
     "empty": {
       "title": "هنوز فرمی ندارید",
-      "body": "فرم، مقدارهایی را که یک مرحله لازم دارد جمع می‌کند و گردش‌کار می‌تواند بر اساس آن‌ها مسیر را انتخاب کند.",
       "archived": "فرم بایگانی‌شده‌ای نیست."
     },
     "version": {
@@ -29,7 +27,8 @@
       "edit": "ویرایش",
       "continue": "ادامه",
       "archive": "بایگانی",
-      "restore": "بازیابی"
+      "restore": "بازیابی",
+      "duplicate": "ایجاد کپی"
     },
     "create": {
       "title": "فرم جدید",
@@ -39,7 +38,18 @@
       "cancel": "انصراف",
       "error": "فرم ساخته نشد."
     },
-    "actionError": "تغییر فرم انجام نشد."
+    "actionError": "تغییر فرم انجام نشد.",
+    "summary": "{{published}} منتشرشده · {{drafts}} پیش‌نویس",
+    "search": "جستجو…",
+    "duplicate": {
+      "name": "{{name}} (کپی)"
+    },
+    "usage": {
+      "none": "استفاده نشده",
+      "count_one": "{{count}} گردش‌کار",
+      "count_other": "{{count}} گردش‌کار",
+      "show": "نمایش محل استفاده"
+    }
   },
   "editor": {
     "back": "فرم‌ها",
@@ -57,22 +67,20 @@
     "modeEdit": "ویرایش",
     "modePreview": "پیش‌نمایش",
     "publish": "انتشار",
-    "translations": "ترجمه‌ها",
     "badge": {
       "draft": "پیش‌نویس",
       "draftOf": "پیش‌نویس نسخهٔ {{next}}",
       "published": "نسخهٔ {{version}}"
     },
-    "paletteTitle": "فیلدها",
-    "propertiesTitle": "ویژگی‌ها",
     "nameLabel": "نام فرم",
     "preview": {
       "dataTitle": "داده‌های آزمایشی",
-      "dataHint": "فرم با این JSON باز می‌شود. چیزی ذخیره نمی‌شود.",
       "dataInvalid": "این JSON معتبر نیست.",
       "valuesTitle": "مقدارهایی که این فرم ذخیره می‌کند",
       "empty": "فرم را پر کنید تا مقدارها را ببینید.",
-      "errorsTitle": "مشکل‌ها"
+      "errorsTitle": "مشکل‌ها",
+      "errorCount_one": "{{count}} خطا",
+      "errorCount_other": "{{count}} خطا"
     },
     "issues": {
       "title": "این فرم هنوز قابل انتشار نیست",
@@ -86,11 +94,12 @@
       "keyReserved": "کلید «{{key}}» برای گردش‌کار رزرو شده است.",
       "keyDuplicate": "کلید «{{key}}» در بیش از یک فیلد استفاده شده است.",
       "componentIdDuplicate": "دو فیلد شناسهٔ داخلی یکسان دارند."
-    }
+    },
+    "save": "ذخیره",
+    "liveVersion": "نسخهٔ منتشرشده"
   },
   "translations": {
     "title": "ترجمه‌ها",
-    "intro": "برچسب‌ها به زبان دیگر. فیلدی که ترجمه ندارد، متن اصلی را نشان می‌دهد.",
     "original": "متن اصلی",
     "label": "برچسب",
     "text": "متن",
@@ -117,7 +126,8 @@
       "changed": "تغییر کرد",
       "typeChanged": "نوع تغییر کرد",
       "optionsRemoved": "گزینه‌های حذف‌شده: {{values}}",
-      "optionsAdded": "گزینه‌های اضافه‌شده: {{values}}"
+      "optionsAdded": "گزینه‌های اضافه‌شده: {{values}}",
+      "since": "تغییرها نسبت به نسخهٔ {{version}}"
     },
     "usage": {
       "title": "مورد استفاده در",
@@ -127,17 +137,84 @@
       "draft": "پیش‌نویس",
       "revision": "بازنگری {{revision}}",
       "latest": "آخرین نسخه",
-      "pinned": "نسخهٔ {{version}}"
+      "pinned": "نسخهٔ {{version}}",
+      "latestMoves": "آخرین نسخه · {{from}} ← {{to}}"
     },
     "breaks": {
       "title": "این تغییر یک گردش‌کار را از کار می‌اندازد",
       "removedKey": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را می‌خواند و این نسخه آن را حذف می‌کند.",
       "typeChanged": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را می‌خواند و این نسخه نوع آن را عوض می‌کند.",
-      "removedOption": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را با «{{value}}» مقایسه می‌کند و این نسخه آن را حذف می‌کند."
+      "removedOption": "{{usedBy}}، مرحلهٔ «{{step}}»: یک شرط «{{key}}» را با «{{value}}» مقایسه می‌کند و این نسخه آن را حذف می‌کند.",
+      "show": "نمایش"
     },
     "confirm": "انتشار",
     "cancel": "انصراف",
     "done": "به‌صورت نسخهٔ {{version}} منتشر شد.",
-    "failed": "فرم منتشر نشد."
+    "failed": "فرم منتشر نشد.",
+    "titleNamed": "انتشار نسخهٔ {{version}} فرم {{name}}؟",
+    "confirmVersion": "انتشار نسخهٔ {{version}}"
+  },
+  "panel": {
+    "tabs": {
+      "properties": "ویژگی‌ها",
+      "variables": "متغیرها"
+    },
+    "noSelection": "یک فیلد را انتخاب کنید",
+    "label": "برچسب",
+    "text": "متن",
+    "otherLanguages": "برچسب به زبان‌های دیگر",
+    "labelIn": {
+      "en": "برچسب به انگلیسی",
+      "fa": "برچسب به فارسی"
+    },
+    "textIn": {
+      "en": "متن به انگلیسی",
+      "fa": "متن به فارسی"
+    },
+    "key": "کلید (نام متغیر)",
+    "keyTip": "نام متغیر",
+    "keyDuplicate": "فیلد دیگری از این کلید استفاده می‌کند: {{field}}.",
+    "keyInvalid": "با حرف شروع کنید؛ فقط حرف، رقم و زیرخط مجاز است.",
+    "keyReserved": "این کلید برای گردش‌کار رزرو شده است.",
+    "validation": "اعتبارسنجی",
+    "required": "الزامی",
+    "min": "حداقل",
+    "max": "حداکثر",
+    "minLength": "حداقل طول",
+    "maxLength": "حداکثر طول",
+    "rangeError": "حداکثر نباید از حداقل کمتر باشد.",
+    "lengthError": "حداکثر طول نباید از حداقل طول کمتر باشد.",
+    "decimalDigits": "ارقام اعشار",
+    "step": "گام",
+    "format": "قالب",
+    "formatNone": "هر متن",
+    "formatEmail": "ایمیل",
+    "formatPhone": "تلفن",
+    "defaultValue": "مقدار پیش‌فرض",
+    "none": "هیچ‌کدام",
+    "options": "گزینه‌ها",
+    "optionValue": "مقدار",
+    "optionValueDuplicate": "گزینهٔ دیگری از این مقدار استفاده می‌کند.",
+    "addOption": "افزودن گزینه",
+    "removeOption": "حذف گزینه",
+    "condition": "شرط",
+    "hideIf": "پنهان شود اگر",
+    "conditionValid": "معتبر",
+    "conditionInvalid": "عبارت معتبر نیست",
+    "types": {
+      "textfield": "فیلد متن",
+      "textarea": "متن چندخطی",
+      "number": "عدد",
+      "checkbox": "کادر انتخاب",
+      "checklist": "چندانتخابی",
+      "radio": "گزینهٔ رادیویی",
+      "select": "فهرست کشویی",
+      "datetime": "تاریخ و زمان",
+      "group": "گروه",
+      "text": "متن ثابت",
+      "spacer": "فاصله",
+      "separator": "جداکننده",
+      "attachment": "بارگذاری فایل"
+    }
   }
 }

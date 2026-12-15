@@ -1,7 +1,6 @@
 {
   "list": {
     "title": "Forms",
-    "subtitle": "Design the forms people fill in when they do a step.",
     "new": "New form",
     "loading": "Loading forms…",
     "error": "The forms could not be loaded.",
@@ -11,7 +10,6 @@
     },
     "empty": {
       "title": "No forms yet",
-      "body": "A form collects the values a step needs. Workflows can branch on them.",
       "archived": "No archived forms."
     },
     "version": {
@@ -29,7 +27,8 @@
       "edit": "Edit",
       "continue": "Continue",
       "archive": "Archive",
-      "restore": "Restore"
+      "restore": "Restore",
+      "duplicate": "Duplicate"
     },
     "create": {
       "title": "New form",
@@ -39,7 +38,18 @@
       "cancel": "Cancel",
       "error": "The form could not be created."
     },
-    "actionError": "The form could not be changed."
+    "actionError": "The form could not be changed.",
+    "summary": "{{published}} published · {{drafts}} draft",
+    "search": "Search…",
+    "duplicate": {
+      "name": "{{name}} (copy)"
+    },
+    "usage": {
+      "none": "Not used",
+      "count_one": "{{count}} workflow",
+      "count_other": "{{count}} workflows",
+      "show": "Show where it is used"
+    }
   },
   "editor": {
     "back": "Forms",
@@ -57,22 +67,20 @@
     "modeEdit": "Edit",
     "modePreview": "Preview",
     "publish": "Publish",
-    "translations": "Translations",
     "badge": {
       "draft": "Draft",
       "draftOf": "Draft of v{{next}}",
       "published": "v{{version}}"
     },
-    "paletteTitle": "Fields",
-    "propertiesTitle": "Properties",
     "nameLabel": "Form name",
     "preview": {
       "dataTitle": "Test data",
-      "dataHint": "JSON that the form opens with. Nothing is saved.",
       "dataInvalid": "This is not valid JSON.",
       "valuesTitle": "Values this form would save",
       "empty": "Fill in the form to see its values.",
-      "errorsTitle": "Problems"
+      "errorsTitle": "Problems",
+      "errorCount_one": "{{count}} error",
+      "errorCount_other": "{{count}} errors"
     },
     "issues": {
       "title": "This form cannot be published yet",
@@ -86,11 +94,12 @@
       "keyReserved": "The key “{{key}}” is reserved by the workflow.",
       "keyDuplicate": "The key “{{key}}” is used by more than one field.",
       "componentIdDuplicate": "Two fields share the same internal id."
-    }
+    },
+    "save": "Save",
+    "liveVersion": "Live version"
   },
   "translations": {
     "title": "Translations",
-    "intro": "Labels in another language. A field with no translation shows the original.",
     "original": "Original",
     "label": "Label",
     "text": "Text",
@@ -117,7 +126,8 @@
       "changed": "Changed",
       "typeChanged": "type changed",
       "optionsRemoved": "options removed: {{values}}",
-      "optionsAdded": "options added: {{values}}"
+      "optionsAdded": "options added: {{values}}",
+      "since": "Changes since v{{version}}"
     },
     "usage": {
       "title": "Used by",
@@ -127,17 +137,84 @@
       "draft": "draft",
       "revision": "revision {{revision}}",
       "latest": "Latest",
-      "pinned": "v{{version}}"
+      "pinned": "v{{version}}",
+      "latestMoves": "Latest v{{from}} → v{{to}}"
     },
     "breaks": {
       "title": "This change would break a workflow",
       "removedKey": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, which this version removes.",
       "typeChanged": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, whose type this version changes.",
-      "removedOption": "{{usedBy}}, step “{{step}}”: a condition compares “{{key}}” with “{{value}}”, which this version removes."
+      "removedOption": "{{usedBy}}, step “{{step}}”: a condition compares “{{key}}” with “{{value}}”, which this version removes.",
+      "show": "Show"
     },
     "confirm": "Publish",
     "cancel": "Cancel",
     "done": "Published as v{{version}}.",
-    "failed": "The form could not be published."
+    "failed": "The form could not be published.",
+    "titleNamed": "Publish {{name}} v{{version}}?",
+    "confirmVersion": "Publish v{{version}}"
+  },
+  "panel": {
+    "tabs": {
+      "properties": "Properties",
+      "variables": "Variables"
+    },
+    "noSelection": "Select a field",
+    "label": "Label",
+    "text": "Text",
+    "otherLanguages": "Label in other languages",
+    "labelIn": {
+      "en": "Label in English",
+      "fa": "Label in Persian"
+    },
+    "textIn": {
+      "en": "Text in English",
+      "fa": "Text in Persian"
+    },
+    "key": "Key",
+    "keyTip": "Variable name",
+    "keyDuplicate": "Another field already uses this key: {{field}}.",
+    "keyInvalid": "Start with a letter; use letters, digits and underscores.",
+    "keyReserved": "The workflow reserves this key.",
+    "validation": "Validation",
+    "required": "Required",
+    "min": "Minimum",
+    "max": "Maximum",
+    "minLength": "Minimum length",
+    "maxLength": "Maximum length",
+    "rangeError": "Maximum must be at least the minimum.",
+    "lengthError": "Maximum length must be at least the minimum length.",
+    "decimalDigits": "Decimal digits",
+    "step": "Step",
+    "format": "Format",
+    "formatNone": "Any text",
+    "formatEmail": "Email",
+    "formatPhone": "Phone",
+    "defaultValue": "Default value",
+    "none": "None",
+    "options": "Options",
+    "optionValue": "Value",
+    "optionValueDuplicate": "Another option already uses this value.",
+    "addOption": "Add option",
+    "removeOption": "Remove option",
+    "condition": "Condition",
+    "hideIf": "Hide if",
+    "conditionValid": "Valid",
+    "conditionInvalid": "Not a valid expression",
+    "types": {
+      "textfield": "Text field",
+      "textarea": "Text area",
+      "number": "Number",
+      "checkbox": "Checkbox",
+      "checklist": "Checklist",
+      "radio": "Radio",
+      "select": "Select",
+      "datetime": "Date & time",
+      "group": "Group",
+      "text": "Text",
+      "spacer": "Spacer",
+      "separator": "Separator",
+      "attachment": "File upload"
+    }
   }
 }
