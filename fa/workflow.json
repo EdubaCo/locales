@@ -218,12 +218,12 @@
       "selectPlaceholder": "انتخاب…",
       "form": {
         "title": "فرم",
-        "none": "بدون فرم",
+        "none": "هیچ‌کدام",
         "unavailable": "فرم در دسترس نیست",
         "version": "نسخه",
-        "latest": "آخرین",
+        "latestPublished": "آخرین نسخهٔ منتشرشده · {{n}}",
         "versionN": "نسخهٔ {{n}}",
-        "open": "باز کردن در ویرایشگر",
+        "open": "باز کردن در ویرایشگر فرم",
         "variables": "متغیرها",
         "convert": "تبدیل به فرم",
         "convertFailed": "فرم ساخته نشد."

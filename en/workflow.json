@@ -218,12 +218,12 @@
       "selectPlaceholder": "Select…",
       "form": {
         "title": "Form",
-        "none": "No form",
+        "none": "None",
         "unavailable": "Form not available",
         "version": "Version",
-        "latest": "Latest",
+        "latestPublished": "Latest published · v{{n}}",
         "versionN": "v{{n}}",
-        "open": "Open in editor",
+        "open": "Open in form editor",
         "variables": "Variables",
         "convert": "Convert to form",
         "convertFailed": "The form could not be created."

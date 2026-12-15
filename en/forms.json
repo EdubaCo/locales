@@ -17,7 +17,6 @@
       "live": "v{{version}}",
       "liveWithDraft": "v{{version}} live · draft of v{{next}}"
     },
-    "updated": "Updated {{date}}",
     "status": {
       "draft": "Draft",
       "published": "Published",
@@ -47,8 +46,7 @@
     "usage": {
       "none": "Not used",
       "count_one": "{{count}} workflow",
-      "count_other": "{{count}} workflows",
-      "show": "Show where it is used"
+      "count_other": "{{count}} workflows"
     }
   },
   "editor": {
@@ -98,27 +96,12 @@
     "save": "Save",
     "liveVersion": "Live version"
   },
-  "translations": {
-    "title": "Translations",
-    "original": "Original",
-    "label": "Label",
-    "text": "Text",
-    "option": "Option “{{value}}”",
-    "empty": "Add a field first.",
-    "locale": {
-      "en": "English",
-      "fa": "Persian"
-    },
-    "close": "Close"
-  },
   "publish": {
-    "title": "Publish this form",
     "loading": "Checking what this changes…",
     "error": "The check could not be run.",
     "invalid": "Fix the problems in the form first.",
     "nothing": "There is nothing new to publish.",
     "diff": {
-      "title": "Changes",
       "first": "This is the first version.",
       "none": "The fields are the same; only layout or labels changed.",
       "added": "Added",
@@ -131,7 +114,6 @@
     },
     "usage": {
       "title": "Used by",
-      "none": "No workflow uses this form yet.",
       "workflow": "Workflow",
       "subflow": "Subflow",
       "draft": "draft",
@@ -141,13 +123,11 @@
       "latestMoves": "Latest v{{from}} → v{{to}}"
     },
     "breaks": {
-      "title": "This change would break a workflow",
       "removedKey": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, which this version removes.",
       "typeChanged": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, whose type this version changes.",
       "removedOption": "{{usedBy}}, step “{{step}}”: a condition compares “{{key}}” with “{{value}}”, which this version removes.",
       "show": "Show"
     },
-    "confirm": "Publish",
     "cancel": "Cancel",
     "done": "Published as v{{version}}.",
     "failed": "The form could not be published.",
