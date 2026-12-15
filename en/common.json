@@ -86,7 +86,8 @@
     "field": {
       "en": "Name in English",
       "fa": "Name in Persian"
-    }
+    },
+    "fallbackTip": "Used when empty. Press → to fill it in."
   },
   "systemRole": {
     "tenant_admin": "Workspace admin",
