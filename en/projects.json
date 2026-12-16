@@ -151,13 +151,6 @@
       "high": "High",
       "urgent": "Urgent"
     },
-    "stats": {
-      "label": "Task summary",
-      "open": "Open tasks",
-      "done": "Done",
-      "overdue": "Overdue",
-      "waiting": "Waiting on you"
-    },
     "tasks": {
       "heading": "{{count}} tasks",
       "colTask": "Task",

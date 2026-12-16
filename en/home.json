@@ -63,6 +63,10 @@
       "desc": "Your open steps by deadline, as a chart.",
       "open": "open"
     },
+    "taskOverview": {
+      "name": "Tasks overview",
+      "desc": "Every task you can see by state, with filters by project and person."
+    },
     "lateTrend": {
       "name": "Late, last 8 weeks",
       "desc": "How many of your steps went past their deadline each week."
@@ -145,5 +149,34 @@
     "sendBack": "Send back",
     "later": "Later",
     "go": "Send as “{{outcome}}”"
+  },
+  "taskOverview": {
+    "total": "Total",
+    "completed": "Completed",
+    "incomplete": "Incomplete",
+    "delayed": "Delayed",
+    "critical": "Critical",
+    "projects": "Projects",
+    "people": "People",
+    "all": "All",
+    "nProjects": "{{n, number}} projects",
+    "nPeople": "{{n, number}} people",
+    "colNo": "#",
+    "task": "Task",
+    "project": "Project",
+    "assignee": "Assignee",
+    "state": "State",
+    "empty": "No tasks",
+    "range": "{{from, number}}–{{to, number}} of {{n, number}}",
+    "prev": "Previous page",
+    "next": "Next page",
+    "reset": "Show all tasks",
+    "chart": "Tasks",
+    "tip": {
+      "incomplete": "Open, nothing late, not critical",
+      "delayedCard": "Open, with a late step",
+      "delayedLegend": "Late, not critical",
+      "critical": "Urgent or high priority, late or due soon"
+    }
   }
 }
