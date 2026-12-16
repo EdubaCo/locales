@@ -9,13 +9,6 @@
     "evening": "Good evening, {{name}}",
     "plain": "Welcome back"
   },
-  "summary": {
-    "none": "Nothing waits for you today.",
-    "waiting_one": "<0>{{count, number}} thing</0> waits for you today.",
-    "waiting_other": "<0>{{count, number}} things</0> wait for you today.",
-    "overdue_one": "One of them is overdue.",
-    "overdue_other": "{{count, number}} of them are overdue."
-  },
   "customize": "Customize",
   "done": "Done",
   "newTask": "New task",
@@ -30,7 +23,25 @@
   "addTitle": "Add a gadget",
   "allAdded": "Every gadget is already on your home.",
   "stepOf": "Step {{index, number}} of {{total, number}}",
+  "kpi": {
+    "waiting": "Waiting on you",
+    "doneWeek": "Done this week",
+    "delta": "Change from last week"
+  },
+  "table": {
+    "project": "Project",
+    "task": "Task",
+    "step": "Step",
+    "due": "Due"
+  },
+  "chart": {
+    "week": "W{{n, number}}"
+  },
   "gadget": {
+    "kpis": {
+      "name": "Key figures",
+      "desc": "How many steps wait for you, how many are late or due soon, and how many you finished this week."
+    },
     "steps": {
       "name": "My steps",
       "desc": "What waits for you, each with one main action.",
@@ -39,12 +50,26 @@
       "line": "{{step}} in <0>{{workflow}}</0>",
       "open": "Open"
     },
+    "stepsPro": {
+      "name": "Waiting on you",
+      "all": "All my work"
+    },
     "due": {
       "name": "Due soon",
-      "desc": "How many are overdue, due today and due this week.",
-      "overdue": "Overdue",
-      "today": "Today",
-      "week": "This week"
+      "desc": "Your open steps that are late, due soon and on time."
+    },
+    "slaHealth": {
+      "name": "Deadlines",
+      "desc": "Your open steps by deadline, as a chart.",
+      "open": "open"
+    },
+    "lateTrend": {
+      "name": "Late, last 8 weeks",
+      "desc": "How many of your steps went past their deadline each week."
+    },
+    "doneTrend": {
+      "name": "Done per week",
+      "desc": "How many steps you finished each week, over the last 8 weeks."
     },
     "waiting": {
       "name": "Waiting on others",
@@ -57,10 +82,14 @@
       "desc": "The projects you pinned, one click away.",
       "all": "All projects"
     },
+    "projectProgress": {
+      "name": "Project progress",
+      "desc": "Your pinned projects with their progress and deadline state."
+    },
     "notifications": {
       "name": "Notifications",
       "desc": "The latest events on your work and projects.",
-      "empty": "No notifications yet."
+      "empty": "Nothing unread."
     },
     "quickStart": {
       "name": "Quick start",
