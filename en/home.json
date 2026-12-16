@@ -54,6 +54,10 @@
       "name": "Key figures",
       "desc": "How many steps wait for you, how many are late or due soon, and how many you finished this week."
     },
+    "clock": {
+      "name": "Time and date",
+      "desc": "The current time and today’s date."
+    },
     "steps": {
       "name": "My steps",
       "desc": "What waits for you, each with one main action.",
