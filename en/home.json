@@ -20,6 +20,8 @@
   "viewNamePlaceholder": "Name this view",
   "saveView": "Save view",
   "deleteView": "Delete view",
+  "viewSaveError": "Your saved views were not changed. Try again.",
+  "viewLimit": "You can keep up to 10 views. Delete one to save another.",
   "viewSaved": "View \u201c{{name}}\u201d saved.",
   "viewLoaded": "View \u201c{{name}}\u201d applied.",
   "viewDeleted": "View \u201c{{name}}\u201d deleted.",
