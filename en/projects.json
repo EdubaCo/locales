@@ -108,6 +108,8 @@
     "typePlaceholder": "e.g. Customer, Internal",
     "customerLabel": "Customer",
     "customerPlaceholder": "e.g. Acme Corp",
+    "customerNew": "“{{name}}” is new. It is added to your customers with this project.",
+    "customerNone": "No customer",
     "optional": "optional",
     "descriptionLabel": "Description",
     "targetDateLabel": "Target date",
