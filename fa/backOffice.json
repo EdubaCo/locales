@@ -25,7 +25,8 @@
     "dependencies": "وابستگی‌ها",
     "accessRequests": "درخواست‌های دسترسی",
     "accessRequestsPendingCount_one": "یک درخواست در انتظار",
-    "accessRequestsPendingCount_other": "{{count}} درخواست در انتظار"
+    "accessRequestsPendingCount_other": "{{count}} درخواست در انتظار",
+    "notifications": "اعلان‌ها"
   },
   "plans": {
     "title": "کاتالوگ طرح‌ها",
@@ -670,7 +671,8 @@
       "invite_resend": "دعوت (ارسال مجدد)",
       "password_reset": "بازنشانی رمز عبور",
       "magic_link": "لینک ورود",
-      "notification": "اعلان"
+      "notification": "اعلان",
+      "platform_notification": "اعلان مدیریت پلتفرم"
     },
     "filter": {
       "recipient": "جستجوی گیرنده",
@@ -1010,5 +1012,24 @@
     "range": "{{first}}–{{last}} از {{total}}",
     "previous": "صفحهٔ قبل",
     "next": "صفحهٔ بعد"
+  },
+  "adminNotifications": {
+    "title": "اعلان‌ها",
+    "loading": "در حال بارگذاری…",
+    "loadError": "تنظیمات اعلان‌های شما بارگذاری نشد.",
+    "card": "اعلان با ایمیل",
+    "email": "رویدادهایی که به مدیر پلتفرم نیاز دارند به من ایمیل شود",
+    "events": {
+      "accessRequest": "درخواست دسترسی تازه",
+      "fxRatePaused": "توقف پرداخت آنلاین، چون نرخ ارز قابل استفاده‌ای در دست نیست",
+      "aiUnpriced": "خاموش بودن هوش مصنوعی، چون قیمت مدل وارد نشده است"
+    },
+    "locale": "زبان ایمیل‌ها",
+    "locales": {
+      "en": "انگلیسی",
+      "fa": "فارسی"
+    },
+    "saved": "ذخیره شد",
+    "saveError": "تغییر ذخیره نشد. دوباره امتحان کنید."
   }
 }
