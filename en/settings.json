@@ -680,6 +680,7 @@
     "capabilities": {
       "designWorkflow": "Design workflows",
       "publishDefinition": "Publish definitions",
+      "cancelRun": "Cancel tasks",
       "startRun": "Start runs",
       "attachPlugin": "Attach plugins",
       "createProject": "Create projects",

@@ -18,6 +18,14 @@
     "deletedAuthor": "Deleted user"
   },
   "detail": {
+    "cancelTask": {
+      "action": "Cancel task",
+      "title": "Cancel this task?",
+      "body": "The workflow stops and its open steps close. This cannot be undone.",
+      "confirm": "Cancel task",
+      "keep": "Keep task",
+      "error": "The task could not be cancelled. Try again."
+    },
     "loadError": "Couldn't load this task",
     "notFound": "Task not found",
     "noAccessTitle": "You don't have access to this task",
