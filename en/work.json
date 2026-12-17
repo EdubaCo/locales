@@ -480,6 +480,7 @@
     },
     "errors": {
       "workflowRequired": "Select a workflow first.",
+      "startFormInvalid": "Some answers are not valid. Check the form and try again.",
       "workflowNotPublished": "That workflow is no longer published — publish it before creating a task.",
       "workflowNotFound": "That workflow could not be found.",
       "forbidden": "You don't have permission to assign this task that way.",
