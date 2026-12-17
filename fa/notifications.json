@@ -29,7 +29,8 @@
     "node_assignmentFailed": "مرحله مسئول ندارد",
     "node_failed": "مرحله اجرا نشد",
     "node_escalated": "مرحلهٔ ناموفقی به سطح بالاتر ارجاع شد",
-    "project_customerRevisionApplied": "اعمال بازنگری مشتری"
+    "project_customerRevisionApplied": "اعمال بازنگری مشتری",
+    "ai_creditExhausted": "اعتبار هوش مصنوعی تمام شد"
   },
   "reset": {
     "summary": "{{actorName}} بازنگری تازهٔ مشتری را برای {{inputs}} در پروژهٔ «{{projectName}}» اعمال کرد. باید دوباره انجام شوند: {{tasks}}. دلیل: {{reason}}",
