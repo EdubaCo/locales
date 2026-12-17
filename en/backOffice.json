@@ -769,6 +769,11 @@
       "created": "Invoice recorded.",
       "updated": "Invoice updated.",
       "error": "Something went wrong. Please try again."
+    },
+    "breakdown": {
+      "net": "Net {{amount}}",
+      "credit": "Wallet credit {{amount}}",
+      "vat": "VAT ({{percent}}%) {{amount}}"
     }
   },
   "invoiceForm": {
@@ -784,7 +789,10 @@
     "notes": "Notes",
     "cancel": "Cancel",
     "create": "Record invoice",
-    "save": "Save changes"
+    "save": "Save changes",
+    "credit": "Covered by wallet credit",
+    "creditInvalid": "Enter an amount between zero and the invoice amount.",
+    "vatHint": "VAT is added on the rest, at the rate set on the Payments page. This does not take credit out of the wallet."
   },
   "ai": {
     "title": "AI and credit",
