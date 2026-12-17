@@ -1,5 +1,7 @@
 {
   "nav": {
+    "payments": "Payments",
+    "paymentsAttention": "The exchange rate needs your attention",
     "title": "Back office",
     "back": "Back to app",
     "groupBilling": "Billing",
@@ -849,6 +851,71 @@
     "save": "Save changes",
     "saved": "Connector network saved.",
     "saveError": "Couldn't save your changes. Please try again."
+  },
+  "onlinePayments": {
+    "title": "Payments",
+    "sub": "The exchange rate online payments use, and what is added on top.",
+    "loading": "Loading payments",
+    "loadError": "Could not load the payment settings. Refresh the page to try again.",
+    "rate": {
+      "title": "US dollar rate",
+      "sub": "Measured every minute from the USDT market on Nobitex.",
+      "state": {
+        "live": "Live",
+        "last_live": "Last live rate",
+        "paused": "Paused"
+      },
+      "market": "Market rate per dollar",
+      "withMarkup": "With the markup",
+      "toman": "{{value}} Toman",
+      "measuredAt": "Last measured with active trading: {{time}}",
+      "noRate": "No rate has been measured yet. Rates are collected while FX_RATE_ENABLED is on in the worker.",
+      "stale": "No rate with active trading since {{time}}. No online price is offered until trading is measured again.",
+      "held": "A rate of {{value}} Toman was measured at {{time}}, far from the last rate. It is not used until you accept it.",
+      "accept": "Use this rate",
+      "acceptError": "That rate is no longer waiting. Check the current rate and try again."
+    },
+    "settings": {
+      "title": "Settings",
+      "sub": "Changes apply to new prices. Payments already made keep the rate they used.",
+      "save": "Save",
+      "saved": "Saved.",
+      "saveError": "Could not save. Try again.",
+      "invalid": "Fill in every field with a number inside its range.",
+      "markupBps": {
+        "label": "Markup on the rate (%)",
+        "hint": "Added to the market rate. 0 to 50."
+      },
+      "vatBps": {
+        "label": "VAT (%)",
+        "hint": "Added on top of the price, as its own line. 0 to 50."
+      },
+      "quoteTtlMinutes": {
+        "label": "Price lock (minutes)",
+        "hint": "How long a buyer has to pay at the price they were shown."
+      },
+      "maxRateAgeHours": {
+        "label": "Oldest usable rate (hours)",
+        "hint": "When the market is quiet the last live rate is used, up to this age."
+      },
+      "liveMaxSpreadBps": {
+        "label": "Largest spread for a live rate (%)",
+        "hint": "A wider gap between buyers and sellers counts as a quiet market."
+      },
+      "liveMinVolumeUsdt": {
+        "label": "Least trading for a live rate (USDT)",
+        "hint": "Less than this traded in the last 30 minutes counts as a quiet market."
+      }
+    },
+    "history": {
+      "title": "Rate over the last 14 days",
+      "sub": "Toman per dollar, from hours with active trading.",
+      "empty": "No rates with active trading yet.",
+      "day": "Day",
+      "low": "Lowest",
+      "high": "Highest",
+      "last": "Last"
+    }
   },
   "dependencies": {
     "title": "Dependencies",
