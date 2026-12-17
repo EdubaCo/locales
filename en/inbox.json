@@ -18,7 +18,16 @@
     "waitingOnPerson": "Waiting on <b>{{names}}</b>",
     "contextInProjectWaitingOnYou": "{{context}} in <b>{{project}}</b>, waiting on <you>you</you>",
     "contextInProjectWaitingOnPerson": "{{context}} in <b>{{project}}</b>, waiting on <b>{{names}}</b>",
-    "roleAssignedToYou": "Role <b>{{role}}</b>, assigned to <you>you</you>"
+    "roleAssignedToYou": "Role <b>{{role}}</b>, assigned to <you>you</you>",
+    "branchLabel": "Branch <b>{{branch}}</b>",
+    "slotLabel": "As <b>{{slot}}</b>",
+    "slots": {
+      "responsible": "Responsible",
+      "reviewer": "Reviewer",
+      "supervisor": "Supervisor",
+      "checker": "Checker",
+      "approver": "Approver"
+    }
   },
   "actions": {
     "menu": "Actions",

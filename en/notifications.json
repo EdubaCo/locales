@@ -67,7 +67,7 @@
     "unknownDevice": "Unknown device",
     "unsupported": "This browser can't receive push notifications.",
     "needsInstall": "On iPhone and iPad, add Eduba to your Home Screen first, then open it from there.",
-    "blocked": "Notifications are blocked for this site. Allow them in your browser settings, then try again.",
+    "blocked": "Notifications are blocked for this site. Open the site settings from the icon next to the address bar, set Notifications to Allow, then reload this page.",
     "error": "Couldn't turn on push notifications. Try again.",
     "removeError": "Couldn't remove the device. Try again.",
     "mutedHint": "Muted events never send push notifications."

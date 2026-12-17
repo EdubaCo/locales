@@ -105,6 +105,13 @@
     }
   },
   "modeler": {
+    "rename": {
+      "action": "Rename workflow",
+      "title": "Rename workflow",
+      "save": "Save",
+      "cancel": "Cancel",
+      "error": "Couldn't rename the workflow. Please try again."
+    },
     "loading": "Loading designer…",
     "loadError": "Failed to load the workflow designer.",
     "loadNotFound": "We couldn't find this workflow. Check the link.",
