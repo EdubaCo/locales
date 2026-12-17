@@ -397,7 +397,29 @@
     "saveDraftShort": "پیش‌نویس",
     "returnReason": "دلیل برگرداندن",
     "returnReasonRequired": "بنویسید چرا آن را برمی‌گردانید و دوباره ثبت کنید.",
-    "makerCannotReview": "این کار را خودتان انجام داده‌اید؛ بازبینی‌اش با کس دیگری است."
+    "makerCannotReview": "این کار را خودتان انجام داده‌اید؛ بازبینی‌اش با کس دیگری است.",
+    "step": {
+      "you": "شما",
+      "due": "سررسید: {{date}}",
+      "yes": "بله",
+      "no": "خیر",
+      "status": {
+        "open": "در انتظار",
+        "sent_back": "برگشت داده شد",
+        "taken_back": "پس گرفته شد",
+        "closed": "بسته شد"
+      },
+      "next": "بعدی"
+    },
+    "dueChip": {
+      "overdue": "سررسید گذشته: {{when}}",
+      "due": "سررسید {{when}}",
+      "finished": "پایان: {{date}}",
+      "tip": "{{step}}؛ سررسید {{date}}"
+    },
+    "diagram": "نمودار",
+    "diagramClose": "بستن",
+    "diagramError": "نمودار بارگذاری نشد."
   },
   "createTask": {
     "title": "وظیفهٔ جدید",
