@@ -123,9 +123,9 @@
       "latestMoves": "Latest v{{from}} → v{{to}}"
     },
     "breaks": {
-      "removedKey": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, which this version removes.",
-      "typeChanged": "{{usedBy}}, step “{{step}}”: a condition reads “{{key}}”, whose type this version changes.",
-      "removedOption": "{{usedBy}}, step “{{step}}”: a condition compares “{{key}}” with “{{value}}”, which this version removes.",
+      "removedKey": "{{usedBy}}, step “{{step}}”, exit “{{exit}}”: the condition reads “{{key}}”, which this version removes.",
+      "typeChanged": "{{usedBy}}, step “{{step}}”, exit “{{exit}}”: the condition reads “{{key}}”, whose type this version changes.",
+      "removedOption": "{{usedBy}}, step “{{step}}”, exit “{{exit}}”: the condition compares “{{key}}” with “{{value}}”, which this version removes.",
       "show": "Show"
     },
     "cancel": "Cancel",

@@ -980,6 +980,7 @@
     "capabilities": {
       "designWorkflow": "طراحی گردش‌کار",
       "publishDefinition": "انتشار تعریف‌ها",
+      "cancelRun": "لغو وظیفه‌ها",
       "startRun": "شروع اجرا",
       "attachPlugin": "افزودن افزونه",
       "createProject": "ساخت پروژه",
