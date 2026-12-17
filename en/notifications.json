@@ -29,7 +29,8 @@
     "node_assignmentFailed": "Step has no assignee",
     "node_failed": "Step could not run",
     "node_escalated": "Someone escalated a failed step",
-    "project_customerRevisionApplied": "Customer revision applied"
+    "project_customerRevisionApplied": "Customer revision applied",
+    "ai_creditExhausted": "AI credit has run out"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",

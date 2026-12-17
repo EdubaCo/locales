@@ -90,7 +90,9 @@
       "generic": "The assistant couldn't complete that request. Please try again.",
       "notEntitled": "AI features aren't included in your current plan.",
       "notConfigured": "No AI provider is configured for this workspace yet. Set one up in Settings → AI.",
-      "forbidden": "You don't have permission to use the AI assistant."
+      "forbidden": "You don't have permission to use the AI assistant.",
+      "creditExhausted": "This workspace has used all of its AI credit. A workspace administrator can see the balance in Settings → AI.",
+      "memberCapReached": "You have reached your monthly AI limit. A workspace administrator can raise it in Settings → AI."
     },
     "interview": {
       "toggle": "Ask me questions first",

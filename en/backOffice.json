@@ -18,7 +18,7 @@
     "packModerationPendingCount_other": "{{count}} pending submissions",
     "invoices": "Invoices",
     "groupPlatform": "Platform",
-    "ai": "AI default",
+    "ai": "AI and credit",
     "connectorNetwork": "Connector network",
     "dependencies": "Dependencies",
     "accessRequests": "Access requests",
@@ -72,7 +72,9 @@
       "runsPerMonth": "Runs / month",
       "storageGb": "Storage (GB)",
       "seats": "Seats",
-      "databaseGb": "Database (GB)"
+      "databaseGb": "Database (GB)",
+      "aiAllowance": "AI allowance (US$ / month)",
+      "tierDefault": "Tier default"
     },
     "retire": {
       "title": "Retire plan",
@@ -107,7 +109,7 @@
     "status": "Status",
     "sortOrder": "Sort order",
     "limits": "Limits",
-    "limitsHint": "Leave a field blank for unlimited. On Starter and Professional, a blank storage or database cap uses the tier default.",
+    "limitsHint": "Leave a field blank for unlimited. On Starter and Professional, a blank storage or database cap uses the tier default. A blank AI allowance always uses the tier default.",
     "referralEligible": "Earns referral rewards",
     "creditEligible": "Payable with account credit",
     "cancel": "Cancel",
@@ -779,14 +781,59 @@
     "save": "Save changes"
   },
   "ai": {
-    "title": "AI default",
+    "title": "AI and credit",
     "sub": "The model, endpoint and key that every workspace without its own AI configuration falls back to.",
     "section": "Platform default",
     "sectionSub": "Used only by workspaces whose plan includes AI and that have not set a model of their own.",
     "tenantsOptIn": "Each workspace still turns AI on from its own Settings → AI page.",
     "save": "Save changes",
     "saved": "AI default saved.",
-    "saveError": "Couldn't save your changes. Please try again."
+    "saveError": "Couldn't save your changes. Please try again.",
+    "credit": {
+      "loadError": "Could not load AI credit.",
+      "prices": {
+        "title": "Prices",
+        "sub": "What the supplier charges for the model, in US dollars per million tokens, and what you add on top.",
+        "needsModel": "Choose a platform model above and save it first.",
+        "needsPrices": "AI on the platform key is off until you save prices for {{model}}.",
+        "input": "Input price",
+        "output": "Output price",
+        "markup": "Markup (%)",
+        "reported": "Use the cost the supplier reports",
+        "reportedHint": "Some suppliers, such as OpenRouter, send the exact cost with each reply. When they don't, the prices above are used.",
+        "invalid": "Enter a number from 0 to 1,000.",
+        "save": "Save prices",
+        "saved": "Prices saved.",
+        "saveError": "Couldn't save the prices. Please try again."
+      },
+      "month": {
+        "title": "AI on the platform key",
+        "sub": "{{month}}, all workspaces",
+        "cost": "Supplier cost",
+        "charged": "Charged to workspaces",
+        "unspent": "Unused purchased credit"
+      },
+      "table": {
+        "workspace": "Workspace",
+        "charged": "Charged",
+        "allowance": "Allowance used",
+        "purchased": "Purchased credit",
+        "used": "{{used}} of {{total}}",
+        "view": "View",
+        "viewLabel": "View AI credit of {{name}}"
+      },
+      "detail": {
+        "back": "All workspaces",
+        "adjust": "Add or remove credit"
+      },
+      "adjust": {
+        "title": "Add or remove AI credit",
+        "subtitle": "For example, for a payment made outside Eduba. The workspace sees the change but not your reason.",
+        "done": "AI credit updated.",
+        "insufficient": "This workspace has less purchased credit than that.",
+        "error": "Couldn't change the credit. Please try again."
+      }
+    }
   },
   "connectorEgress": {
     "title": "Connector network",
