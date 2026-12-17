@@ -18,7 +18,16 @@
     "waitingOnPerson": "منتظر <b>{{names}}</b>",
     "contextInProjectWaitingOnYou": "{{context}} در <b>{{project}}</b>، منتظر <you>شما</you>",
     "contextInProjectWaitingOnPerson": "{{context}} در <b>{{project}}</b>، منتظر <b>{{names}}</b>",
-    "roleAssignedToYou": "نقش <b>{{role}}</b>، واگذارشده به <you>شما</you>"
+    "roleAssignedToYou": "نقش <b>{{role}}</b>، واگذارشده به <you>شما</you>",
+    "branchLabel": "شاخهٔ <b>{{branch}}</b>",
+    "slotLabel": "به‌عنوان <b>{{slot}}</b>",
+    "slots": {
+      "responsible": "مسئول",
+      "reviewer": "بازبین",
+      "supervisor": "سرپرست",
+      "checker": "کنترل‌کننده",
+      "approver": "تأییدکننده"
+    }
   },
   "actions": {
     "menu": "عملیات",
