@@ -110,6 +110,8 @@
     "sortOrder": "Sort order",
     "limits": "Limits",
     "limitsHint": "Leave a field blank for unlimited. On Starter and Professional, a blank storage or database cap uses the tier default. A blank AI allowance always uses the tier default.",
+    "aiFeatures": "AI features",
+    "aiFeaturesHint": "A workspace gets these when the plan is next assigned to it.",
     "referralEligible": "Earns referral rewards",
     "creditEligible": "Payable with account credit",
     "cancel": "Cancel",

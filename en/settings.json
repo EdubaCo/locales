@@ -967,7 +967,15 @@
     "saved": "AI settings saved.",
     "saveError": "Couldn't save your changes. Please try again.",
     "enable": "Enable AI assistant",
-    "enableHint": "Workflow designer, document summarization, and chat assistant become available.",
+    "enableHint": "Switches on what your plan includes: {{features}}.",
+    "enableHintNone": "Your plan includes no AI features that use a provider.",
+    "features": {
+      "assistant": "Chat assistant",
+      "workflow_builder": "Workflow design assistant",
+      "workflow_step": "AI steps in workflows",
+      "inbound_email": "Sorting incoming email",
+      "agent_access": "Access for outside agents (MCP)"
+    },
     "provider": {
       "title": "Provider & model",
       "sub": "Choose a model (including compatible third-party services) and provide its key, or point at your own Ollama endpoint.",
@@ -1008,7 +1016,7 @@
     "mcp": {
       "title": "MCP server for agents",
       "hint": "Lets AI agents and tools work in this workspace over MCP, as a machine user with its API token. They can do only what the machine user's roles allow.",
-      "enterpriseOnly": "Available on the Enterprise plan.",
+      "notInPlan": "Not included in your plan.",
       "enabled": "MCP server switched on.",
       "disabled": "MCP server switched off.",
       "error": "Couldn't change the MCP server. Please try again."
