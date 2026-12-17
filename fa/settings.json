@@ -198,6 +198,43 @@
       "enabled": "سرور MCP روشن شد.",
       "disabled": "سرور MCP خاموش شد.",
       "error": "سرور MCP تغییر نکرد. لطفاً دوباره تلاش کنید."
+    },
+    "credit": {
+      "available": "قابل‌استفاده",
+      "allowance": "سهم ماه",
+      "allowanceUsed": "{{used}} از {{total}} مصرف شده",
+      "purchased": "اعتبار خریداری‌شده",
+      "hint": "اول سهم ماه مصرف می‌شود. این سهم اول هر ماه میلادی (به وقت UTC) تازه می‌شود و باقی‌مانده‌اش به ماه بعد نمی‌رسد.",
+      "usage": {
+        "title": "مصرف این ماه",
+        "empty": "این ماه از هوش مصنوعی استفاده نشده است.",
+        "member": "عضو",
+        "purpose": "کاربرد",
+        "calls": "درخواست‌ها",
+        "charge": "هزینه",
+        "automation": "خودکار",
+        "unknownMember": "عضو ناشناس ({{id}})"
+      },
+      "purpose": {
+        "assistant": "دستیار",
+        "workflow_builder": "طراح گردش‌کار",
+        "workflow_step": "مرحلهٔ گردش‌کار",
+        "inbound_email": "ایمیل دریافتی"
+      },
+      "history": {
+        "title": "تاریخچهٔ اعتبار",
+        "empty": "هنوز اعتباری اضافه نشده است.",
+        "date": "تاریخ",
+        "type": "نوع",
+        "reason": "دلیل",
+        "amount": "مبلغ"
+      },
+      "source": {
+        "purchase": "خرید",
+        "refund": "بازپرداخت",
+        "adjustment": "اصلاح",
+        "allowance": "تسویه از سهم ماه"
+      }
     }
   },
   "storage": {

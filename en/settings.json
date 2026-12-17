@@ -1011,6 +1011,43 @@
       "enabled": "MCP server switched on.",
       "disabled": "MCP server switched off.",
       "error": "Couldn't change the MCP server. Please try again."
+    },
+    "credit": {
+      "available": "Available now",
+      "allowance": "Monthly allowance",
+      "allowanceUsed": "{{used}} of {{total}} used",
+      "purchased": "Purchased credit",
+      "hint": "The monthly allowance is used first. It renews on the 1st of each month (UTC), and what is left does not carry over.",
+      "usage": {
+        "title": "Usage this month",
+        "empty": "No AI use this month.",
+        "member": "Member",
+        "purpose": "Used for",
+        "calls": "Requests",
+        "charge": "Charged",
+        "automation": "Automation",
+        "unknownMember": "Unknown member ({{id}})"
+      },
+      "purpose": {
+        "assistant": "Assistant",
+        "workflow_builder": "Workflow builder",
+        "workflow_step": "Workflow step",
+        "inbound_email": "Incoming email"
+      },
+      "history": {
+        "title": "Credit history",
+        "empty": "No credit has been added yet.",
+        "date": "Date",
+        "type": "Type",
+        "reason": "Reason",
+        "amount": "Amount"
+      },
+      "source": {
+        "purchase": "Purchase",
+        "refund": "Refund",
+        "adjustment": "Adjustment",
+        "allowance": "Paid from allowance"
+      }
     }
   },
   "storage": {
