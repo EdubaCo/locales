@@ -1,0 +1,111 @@
+{
+  "title": "Customers",
+  "subtitle": "The companies you work for",
+  "breadcrumb": "Breadcrumb",
+  "new": "New customer",
+  "search": "Search customers",
+  "showArchived": "Show archived",
+  "archivedBadge": "Archived",
+  "columns": {
+    "name": "Customer",
+    "location": "Location",
+    "projects": "Projects",
+    "contacts": "Contacts"
+  },
+  "empty": {
+    "title": "No customers yet",
+    "body": "Add a customer to keep its details, contacts and documents in one place.",
+    "noMatchTitle": "No customer matches",
+    "noMatchBody": "Try another name, or show archived customers too."
+  },
+  "loadError": "Couldn't load customers.",
+  "retry": "Retry",
+  "noAccess": {
+    "title": "You don't have access to customers",
+    "body": "Ask an administrator for the “View customers” permission."
+  },
+  "notFound": {
+    "title": "Customer not found",
+    "body": "It may have been removed, or the link is wrong.",
+    "back": "Back to customers"
+  },
+  "tabs": {
+    "overview": "Overview",
+    "contacts": "Contacts",
+    "documents": "Documents"
+  },
+  "actions": {
+    "edit": "Edit",
+    "archive": "Archive",
+    "restore": "Restore"
+  },
+  "archiveHint": "An archived customer can't be picked for a new project. Its projects stay as they are.",
+  "archivedNotice": "This customer is archived. It can't be picked for a new project.",
+  "archiveError": "Couldn't update the customer. Please try again.",
+  "overview": {
+    "identity": "Details",
+    "address": "Address",
+    "notes": "Notes",
+    "projects": "Projects",
+    "noProjects": "No projects for this customer yet.",
+    "empty": "Not set"
+  },
+  "fields": {
+    "name": "Name",
+    "taxId": "Tax ID",
+    "website": "Website",
+    "phone": "Phone",
+    "email": "Email",
+    "addressLine": "Address",
+    "city": "City",
+    "region": "State or province",
+    "country": "Country",
+    "postalCode": "Postal code",
+    "notes": "Notes",
+    "jobTitle": "Job title"
+  },
+  "form": {
+    "createTitle": "New customer",
+    "editTitle": "Edit customer",
+    "websiteHint": "Starts with http:// or https://",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving…",
+    "create": "Create customer",
+    "nameTaken": "A customer with this name already exists.",
+    "openExisting": "Open it",
+    "invalid": "Check the marked fields.",
+    "error": "Couldn't save the customer. Please try again."
+  },
+  "logo": {
+    "label": "Logo",
+    "upload": "Upload logo",
+    "replace": "Replace logo",
+    "remove": "Remove logo",
+    "hint": "Any image. It is scaled to fit, with nothing cut off.",
+    "unreadable": "This file can't be read as an image.",
+    "error": "Couldn't save the logo. Please try again."
+  },
+  "documents": {
+    "empty": "No documents yet",
+    "emptyBody": "Contracts, price lists and other files of this customer go here.",
+    "loadError": "Couldn't load the documents.",
+    "downloadError": "Couldn't download the file. Please try again."
+  },
+  "contacts": {
+    "add": "Add contact",
+    "addTitle": "New contact",
+    "editTitle": "Edit contact",
+    "edit": "Edit {{name}}",
+    "remove": "Remove {{name}}",
+    "primary": "Main contact",
+    "setPrimary": "This is the main contact",
+    "empty": "No contacts yet",
+    "emptyBody": "Add the people you deal with at this customer.",
+    "removeTitle": "Remove {{name}}?",
+    "removeBody": "Their name, email and phone are deleted for good.",
+    "removeConfirm": "Remove contact",
+    "removeError": "Couldn't remove the contact. Please try again.",
+    "error": "Couldn't save the contact. Please try again."
+  }
+}

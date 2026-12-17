@@ -108,6 +108,8 @@
     "typePlaceholder": "مثال: مشتری، داخلی",
     "customerLabel": "مشتری",
     "customerPlaceholder": "مثال: شرکت Acme",
+    "customerNew": "«{{name}}» جدید است و همراه این پروژه به مشتریان شما اضافه می‌شود.",
+    "customerNone": "بدون مشتری",
     "optional": "اختیاری",
     "descriptionLabel": "توضیحات",
     "targetDateLabel": "تاریخ پایان برنامه‌ریزی‌شده",
