@@ -12,7 +12,7 @@
   "customize": "Customize",
   "done": "Done",
   "newTask": "New task",
-  "editHint": "Drag gadgets to move them, or use the arrow buttons. Remove the ones you do not need. The layout is saved for you only.",
+  "editHint": "Drag a gadget to move it, and drag its corner to resize it. Remove the ones you do not need. The layout is saved for you only.",
   "reset": "Reset to default",
   "resetDone": "The default layout is back.",
   "views": "Saved views",
@@ -22,9 +22,9 @@
   "deleteView": "Delete view",
   "viewSaveError": "Your saved views were not changed. Try again.",
   "viewLimit": "You can keep up to 10 views. Delete one to save another.",
-  "viewSaved": "View \u201c{{name}}\u201d saved.",
-  "viewLoaded": "View \u201c{{name}}\u201d applied.",
-  "viewDeleted": "View \u201c{{name}}\u201d deleted.",
+  "viewSaved": "View “{{name}}” saved.",
+  "viewLoaded": "View “{{name}}” applied.",
+  "viewDeleted": "View “{{name}}” deleted.",
   "emptyLayout": "Your home has no gadgets. Choose Customize to add some.",
   "moved": "{{name}} moved to position {{position, number}}.",
   "removed": "{{name}} removed.",
@@ -32,6 +32,11 @@
   "moveEarlier": "Move {{name}} earlier",
   "moveLater": "Move {{name}} later",
   "remove": "Remove {{name}}",
+  "moveResize": "Move or resize {{name}}: the arrow keys move it, Shift with the arrow keys resizes it",
+  "resize": "Resize {{name}}",
+  "autoHeight": "Fit {{name}} to its content",
+  "movedTo": "{{name}} moved.",
+  "resized": "{{name}} resized.",
   "addTitle": "Add a gadget",
   "allAdded": "Every gadget is already on your home.",
   "stepOf": "Step {{index, number}} of {{total, number}}",
@@ -193,6 +198,7 @@
       "delayedCard": "Open, with a late step",
       "delayedLegend": "Late, not critical",
       "critical": "Urgent or high priority, late or due soon"
-    }
+    },
+    "pageSize": "Rows per page"
   }
 }
