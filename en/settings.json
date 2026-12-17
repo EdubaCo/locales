@@ -683,6 +683,8 @@
       "startRun": "Start runs",
       "attachPlugin": "Attach plugins",
       "createProject": "Create projects",
+      "viewCustomers": "View customers",
+      "manageCustomers": "Manage customers",
       "createTask": "Create tasks",
       "importPack": "Import packs",
       "attachStandard": "Attach standards",
