@@ -977,8 +977,6 @@
       "ollamaBaseUrl": "Ollama base URL",
       "ollamaHint": "Your own Ollama endpoint — no key required; data stays in your network.",
       "ollamaRequired": "A base URL is required for an Ollama model.",
-      "modelUnsetInherited": "Use the platform default ({{model}})",
-      "inheritedHint": "This workspace has no model of its own, so the platform default ({{model}}) is used.",
       "modelCustom": "Custom model…",
       "endpointFixed": "Endpoint: {{url}}",
       "protocol": "Provider protocol",
@@ -1047,7 +1045,27 @@
         "refund": "Refund",
         "adjustment": "Adjustment",
         "allowance": "Paid from allowance"
+      },
+      "title": "Eduba AI credit",
+      "loadError": "Could not load AI credit.",
+      "notReady": "Eduba AI isn't ready yet. The platform operator still has to finish setting it up.",
+      "out": "AI has stopped because this month's allowance and your purchased credit are used up. It starts again when credit is added or next month's allowance begins.",
+      "cap": {
+        "label": "Monthly limit per member (US$)",
+        "none": "No limit",
+        "hint": "Applies to each member separately. Leave it blank for no limit. Workflow steps and incoming email don't count toward any member.",
+        "save": "Save limit",
+        "saved": "Limit saved.",
+        "saveError": "Couldn't save the limit. Please try again."
       }
+    },
+    "source": {
+      "title": "Who provides AI",
+      "eduba": "Eduba AI",
+      "edubaHint": "Nothing to set up. It uses your plan's monthly allowance first, then purchased credit.",
+      "edubaUnavailable": "Not set up on this installation.",
+      "own": "Your own provider and key",
+      "ownHint": "You pay your provider directly. Eduba does not measure or limit this use."
     }
   },
   "storage": {
