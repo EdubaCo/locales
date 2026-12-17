@@ -397,7 +397,26 @@
     "saveDraftShort": "Draft",
     "returnReason": "Reason for returning",
     "returnReasonRequired": "Write why you are returning it, then submit again.",
-    "makerCannotReview": "You did this work, so someone else has to review it."
+    "makerCannotReview": "You did this work, so someone else has to review it.",
+    "step": {
+      "you": "You",
+      "due": "Due {{date}}",
+      "yes": "Yes",
+      "no": "No",
+      "status": {
+        "open": "Waiting",
+        "sent_back": "Sent back",
+        "taken_back": "Taken back",
+        "closed": "Closed"
+      },
+      "next": "Next"
+    },
+    "dueChip": {
+      "overdue": "Overdue {{when}}",
+      "due": "Due {{when}}",
+      "finished": "Finished {{date}}",
+      "tip": "{{step}} due {{date}}"
+    }
   },
   "createTask": {
     "title": "New task",
