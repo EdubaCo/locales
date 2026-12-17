@@ -80,6 +80,7 @@
       "finalizing": "Finalizing revision…"
     },
     "denied": "You are not permitted to upload here.",
+    "nameTaken": "A document with this name already exists. Open it and upload a new revision instead.",
     "afcLocked": "This document is approved for construction (AFC), so it takes no new revisions. A customer revision reset reopens it.",
     "error": "Upload failed. Nothing was saved — please try again.",
     "disabledReason": {

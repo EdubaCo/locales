@@ -31,7 +31,8 @@
   },
   "tabs": {
     "overview": "Overview",
-    "contacts": "Contacts"
+    "contacts": "Contacts",
+    "documents": "Documents"
   },
   "actions": {
     "edit": "Edit",
@@ -84,6 +85,12 @@
     "hint": "Any image. It is scaled to fit, with nothing cut off.",
     "unreadable": "This file can't be read as an image.",
     "error": "Couldn't save the logo. Please try again."
+  },
+  "documents": {
+    "empty": "No documents yet",
+    "emptyBody": "Contracts, price lists and other files of this customer go here.",
+    "loadError": "Couldn't load the documents.",
+    "downloadError": "Couldn't download the file. Please try again."
   },
   "contacts": {
     "add": "Add contact",
