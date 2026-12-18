@@ -1293,6 +1293,7 @@
       "balanceError": "Couldn't load your credit balance. Please try again.",
       "spendable": "Spendable",
       "pending": "Pending",
+      "reserved": "Reserved",
       "note": "Credit is applied automatically to platform charges. It's discount-only — it never expires and can't be cashed out.",
       "history": "Credit history",
       "historySub": "Every grant, applied credit, and adjustment on your account.",
