@@ -249,6 +249,30 @@
       "cancel": "Cancel",
       "submit": "Create user",
       "noRole": "No role"
+    },
+    "admins": {
+      "title": "Administrators",
+      "hint": "Use these when an administrator of this workspace is locked out. Each action signs them out everywhere, is recorded in the security log, and they are told by e-mail.",
+      "empty": "This workspace has no active administrator.",
+      "loadError": "Could not load the administrators.",
+      "table": {
+        "name": "Administrator",
+        "mfa": "Two-step verification",
+        "actions": "Actions"
+      },
+      "mfaOn": "On",
+      "mfaOff": "Off",
+      "passkeys_one": "{{count}} passkey",
+      "passkeys_other": "{{count}} passkeys",
+      "setPassword": "Set password",
+      "sendLink": "Send reset link",
+      "resetMfa": "Reset 2FA",
+      "toast": {
+        "passwordSet": "Password set for {{name}}. They were signed out and told by e-mail.",
+        "mfaReset": "Two-step verification reset for {{name}}. They were signed out and told by e-mail.",
+        "mfaNotOn": "{{name}} no longer has two-step verification on.",
+        "error": "Something went wrong. Nothing was changed."
+      }
     }
   },
   "tenantForm": {
