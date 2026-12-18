@@ -360,7 +360,16 @@
     },
     "diagram": "Diagram",
     "diagramClose": "Close",
-    "diagramError": "The diagram could not be loaded."
+    "diagramError": "The diagram could not be loaded.",
+    "sendBack": {
+      "open": "Send back",
+      "title": "Send back to {{step}}",
+      "reason": "Reason",
+      "cancel": "Cancel",
+      "confirm": "Send back",
+      "close": "Close",
+      "error": "The step could not be sent back. It may already have been completed."
+    }
   },
   "createTask": {
     "title": "New task",
