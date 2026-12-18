@@ -47,7 +47,8 @@
     "myDelegation": "Away & delegation",
     "privacy": "Privacy",
     "profile": "Profile",
-    "profileFields": "Profile fields"
+    "profileFields": "Profile fields",
+    "accountSecurity": "Sign-in security"
   },
   "comingSoon": {
     "title": "{{section}} coming soon",
@@ -1827,6 +1828,57 @@
       "quote_expired": "This price has expired. Get the new price.",
       "provider_unavailable": "The payment page is not answering. Try again in a moment.",
       "generic": "Something went wrong. Try again."
+    }
+  },
+  "accountSecurity": {
+    "title": "Sign-in security",
+    "subtitle": "Protect your account with a second step when you sign in.",
+    "loadError": "We couldn't load your sign-in security. Try again.",
+    "totp": {
+      "title": "Authenticator app",
+      "on": "On",
+      "off": "Off",
+      "offBody": "When this is on, you enter a code from your authenticator app after your password.",
+      "onBody": "You enter a code from your authenticator app after your password.",
+      "enable": "Turn on",
+      "scan": "Scan this QR code with your authenticator app, or type the setup key by hand.",
+      "qrLabel": "QR code for your authenticator app",
+      "secretLabel": "Setup key",
+      "copy": "Copy key",
+      "copied": "Copied",
+      "codeLabel": "6-digit code",
+      "confirm": "Confirm and turn on",
+      "cancel": "Cancel",
+      "invalidCode": "That code is not valid or has expired.",
+      "rateLimited": "Too many attempts. Wait a few minutes and try again.",
+      "generic": "Something went wrong. Try again."
+    },
+    "backup": {
+      "title": "Backup codes",
+      "remaining": "Backup codes left: {{count}}",
+      "low": "You are running low. Make a new set before you run out.",
+      "intro": "Use a backup code to sign in if you lose your authenticator app. Each code works once.",
+      "saveTitle": "Save your backup codes",
+      "saveBody": "This is the only time they are shown. Keep them somewhere safe, away from your password.",
+      "copyAll": "Copy all",
+      "download": "Download",
+      "downloadName": "backup-codes.txt",
+      "saved": "I have saved these codes",
+      "done": "Done",
+      "regenerate": "Make new codes",
+      "regenerateBody": "The old codes stop working. Enter a code from your authenticator app or one of your backup codes to continue.",
+      "codeOrBackup": "Authenticator or backup code",
+      "submit": "Make new codes"
+    },
+    "disable": {
+      "title": "Turn off the second step",
+      "body": "Enter your password and a code from your authenticator app or a backup code.",
+      "action": "Turn off",
+      "password": "Password",
+      "codeOrBackup": "Authenticator or backup code",
+      "confirm": "Turn off",
+      "badPassword": "That password is not right.",
+      "done": "The second step is off."
     }
   }
 }
