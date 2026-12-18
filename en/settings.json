@@ -92,7 +92,9 @@
       "deactivate": "Deactivate",
       "erase": "Erase user (GDPR)",
       "setPassword": "Set password",
-      "revokeInvite": "Revoke invite"
+      "revokeInvite": "Revoke invite",
+      "resetLink": "Send reset link",
+      "resetMfa": "Reset 2FA"
     },
     "invite": {
       "title": "Invite member",
@@ -361,7 +363,10 @@
       "lastAdminGuard": "Can't complete this change — it would leave nobody able to manage users. Assign another member the ability to manage users first.",
       "passwordSet": "Password set for {{name}}. They were signed out everywhere.",
       "inviteRevoked": "Invite for {{email}} revoked.",
-      "inviteInUse": "The invite was not revoked: this member is still in a group or unit, or has work assigned. Remove them from those first, or erase the user."
+      "inviteInUse": "The invite was not revoked: this member is still in a group or unit, or has work assigned. Remove them from those first, or erase the user.",
+      "resetMfaDone": "2FA reset for {{name}}. They were signed out everywhere.",
+      "mfaNotOn": "{{name}} no longer has 2FA turned on.",
+      "resetLinkError": "Couldn’t create the reset link. Please try again."
     },
     "edit": {
       "action": "Edit profile",
@@ -376,6 +381,26 @@
       "save": "Save",
       "clearStatus": "Clear status",
       "statusCleared": "{{name}}'s status was cleared."
+    },
+    "twoFactor": "2FA on",
+    "resetLink": {
+      "title": "Password reset link ready",
+      "subtitle": "Give this link to {{email}}. They open it and choose a new password.",
+      "emailSentNote": "The link was also e-mailed to {{email}}.",
+      "noEmailNote": "No e-mail was sent because mail is not set up. Copy the link and give it to them directly.",
+      "linkLabel": "Reset link",
+      "expiresAt": "The link works once and expires {{datetime}}. Making a new link cancels this one.",
+      "copy": "Copy link",
+      "copied": "Copied to clipboard.",
+      "close": "Done",
+      "error": "Couldn’t copy the link. Please try again."
+    },
+    "resetMfa": {
+      "title": "Reset 2FA for {{name}}?",
+      "body": "Two-step verification is turned off, their backup codes are deleted and they are signed out everywhere. They can then sign in with their password and turn it on again. We e-mail them about it.",
+      "passkeys": "Also remove their passkeys",
+      "cancel": "Cancel",
+      "confirm": "Reset 2FA"
     }
   },
   "groups": {
@@ -1293,6 +1318,7 @@
       "balanceError": "Couldn't load your credit balance. Please try again.",
       "spendable": "Spendable",
       "pending": "Pending",
+      "reserved": "Reserved",
       "note": "Credit is applied automatically to platform charges. It's discount-only — it never expires and can't be cashed out.",
       "history": "Credit history",
       "historySub": "Every grant, applied credit, and adjustment on your account.",
