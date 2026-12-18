@@ -369,6 +369,15 @@
       "confirm": "Send back",
       "close": "Close",
       "error": "The step could not be sent back. It may already have been completed."
+    },
+    "takeBack": {
+      "open": "Take back",
+      "title": "Take back {{step}}",
+      "reason": "Reason",
+      "cancel": "Cancel",
+      "confirm": "Take back",
+      "close": "Close",
+      "error": "The step could not be taken back. The next person may already have submitted theirs."
     }
   },
   "createTask": {

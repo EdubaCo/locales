@@ -147,6 +147,8 @@
         "claimed": "مرحله برداشته شد",
         "released": "مرحله رها شد",
         "reassigned": "مرحله دوباره واگذار شد",
+        "sentBack": "مرحله برگردانده شد",
+        "takenBack": "مرحله پس گرفته شد",
         "assignmentChanged": "واگذاری عوض شد",
         "bulkAssignmentChanged": "واگذاری گروهی عوض شد"
       },
