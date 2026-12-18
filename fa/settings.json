@@ -387,7 +387,8 @@
       "storage": "فضای ذخیره‌سازی",
       "seats": "کاربران",
       "unlimited": "نامحدود",
-      "gb": "{{count}} گیگابایت"
+      "gb": "{{count}} گیگابایت",
+      "usedOf": "{{used}} از {{cap}}"
     },
     "interval": {
       "monthly": "پرداخت ماهانه",

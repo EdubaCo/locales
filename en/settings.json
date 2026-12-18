@@ -1203,7 +1203,8 @@
       "storage": "Storage",
       "seats": "Seats",
       "unlimited": "Unlimited",
-      "gb": "{{count}} GB"
+      "gb": "{{count}} GB",
+      "usedOf": "{{used}} of {{cap}}"
     },
     "interval": {
       "monthly": "Billed monthly",
