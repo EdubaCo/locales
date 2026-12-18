@@ -1759,7 +1759,6 @@
   "payments": {
     "renew": {
       "title": "Pay online",
-      "sub": "Renew {{plan}} for another period with a bank card, through Zarinpal.",
       "button": "Renew now",
       "dialog": "Renew {{plan}}"
     },
@@ -1767,7 +1766,6 @@
       "button": "Buy credit",
       "dialog": "Buy AI credit",
       "amount": "Amount to pay (Toman)",
-      "hint": "Between {{min}} and {{max}} Toman. VAT is part of this amount.",
       "credit": "You get about US${{usd}} of AI credit.",
       "next": "See the price",
       "belowMinimum": "The smallest purchase is {{min}} Toman.",
@@ -1783,7 +1781,6 @@
       "pay": "Pay with Zarinpal",
       "creating": "Preparing payment…",
       "redirecting": "Taking you to Zarinpal…",
-      "hint": "You finish the payment on zarinpal.com.",
       "priceHeld": "Price held for {time}",
       "expired": "This price has expired.",
       "getNewPrice": "Get the new price",
@@ -1817,7 +1814,7 @@
       "reference": "Reference",
       "card": "Card",
       "copy": "Copy",
-      "dismiss": "Dismiss",
+      "dismiss": "Close",
       "notFound": "This payment could not be found."
     },
     "errors": {
