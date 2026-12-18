@@ -1189,14 +1189,14 @@
       "productionReportRetentionDays": "مدت نگهداری گزارش‌ها",
       "productionScreenshotsAllowed": "اجازهٔ پیوست تصویر صفحه",
       "productionTrailLength": "تعداد اقدام‌های ثبت‌شده",
-      "productionEdgeCheck": "بررسی دسترسی به سرور",
+      "productionEdgeCheck": "بررسی لبه",
       "agentMaxTokenLifetimeDays": "بیشترین عمر توکن"
     },
     "unit": {
       "stagingRecordingRetentionDays": "روز",
       "stagingReportWindowMinutes": "دقیقه",
-      "stagingMaxSessionMiB": "مگابایت",
-      "stagingMaxTotalGiB": "گیگابایت",
+      "stagingMaxSessionMiB": "MiB",
+      "stagingMaxTotalGiB": "GiB",
       "productionReportRetentionDays": "روز",
       "productionTrailLength": "اقدام",
       "agentMaxTokenLifetimeDays": "روز"
