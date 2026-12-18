@@ -168,7 +168,6 @@
     "whyLabel": "What needs fixing?",
     "cancel": "Cancel",
     "sendBack": "Send back",
-    "later": "Later",
     "go": "Send as “{{outcome}}”"
   },
   "taskOverview": {

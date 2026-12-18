@@ -82,8 +82,6 @@
     "status": "وضعیت",
     "startedLabel": "زمان شروع",
     "filesCount": "فایل‌ها ({{count}})",
-    "whatHappenedLast": "آخرین رویداد",
-    "viewFullActivity": "مشاهدهٔ همهٔ فعالیت‌ها ←",
     "viewAllSteps": "نمایش همهٔ مرحله‌ها",
     "hideSteps": "پنهان کردن مرحله‌ها",
     "stepUpcoming": "پیش رو",
@@ -125,13 +123,6 @@
     "yourTurnCallout": "نوبت شماست؛ اقدام بعدی شما",
     "extraStepsHeading_one": "یک مرحلهٔ باز دیگر هم در این اجرا دارید",
     "extraStepsHeading_other": "{{count}} مرحلهٔ باز دیگر هم در این اجرا دارید",
-    "deferred": {
-      "loading": "در حال بارگذاری…",
-      "activityTitle": "فعالیت‌ها",
-      "activityBody": "فهرست کامل فعالیت‌های اجرا به‌زودی اینجا اضافه می‌شود؛ تا حالا {{count}} رویداد ثبت شده است.",
-      "filesTitle": "فایل‌های وظیفه",
-      "filesBody": "مدیریت کامل فایل‌ها به‌زودی اینجا اضافه می‌شود؛ این وظیفه {{count}} فایل دارد."
-    },
     "files": {
       "historyTitle": "تاریخچهٔ بازنگری‌ها",
       "issued": "صادرشده",
@@ -158,55 +149,6 @@
         "attest": "تأیید صحت",
         "generated": "تولیدشده",
         "connector": "از کانکتور"
-      }
-    },
-    "activity": {
-      "filters": {
-        "all": "همه",
-        "step": "مرحله‌ها",
-        "comment": "نظرها",
-        "file": "فایل‌ها"
-      },
-      "op": {
-        "added": "اضافه شد",
-        "modified": "تغییر کرد",
-        "removed": "حذف شد"
-      },
-      "completed": "تکمیل کرد",
-      "commented": "نظر داد",
-      "fileAdded": "فایلی اضافه کرد",
-      "fileModified": "فایلی را به‌روزرسانی کرد",
-      "systemActor": "سیستم",
-      "unknownActor": "یکی از همکاران",
-      "empty": "هنوز فعالیتی روی این وظیفه ثبت نشده.",
-      "emptyFilter": "موردی با این فیلتر پیدا نشد.",
-      "fieldChanged": {
-        "dueAt": "تاریخ سررسید را تغییر داد",
-        "priority": "اولویت را تغییر داد",
-        "ownerUnitId": "واحد مسئول را تغییر داد"
-      },
-      "fieldFromTo": "از {{from}} به {{to}}",
-      "fieldUnset": "تنظیم نشده",
-      "system": {
-        "run.started": "گردش‌کار را شروع کرد",
-        "run.completed": "گردش‌کار را کامل کرد",
-        "run.failed": "گردش‌کار را با خطا تمام کرد",
-        "run.cancelled": "گردش‌کار را لغو کرد",
-        "run.suspended": "گردش‌کار را متوقف کرد",
-        "run.resumed": "گردش‌کار را از سر گرفت",
-        "node.failed": "در یکی از مرحله‌ها خطا رخ داد",
-        "task.created": "این وظیفه را ساخت",
-        "task.reopened": "این وظیفه را دوباره باز کرد",
-        "task.staffingChanged": "مسئول یک مرحله را عوض کرد",
-        "round.started": "دور جدیدی را شروع کرد",
-        "standards.runFlagged": "نسخهٔ جدید یک استاندارد مرتبط را علامت زد",
-        "task.linked": "یک وظیفهٔ مرتبط را شروع کرد",
-        "task.claimed": "برداشت",
-        "task.released": "رها کرد",
-        "task.releasedForced": "پس گرفت",
-        "task.reassigned": "دوباره واگذار کرد",
-        "task.assignmentChanged": "افراد این وظیفه را عوض کرد",
-        "task.bulkAssignmentChanged": "افراد این وظیفه را در واگذاری گروهی عوض کرد"
       }
     },
     "copyLink": "کپی لینک",
@@ -243,7 +185,6 @@
       "intro": "مرحله را دوباره اجرا کنید یا آن را رها کنید. با رها کردن، این شاخه از اجرا تمام می‌شود."
     },
     "youBadge": "شما",
-    "decision": "تصمیم",
     "fields": {
       "outcome": "تصمیم",
       "comment": "نظر برای مرحلهٔ بعد",

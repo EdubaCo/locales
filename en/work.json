@@ -82,8 +82,6 @@
     "status": "Status",
     "startedLabel": "Started",
     "filesCount": "Files · {{count}}",
-    "whatHappenedLast": "What happened last",
-    "viewFullActivity": "View full activity →",
     "viewAllSteps": "View all steps",
     "hideSteps": "Hide steps",
     "stepUpcoming": "Upcoming",
@@ -125,13 +123,6 @@
     "yourTurnCallout": "Your turn — what to do now",
     "extraStepsHeading_one": "You have {{count}} more open step on this run",
     "extraStepsHeading_other": "You have {{count}} more open steps on this run",
-    "deferred": {
-      "loading": "Loading…",
-      "activityTitle": "Activity feed",
-      "activityBody": "The full run activity feed lands here soon — {{count}} events so far.",
-      "filesTitle": "Task files",
-      "filesBody": "Full file management lands here soon — {{count}} files on this task."
-    },
     "files": {
       "historyTitle": "Version history",
       "issued": "Issued",
@@ -158,55 +149,6 @@
         "attest": "Attested",
         "generated": "Generated",
         "connector": "From a connector"
-      }
-    },
-    "activity": {
-      "filters": {
-        "all": "All",
-        "step": "Steps",
-        "comment": "Comments",
-        "file": "Files"
-      },
-      "op": {
-        "added": "Added",
-        "modified": "Modified",
-        "removed": "Removed"
-      },
-      "completed": "completed",
-      "commented": "commented",
-      "fileAdded": "added a file",
-      "fileModified": "updated a file",
-      "systemActor": "System",
-      "unknownActor": "A teammate",
-      "empty": "No activity on this task yet.",
-      "emptyFilter": "Nothing matches this filter.",
-      "fieldChanged": {
-        "dueAt": "changed the due date",
-        "priority": "changed the priority",
-        "ownerUnitId": "changed the owner unit"
-      },
-      "fieldFromTo": "from {{from}} to {{to}}",
-      "fieldUnset": "not set",
-      "system": {
-        "run.started": "started the workflow",
-        "run.completed": "completed the workflow",
-        "run.failed": "ended the workflow with an error",
-        "run.cancelled": "cancelled the workflow",
-        "run.suspended": "paused the workflow",
-        "run.resumed": "resumed the workflow",
-        "node.failed": "hit an error on a step",
-        "task.created": "created this task",
-        "task.reopened": "reopened this task",
-        "task.staffingChanged": "changed who does a step",
-        "round.started": "started a new round",
-        "standards.runFlagged": "flagged a standards update",
-        "task.linked": "started a linked task",
-        "task.claimed": "claimed",
-        "task.released": "released",
-        "task.releasedForced": "took back",
-        "task.reassigned": "reassigned",
-        "task.assignmentChanged": "changed who is assigned to this task",
-        "task.bulkAssignmentChanged": "changed who is assigned to this task in a bulk assign"
       }
     },
     "copyLink": "Copy link",
@@ -243,7 +185,6 @@
       "intro": "Retry the step, or abandon it. Abandoning ends this branch of the run."
     },
     "youBadge": "You",
-    "decision": "Decision",
     "fields": {
       "outcome": "Decision",
       "comment": "Note for the next step",
