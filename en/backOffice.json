@@ -11,7 +11,7 @@
     "wallets": "Wallets",
     "affiliates": "Affiliates",
     "referralProgram": "Referral program",
-    "feedback": "Docs feedback",
+    "feedback": "Feedback inbox",
     "feedbackNewCount": "{{count}} new submission",
     "feedbackNewCount_other": "{{count}} new submissions",
     "emailLog": "Outgoing email",
@@ -27,7 +27,8 @@
     "accessRequestsPendingCount_one": "{{count}} pending request",
     "accessRequestsPendingCount_other": "{{count}} pending requests",
     "notifications": "Notifications",
-    "planEnd": "Plan end"
+    "planEnd": "Plan end",
+    "feedbackSettings": "Feedback"
   },
   "plans": {
     "title": "Plan catalog",
@@ -615,7 +616,7 @@
     }
   },
   "feedback": {
-    "title": "Docs feedback",
+    "title": "Feedback",
     "subtitle": "Triage the change requests and corrections readers submit from the documentation.",
     "filterByArticle": "Filter by article",
     "articlePlaceholder": "Filter by article slug…",
@@ -648,7 +649,24 @@
       "resolved": "Marked as resolved.",
       "dismissed": "Dismissed.",
       "error": "Could not update the submission."
-    }
+    },
+    "filterBySource": "Source",
+    "filterByType": "Type",
+    "anySource": "All sources",
+    "anyType": "All types",
+    "source": {
+      "docs": "Docs",
+      "staging": "Staging",
+      "production": "Production"
+    },
+    "type": {
+      "problem": "Problem",
+      "idea": "Idea",
+      "praise": "Praise"
+    },
+    "open": "Open",
+    "hasScreenshot": "Screenshot attached",
+    "hasRecording": "Recording attached"
   },
   "emailLog": {
     "title": "Outgoing email",
@@ -1075,5 +1093,141 @@
         "past_end_date": "Period is over"
       }
     }
+  },
+  "feedbackDetail": {
+    "title": "Feedback details",
+    "loadError": "The feedback could not be loaded. Try again.",
+    "route": "Page",
+    "article": "Article",
+    "version": "App version",
+    "browser": "Browser",
+    "locale": "Language",
+    "submitter": "Sender",
+    "tenant": "Workspace",
+    "created": "Sent",
+    "session": "Debug session",
+    "screenshot": "Screenshot",
+    "screenshotError": "The screenshot could not be loaded.",
+    "errorIds": "Error ids",
+    "network": "Network",
+    "online": "Connection",
+    "effectiveType": "Connection type",
+    "rtt": "Round trip",
+    "downlink": "Download speed"
+  },
+  "replay": {
+    "title": "Recording",
+    "range": "Recording range",
+    "window_one": "{{count}} minute before the report",
+    "window_other": "{{count}} minutes before the report",
+    "whole": "Whole session",
+    "play": "Play",
+    "pause": "Pause",
+    "seek": "Position",
+    "failed": "The replay could not be shown.",
+    "loadError": "The recording could not be loaded. Try again.",
+    "truncated": "Part of this range was left out because it is too large.",
+    "noSnapshot": "This range has no page to replay. Open the whole session.",
+    "online": "online",
+    "offline": "offline",
+    "tab": {
+      "timeline": "Timeline",
+      "network": "Network",
+      "console": "Console",
+      "errors": "Errors"
+    },
+    "kind": {
+      "env": "Device",
+      "nav": "Page",
+      "click": "Click",
+      "submit": "Submit",
+      "input": "Field",
+      "request": "Request",
+      "net": "Network",
+      "console": "Console",
+      "error": "Error",
+      "analytics": "Analytics"
+    },
+    "errorKind": {
+      "network": "Network error",
+      "timeout": "Timed out",
+      "abort": "Aborted"
+    },
+    "request": {
+      "correlationId": "Correlation id",
+      "requestBytes": "Request size (bytes)",
+      "responseBytes": "Response size (bytes)",
+      "requestBody": "Request body",
+      "responseBody": "Response body"
+    }
+  },
+  "feedbackSettings": {
+    "title": "Feedback",
+    "save": "Save",
+    "saved": "Saved.",
+    "saveError": "Your changes were not saved. Try again.",
+    "invalid": "A value is outside its allowed range.",
+    "loadError": "The settings could not be loaded. Try again.",
+    "switches": "Server switches",
+    "switch": {
+      "feedbackEnabled": "Feedback",
+      "debugModeEnabled": "Debug mode"
+    },
+    "on": "On",
+    "off": "Off",
+    "range": "Between {{min}} and {{max}}",
+    "group": {
+      "staging": "Staging recording",
+      "production": "Production reports",
+      "agent": "Agent tokens"
+    },
+    "field": {
+      "stagingRecordingRetentionDays": "Keep recordings",
+      "stagingReportWindowMinutes": "Replay before a report",
+      "stagingMaxSessionMiB": "Largest session",
+      "stagingMaxTotalGiB": "Total storage",
+      "productionReportRetentionDays": "Keep reports",
+      "productionScreenshotsAllowed": "Screenshots allowed",
+      "productionTrailLength": "Actions kept in the trail",
+      "productionEdgeCheck": "Edge check",
+      "agentMaxTokenLifetimeDays": "Longest token lifetime"
+    },
+    "unit": {
+      "stagingRecordingRetentionDays": "days",
+      "stagingReportWindowMinutes": "minutes",
+      "stagingMaxSessionMiB": "MiB",
+      "stagingMaxTotalGiB": "GiB",
+      "productionReportRetentionDays": "days",
+      "productionTrailLength": "actions",
+      "agentMaxTokenLifetimeDays": "days"
+    }
+  },
+  "agentTokens": {
+    "title": "Agent access",
+    "name": "Name",
+    "token": "Token",
+    "created": "Created",
+    "expires": "Expires",
+    "lastUsed": "Last used",
+    "status": "Status",
+    "statusValue": {
+      "active": "Active",
+      "expired": "Expired",
+      "revoked": "Revoked"
+    },
+    "expiresInDays": "Expires in (days)",
+    "create": "Create token",
+    "createError": "The token was not created. Try again.",
+    "lifetimeTooLong": "A token can last at most {{max}} days.",
+    "createdTitle": "Copy the token for {{name}} now",
+    "copy": "Copy",
+    "copied": "Copied.",
+    "copyError": "The token could not be copied. Select it and copy it yourself.",
+    "done": "Done",
+    "revoke": "Revoke",
+    "revokeTitle": "Revoke {{name}}?",
+    "revokeError": "The token was not revoked. Try again.",
+    "cancel": "Cancel",
+    "loadError": "The tokens could not be loaded."
   }
 }
