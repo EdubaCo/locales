@@ -11,7 +11,7 @@
     "wallets": "کیف پول‌ها",
     "affiliates": "بازاریاب‌ها",
     "referralProgram": "برنامهٔ معرفی",
-    "feedback": "بازخورد مستندات",
+    "feedback": "صندوق بازخورد",
     "feedbackNewCount": "{{count}} ارسال جدید",
     "feedbackNewCount_other": "{{count}} ارسال جدید",
     "emailLog": "ایمیل‌های ارسالی",
@@ -27,7 +27,8 @@
     "accessRequestsPendingCount_one": "یک درخواست در انتظار",
     "accessRequestsPendingCount_other": "{{count}} درخواست در انتظار",
     "notifications": "اعلان‌ها",
-    "planEnd": "پایان طرح‌ها"
+    "planEnd": "پایان طرح‌ها",
+    "feedbackSettings": "بازخورد"
   },
   "plans": {
     "title": "کاتالوگ طرح‌ها",
@@ -615,7 +616,7 @@
     }
   },
   "feedback": {
-    "title": "بازخورد مستندات",
+    "title": "بازخورد",
     "subtitle": "درخواست‌های تغییر و اصلاحاتی را که خوانندگان از داخل مستندات می‌فرستند بررسی و دسته‌بندی کنید.",
     "filterByArticle": "فیلتر بر اساس مقاله",
     "articlePlaceholder": "فیلتر بر اساس شناسهٔ مقاله…",
@@ -648,7 +649,24 @@
       "resolved": "به «حل‌شده» تغییر کرد.",
       "dismissed": "نادیده گرفته شد.",
       "error": "این مورد به‌روزرسانی نشد."
-    }
+    },
+    "filterBySource": "منبع",
+    "filterByType": "نوع",
+    "anySource": "همهٔ منابع",
+    "anyType": "همهٔ انواع",
+    "source": {
+      "docs": "مستندات",
+      "staging": "آزمایشی",
+      "production": "اصلی"
+    },
+    "type": {
+      "problem": "مشکل",
+      "idea": "پیشنهاد",
+      "praise": "قدردانی"
+    },
+    "open": "باز کردن",
+    "hasScreenshot": "تصویر صفحه پیوست شده",
+    "hasRecording": "ضبط جلسه پیوست شده"
   },
   "emailLog": {
     "title": "ایمیل‌های ارسالی",
@@ -1075,5 +1093,141 @@
         "past_end_date": "دوره تمام شده"
       }
     }
+  },
+  "feedbackDetail": {
+    "title": "جزئیات بازخورد",
+    "loadError": "بازخورد بارگذاری نشد. دوباره امتحان کنید.",
+    "route": "صفحه",
+    "article": "مقاله",
+    "version": "نسخهٔ برنامه",
+    "browser": "مرورگر",
+    "locale": "زبان",
+    "submitter": "فرستنده",
+    "tenant": "فضای کاری",
+    "created": "زمان ارسال",
+    "session": "جلسهٔ اشکال‌زدایی",
+    "screenshot": "تصویر صفحه",
+    "screenshotError": "تصویر صفحه بارگذاری نشد.",
+    "errorIds": "شناسه‌های خطا",
+    "network": "شبکه",
+    "online": "اتصال",
+    "effectiveType": "نوع اتصال",
+    "rtt": "زمان رفت و برگشت",
+    "downlink": "سرعت دانلود"
+  },
+  "replay": {
+    "title": "ضبط جلسه",
+    "range": "بازهٔ ضبط",
+    "window_one": "{{count}} دقیقه پیش از گزارش",
+    "window_other": "{{count}} دقیقه پیش از گزارش",
+    "whole": "کل جلسه",
+    "play": "پخش",
+    "pause": "مکث",
+    "seek": "موقعیت",
+    "failed": "بازپخش نمایش داده نشد.",
+    "loadError": "ضبط جلسه بارگذاری نشد. دوباره امتحان کنید.",
+    "truncated": "بخشی از این بازه به دلیل حجم زیاد کنار گذاشته شد.",
+    "noSnapshot": "این بازه صفحه‌ای برای بازپخش ندارد. کل جلسه را باز کنید.",
+    "online": "آنلاین",
+    "offline": "آفلاین",
+    "tab": {
+      "timeline": "رویدادها",
+      "network": "شبکه",
+      "console": "کنسول",
+      "errors": "خطاها"
+    },
+    "kind": {
+      "env": "دستگاه",
+      "nav": "صفحه",
+      "click": "کلیک",
+      "submit": "ارسال فرم",
+      "input": "فیلد",
+      "request": "درخواست",
+      "net": "شبکه",
+      "console": "کنسول",
+      "error": "خطا",
+      "analytics": "تحلیل"
+    },
+    "errorKind": {
+      "network": "خطای شبکه",
+      "timeout": "پایان مهلت",
+      "abort": "لغو شد"
+    },
+    "request": {
+      "correlationId": "شناسهٔ ردیابی",
+      "requestBytes": "حجم درخواست (بایت)",
+      "responseBytes": "حجم پاسخ (بایت)",
+      "requestBody": "بدنهٔ درخواست",
+      "responseBody": "بدنهٔ پاسخ"
+    }
+  },
+  "feedbackSettings": {
+    "title": "بازخورد",
+    "save": "ذخیره",
+    "saved": "ذخیره شد.",
+    "saveError": "تغییرات ذخیره نشد. دوباره امتحان کنید.",
+    "invalid": "یکی از مقدارها خارج از محدودهٔ مجاز است.",
+    "loadError": "تنظیمات بارگذاری نشد. دوباره امتحان کنید.",
+    "switches": "کلیدهای سرور",
+    "switch": {
+      "feedbackEnabled": "بازخورد",
+      "debugModeEnabled": "حالت اشکال‌زدایی"
+    },
+    "on": "روشن",
+    "off": "خاموش",
+    "range": "بین {{min}} و {{max}}",
+    "group": {
+      "staging": "ضبط در محیط آزمایشی",
+      "production": "گزارش‌های محیط اصلی",
+      "agent": "توکن‌های عامل"
+    },
+    "field": {
+      "stagingRecordingRetentionDays": "مدت نگهداری ضبط‌ها",
+      "stagingReportWindowMinutes": "بازپخش پیش از گزارش",
+      "stagingMaxSessionMiB": "بیشترین حجم هر جلسه",
+      "stagingMaxTotalGiB": "کل فضای ذخیره‌سازی",
+      "productionReportRetentionDays": "مدت نگهداری گزارش‌ها",
+      "productionScreenshotsAllowed": "اجازهٔ پیوست تصویر صفحه",
+      "productionTrailLength": "تعداد اقدام‌های ثبت‌شده",
+      "productionEdgeCheck": "بررسی لبه",
+      "agentMaxTokenLifetimeDays": "بیشترین عمر توکن"
+    },
+    "unit": {
+      "stagingRecordingRetentionDays": "روز",
+      "stagingReportWindowMinutes": "دقیقه",
+      "stagingMaxSessionMiB": "MiB",
+      "stagingMaxTotalGiB": "GiB",
+      "productionReportRetentionDays": "روز",
+      "productionTrailLength": "اقدام",
+      "agentMaxTokenLifetimeDays": "روز"
+    }
+  },
+  "agentTokens": {
+    "title": "دسترسی عامل",
+    "name": "نام",
+    "token": "توکن",
+    "created": "ایجاد",
+    "expires": "انقضا",
+    "lastUsed": "آخرین استفاده",
+    "status": "وضعیت",
+    "statusValue": {
+      "active": "فعال",
+      "expired": "منقضی",
+      "revoked": "باطل‌شده"
+    },
+    "expiresInDays": "انقضا پس از (روز)",
+    "create": "ساخت توکن",
+    "createError": "توکن ساخته نشد. دوباره امتحان کنید.",
+    "lifetimeTooLong": "عمر توکن حداکثر {{max}} روز است.",
+    "createdTitle": "توکن {{name}} را همین حالا کپی کنید",
+    "copy": "کپی",
+    "copied": "کپی شد.",
+    "copyError": "توکن کپی نشد. آن را انتخاب کنید و خودتان کپی کنید.",
+    "done": "تمام",
+    "revoke": "باطل کردن",
+    "revokeTitle": "توکن {{name}} باطل شود؟",
+    "revokeError": "توکن باطل نشد. دوباره امتحان کنید.",
+    "cancel": "انصراف",
+    "loadError": "توکن‌ها بارگذاری نشد."
   }
 }
