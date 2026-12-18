@@ -168,7 +168,6 @@
     "whyLabel": "چه چیزی باید اصلاح شود؟",
     "cancel": "انصراف",
     "sendBack": "برگرداندن",
-    "later": "بعداً",
     "go": "ارسال با نتیجهٔ «{{outcome}}»"
   },
   "taskOverview": {

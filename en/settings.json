@@ -1458,6 +1458,10 @@
       "red": "Red",
       "ink": "Ink"
     },
+    "digitsTitle": "Digits",
+    "digitsSub": "How numbers, dates and times look in the Persian interface. Saved in this browser.",
+    "digitsPersian": "Persian",
+    "digitsLatin": "Latin",
     "fontTitle": "Font",
     "fontSub": "The typeface used across the app. Defaults to your workspace's font.",
     "fontDefaultLabel": "Workspace default",
