@@ -1905,6 +1905,32 @@
       "confirm": "Turn off",
       "badPassword": "That password is not right.",
       "done": "The second step is off."
+    },
+    "passkeys": {
+      "title": "Passkeys",
+      "intro": "Sign in with your fingerprint, face or device lock instead of a password. A passkey works only on this workspace’s own address.",
+      "empty": "You have no passkeys yet.",
+      "add": "Add a passkey",
+      "nameLabel": "Name",
+      "namePlaceholder": "For example: Work laptop",
+      "create": "Create passkey",
+      "cancel": "Cancel",
+      "added": "Passkey added.",
+      "rename": "Rename",
+      "save": "Save",
+      "remove": "Remove",
+      "removeConfirm": "Remove this passkey? You will not be able to sign in with it any more.",
+      "removeAction": "Remove passkey",
+      "createdOn": "Added {{date}}",
+      "lastUsed": "Last used {{date}}",
+      "neverUsed": "Never used",
+      "synced": "Synced across your devices",
+      "device": "This device only",
+      "wrongHost": "Passkeys for this workspace belong to {{host}}. Open your settings there to add or use one.",
+      "unsupported": "This browser cannot create passkeys.",
+      "duplicate": "This device already has a passkey here.",
+      "failed": "We couldn’t add the passkey. Try again.",
+      "loadError": "We couldn’t load your passkeys. Try again."
     }
   }
 }
