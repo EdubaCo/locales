@@ -769,6 +769,11 @@
       "created": "Invoice recorded.",
       "updated": "Invoice updated.",
       "error": "Something went wrong. Please try again."
+    },
+    "breakdown": {
+      "net": "Net {{amount}}",
+      "credit": "Wallet credit {{amount}}",
+      "vat": "VAT ({{percent}}%) {{amount}}"
     }
   },
   "invoiceForm": {
@@ -784,7 +789,10 @@
     "notes": "Notes",
     "cancel": "Cancel",
     "create": "Record invoice",
-    "save": "Save changes"
+    "save": "Save changes",
+    "credit": "Covered by wallet credit",
+    "creditInvalid": "Enter an amount between zero and the invoice amount.",
+    "vatHint": "VAT is added on the rest, at the rate set on the Payments page. This does not take credit out of the wallet."
   },
   "ai": {
     "title": "AI and credit",
@@ -907,6 +915,14 @@
       "liveMinVolumeUsdt": {
         "label": "Least trading for a live rate (USDT)",
         "hint": "Less than this traded in the last 30 minutes counts as a quiet market."
+      },
+      "topUpFeeBps": {
+        "label": "Fee on AI credit top-ups (%)",
+        "hint": "Kept from the amount paid. It is not returned when the credit is refunded."
+      },
+      "minTopUpUsdCents": {
+        "label": "Smallest AI credit top-up (US$)",
+        "hint": "The smallest purchase, worth this much at the selling rate, rounded up to the next 100,000 Toman."
       }
     },
     "history": {
