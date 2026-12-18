@@ -1755,5 +1755,81 @@
     "save": "Save profile settings",
     "saved": "Profile settings saved.",
     "saveFailed": "The profile settings could not be saved. Try again."
+  },
+  "payments": {
+    "renew": {
+      "title": "Pay online",
+      "sub": "Renew {{plan}} for another period with a bank card, through Zarinpal.",
+      "button": "Renew now",
+      "dialog": "Renew {{plan}}"
+    },
+    "topUp": {
+      "button": "Buy credit",
+      "dialog": "Buy AI credit",
+      "amount": "Amount to pay (Toman)",
+      "hint": "Between {{min}} and {{max}} Toman. VAT is part of this amount.",
+      "credit": "You get about US${{usd}} of AI credit.",
+      "next": "See the price",
+      "belowMinimum": "The smallest purchase is {{min}} Toman.",
+      "overLimit": "The largest single payment is {{max}} Toman.",
+      "paused": "Prices are not available right now. Try again in a while.",
+      "off": "Online payment is not switched on yet."
+    },
+    "note": {
+      "discount": "Includes your referral discount of US${{amount}}.",
+      "wallet": "Wallet credit of US${{amount}} is used."
+    },
+    "panel": {
+      "pay": "Pay with Zarinpal",
+      "creating": "Preparing payment…",
+      "redirecting": "Taking you to Zarinpal…",
+      "hint": "You finish the payment on zarinpal.com.",
+      "priceHeld": "Price held for {time}",
+      "expired": "This price has expired.",
+      "getNewPrice": "Get the new price",
+      "priceChanged": "The price has changed. Check the new total before you pay.",
+      "confirmNewPrice": "Pay the new price",
+      "error": "We could not reach the payment page. Try again.",
+      "refreshError": "We could not get a new price. Try again.",
+      "vat": "VAT ({percent})",
+      "total": "Total",
+      "rate": "1 USD = {amount} {unit} · {time}",
+      "toman": "Toman",
+      "rial": "Rial",
+      "close": "Close"
+    },
+    "outcome": {
+      "checking": "Checking your payment…",
+      "paid": {
+        "title": "Payment received",
+        "renewal": "Your plan is renewed.",
+        "credit": "The credit is added to your workspace."
+      },
+      "failed": {
+        "title": "Payment failed",
+        "body": "If money left your account, your bank returns it within 72 hours."
+      },
+      "unknown": {
+        "title": "We do not know the result yet",
+        "body": "Please do not pay again. We check it again every few minutes, and the result shows here."
+      },
+      "review": "The money arrived, but we could not apply it fully. Our team has been told and will sort it out.",
+      "reference": "Reference",
+      "card": "Card",
+      "copy": "Copy",
+      "dismiss": "Dismiss",
+      "notFound": "This payment could not be found."
+    },
+    "errors": {
+      "rate_paused": "Prices are not available right now. Try again in a while.",
+      "not_renewable": "This plan cannot be renewed online.",
+      "nothing_to_pay": "There is nothing to pay for this plan.",
+      "invalid_amount": "Enter a whole number of Toman.",
+      "below_minimum": "That is below the smallest purchase.",
+      "over_limit": "That is above the largest single payment.",
+      "quote_expired": "This price has expired. Get the new price.",
+      "provider_unavailable": "The payment page is not answering. Try again in a moment.",
+      "generic": "Something went wrong. Try again."
+    }
   }
 }

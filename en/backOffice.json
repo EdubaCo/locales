@@ -915,6 +915,14 @@
       "liveMinVolumeUsdt": {
         "label": "Least trading for a live rate (USDT)",
         "hint": "Less than this traded in the last 30 minutes counts as a quiet market."
+      },
+      "topUpFeeBps": {
+        "label": "Fee on AI credit top-ups (%)",
+        "hint": "Kept from the amount paid. It is not returned when the credit is refunded."
+      },
+      "minTopUpUsdCents": {
+        "label": "Smallest AI credit top-up (US$)",
+        "hint": "The smallest purchase, worth this much at the selling rate, rounded up to the next 100,000 Toman."
       }
     },
     "history": {
