@@ -147,6 +147,8 @@
         "claimed": "Step claimed",
         "released": "Step released",
         "reassigned": "Step reassigned",
+        "sentBack": "Step sent back",
+        "takenBack": "Step taken back",
         "assignmentChanged": "Assignment changed",
         "bulkAssignmentChanged": "Assignment changed in bulk"
       },
