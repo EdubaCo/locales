@@ -25,7 +25,8 @@
     "dependencies": "Dependencies",
     "accessRequests": "Access requests",
     "accessRequestsPendingCount_one": "{{count}} pending request",
-    "accessRequestsPendingCount_other": "{{count}} pending requests"
+    "accessRequestsPendingCount_other": "{{count}} pending requests",
+    "notifications": "Notifications"
   },
   "plans": {
     "title": "Plan catalog",
@@ -670,7 +671,8 @@
       "invite_resend": "Invite (resent)",
       "password_reset": "Password reset",
       "magic_link": "Sign-in link",
-      "notification": "Notification"
+      "notification": "Notification",
+      "platform_notification": "Platform notice"
     },
     "filter": {
       "recipient": "Search by recipient",
@@ -1010,5 +1012,24 @@
     "range": "{{first}}–{{last}} of {{total}}",
     "previous": "Previous page",
     "next": "Next page"
+  },
+  "adminNotifications": {
+    "title": "Notifications",
+    "loading": "Loading…",
+    "loadError": "Your notification settings could not be loaded.",
+    "card": "Email notices",
+    "email": "Email me about events that need a platform admin",
+    "events": {
+      "accessRequest": "A new access request",
+      "fxRatePaused": "Online payments are paused because there is no usable exchange rate",
+      "aiUnpriced": "AI is off because the model has no prices"
+    },
+    "locale": "Language of the emails",
+    "locales": {
+      "en": "English",
+      "fa": "Persian"
+    },
+    "saved": "Saved",
+    "saveError": "Your change was not saved. Try again."
   }
 }
