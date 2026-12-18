@@ -26,7 +26,8 @@
     "accessRequests": "Access requests",
     "accessRequestsPendingCount_one": "{{count}} pending request",
     "accessRequestsPendingCount_other": "{{count}} pending requests",
-    "notifications": "Notifications"
+    "notifications": "Notifications",
+    "planEnd": "Plan end"
   },
   "plans": {
     "title": "Plan catalog",
@@ -1047,5 +1048,32 @@
     },
     "saved": "Saved",
     "saveError": "Your change was not saved. Try again."
+  },
+  "planEnd": {
+    "title": "Plan end",
+    "sub": "A daily job can end plans whose period is over. Each of those workspaces becomes read-only for 30 days, and paying restores it at once.",
+    "job": {
+      "title": "Daily job",
+      "label": "End plans automatically",
+      "help": "Off until you turn it on. The job reads this switch every time it runs, once a day.",
+      "on": "On",
+      "off": "Off",
+      "saveError": "Your change was not saved. Try again."
+    },
+    "review": {
+      "title": "Check these first",
+      "sub": "Workspaces without a subscription, and subscriptions whose end date is missing or past. A subscription without an end date never ends by itself.",
+      "empty": "Every active workspace has a subscription that ends in the future.",
+      "workspace": "Workspace",
+      "problem": "Problem",
+      "periodEnd": "Period ends",
+      "noDate": "No date",
+      "loadError": "The list could not be loaded. Try again.",
+      "kind": {
+        "no_subscription": "No subscription",
+        "no_end_date": "No end date",
+        "past_end_date": "Period is over"
+      }
+    }
   }
 }
