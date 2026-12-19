@@ -528,7 +528,12 @@
         "supervisorRole": "Supervisor's role",
         "checkerRole": "Checker's role",
         "approverRole": "Approver's role",
-        "notResolverOf": "Reviewer must not have done (step ids)"
+        "notResolverOf": "Reviewer must not have done (step ids)",
+        "description": "Description for the person doing this step",
+        "requireNote": "Require a note",
+        "requireFile": "Require a file",
+        "requireForm": "Require the form to be filled in",
+        "requireForOutcomes": "Only for these decisions (empty: all)"
       },
       "workflowName": "Workflow name",
       "translationsHint": "Saved as you type. Everyone sees it right away, without publishing.",

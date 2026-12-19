@@ -181,6 +181,18 @@
     "noOpenStep": "No action required",
     "noOpenStepBody": "There's no step waiting on you for this task right now.",
     "actionIntro": "Review the task and submit your decision. Your decision routes the task forward.",
+    "requires": {
+      "title": "Before you submit",
+      "note": "A note",
+      "file": "At least one file on the task",
+      "form": "The form filled in",
+      "missing": "Still needed",
+      "forOutcomes": "only for: {{outcomes}}"
+    },
+    "stepDescription": {
+      "more": "Show more",
+      "less": "Show less"
+    },
     "failure": {
       "title": "This step failed",
       "code": "Error code:",
