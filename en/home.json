@@ -12,6 +12,7 @@
   "customize": "Customize",
   "done": "Done",
   "newTask": "New task",
+  "moreRows": "+{{n}} more",
   "editHint": "Drag a gadget to move it, and drag its corner to resize it. Remove the ones you do not need. The layout is saved for you only.",
   "reset": "Reset to default",
   "resetDone": "The default layout is back.",
