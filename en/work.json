@@ -430,7 +430,14 @@
       "handOffLabel": "Hand off project documents",
       "handOffEmpty": "This project has no documents to hand off yet.",
       "handOffCount_one": "{{count}} document selected",
-      "handOffCount_other": "{{count}} documents selected"
+      "handOffCount_other": "{{count}} documents selected",
+      "newProjectOption": "+ New project…",
+      "newProjectName": "New project name",
+      "newProjectNamePlaceholder": "For example, Pump station upgrade",
+      "newProjectCreate": "Create project",
+      "newProjectCancel": "Cancel",
+      "newProjectMore": "More fields…",
+      "newProjectError": "The project could not be created. Try again."
     },
     "priority": {
       "low": "Low",

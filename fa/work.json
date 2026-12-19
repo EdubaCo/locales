@@ -430,7 +430,14 @@
       "handOffLabel": "تحویل اسناد پروژه به این وظیفه",
       "handOffEmpty": "این پروژه هنوز سندی برای تحویل ندارد.",
       "handOffCount_one": "یک سند انتخاب شد",
-      "handOffCount_other": "{{count}} سند انتخاب شد"
+      "handOffCount_other": "{{count}} سند انتخاب شد",
+      "newProjectOption": "+ پروژهٔ جدید…",
+      "newProjectName": "نام پروژهٔ جدید",
+      "newProjectNamePlaceholder": "مثلاً: بهسازی ایستگاه پمپاژ",
+      "newProjectCreate": "ایجاد پروژه",
+      "newProjectCancel": "انصراف",
+      "newProjectMore": "فیلدهای بیشتر…",
+      "newProjectError": "پروژه ایجاد نشد. دوباره تلاش کنید."
     },
     "priority": {
       "low": "کم",
