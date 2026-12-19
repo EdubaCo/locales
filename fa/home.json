@@ -188,7 +188,7 @@
     "assignee": "مسئول",
     "state": "وضعیت",
     "columns": "ستون‌ها",
-    "holder": "مسئول مرحله",
+    "holder": "عهده‌دار",
     "step": "مرحلهٔ فعلی",
     "empty": "وظیفه‌ای نیست",
     "range": "{{from, number}}–{{to, number}} از {{n, number}}",
@@ -208,7 +208,7 @@
   "kpiHint": {
     "dueSoon": "{{n, number}} نزدیک به سررسید",
     "ofOpen": "از {{n, number}} مورد باز",
-    "lastWeek": "هفتهٔ پیش {{n, number}}"
+    "lastWeek": "{{n, number}} در هفتهٔ گذشته"
   },
   "range": {
     "weeks": "{{n, number}} هفته"
