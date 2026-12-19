@@ -174,7 +174,9 @@
       "saved": "The person was updated.",
       "unset": "Not chosen yet",
       "error": "That person could not be saved.",
-      "reason": "Reason for the change"
+      "reason": "Reason for the change",
+      "edit": "Edit",
+      "close": "Close"
     },
     "noOpenStep": "No action required",
     "noOpenStepBody": "There's no step waiting on you for this task right now.",
