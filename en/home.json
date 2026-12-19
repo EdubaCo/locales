@@ -90,7 +90,7 @@
       "desc": "Every task you can see by state, with filters by project and person."
     },
     "lateTrend": {
-      "name": "Late, last 8 weeks",
+      "name": "Late per week",
       "desc": "How many of your steps went past their deadline each week."
     },
     "doneTrend": {
@@ -187,6 +187,9 @@
     "project": "Project",
     "assignee": "Assignee",
     "state": "State",
+    "columns": "Columns",
+    "holder": "Holder",
+    "step": "Current step",
     "empty": "No tasks",
     "range": "{{from, number}}–{{to, number}} of {{n, number}}",
     "prev": "Previous page",
@@ -200,5 +203,15 @@
       "critical": "Urgent or high priority, late or due soon"
     },
     "pageSize": "Rows per page"
-  }
+  },
+  "goToMyWork": "Go to my work",
+  "kpiHint": {
+    "dueSoon": "{{n, number}} due soon",
+    "ofOpen": "of {{n, number}} open",
+    "lastWeek": "{{n, number}} last week"
+  },
+  "range": {
+    "weeks": "{{n, number}} weeks"
+  },
+  "holdToMove": "Hold a gadget to move it"
 }
