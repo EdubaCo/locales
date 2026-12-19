@@ -29,7 +29,8 @@
     "expandSidebar": "Expand sidebar",
     "home": "Home",
     "dashboard": "Dashboard",
-    "team": "Team work"
+    "team": "Team work",
+    "more": "More"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

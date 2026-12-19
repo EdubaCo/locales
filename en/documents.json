@@ -249,5 +249,9 @@
     "heading": "Task documents",
     "hint": "These files belong to tasks. Issued revisions stay on the task until someone publishes them to the project.",
     "task": "Task"
+  },
+  "tabs": {
+    "files": "Files",
+    "standards": "Standards"
   }
 }
