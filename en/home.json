@@ -212,5 +212,6 @@
   },
   "range": {
     "weeks": "{{n, number}} weeks"
-  }
+  },
+  "holdToMove": "Hold a gadget to move it"
 }
