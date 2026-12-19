@@ -203,5 +203,14 @@
       "critical": "با اولویت فوری یا بالا که تأخیر دارند یا نزدیک به سررسیدند"
     },
     "pageSize": "تعداد ردیف در هر صفحه"
+  },
+  "goToMyWork": "رفتن به کارهای من",
+  "kpiHint": {
+    "dueSoon": "{{n, number}} نزدیک به سررسید",
+    "ofOpen": "از {{n, number}} مورد باز",
+    "lastWeek": "هفتهٔ پیش {{n, number}}"
+  },
+  "range": {
+    "weeks": "{{n, number}} هفته"
   }
 }

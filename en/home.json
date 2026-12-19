@@ -203,5 +203,14 @@
       "critical": "Urgent or high priority, late or due soon"
     },
     "pageSize": "Rows per page"
+  },
+  "goToMyWork": "Go to my work",
+  "kpiHint": {
+    "dueSoon": "{{n, number}} due soon",
+    "ofOpen": "of {{n, number}} open",
+    "lastWeek": "{{n, number}} last week"
+  },
+  "range": {
+    "weeks": "{{n, number}} weeks"
   }
 }
