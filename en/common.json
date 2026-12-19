@@ -65,6 +65,11 @@
     "description": "An unexpected error occurred. The issue has been reported. Try reloading the page.",
     "reload": "Reload"
   },
+  "sessionUnavailable": {
+    "title": "We can't reach Eduba right now",
+    "description": "Your session is fine. The server did not answer; this is usually brief.",
+    "retry": "Try again"
+  },
   "actions": {
     "save": "Save",
     "cancel": "Cancel",
