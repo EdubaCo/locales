@@ -90,7 +90,7 @@
       "desc": "Every task you can see by state, with filters by project and person."
     },
     "lateTrend": {
-      "name": "Late, last 8 weeks",
+      "name": "Late per week",
       "desc": "How many of your steps went past their deadline each week."
     },
     "doneTrend": {
