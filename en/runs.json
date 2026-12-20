@@ -226,6 +226,21 @@
     "title": "Latest stage comment",
     "byline": "— {{actor}}"
   },
+  "stepTable": {
+    "step": "Step",
+    "status": "Status",
+    "responsible": "Responsible",
+    "completedBy": "Completed by",
+    "you": "You",
+    "someone": "Someone else",
+    "statuses": {
+      "open": "Waiting",
+      "completed": "Done",
+      "sent_back": "Sent back",
+      "taken_back": "Taken back",
+      "closed": "Closed"
+    }
+  },
   "action": {
     "title": "Your action",
     "titleStep": "Your action: {{step}}",

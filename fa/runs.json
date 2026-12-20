@@ -226,6 +226,21 @@
     "title": "آخرین نظر این مرحله",
     "byline": "— {{actor}}"
   },
+  "stepTable": {
+    "step": "مرحله",
+    "status": "وضعیت",
+    "responsible": "مسئول",
+    "completedBy": "انجام‌دهنده",
+    "you": "شما",
+    "someone": "شخص دیگری",
+    "statuses": {
+      "open": "در انتظار",
+      "completed": "انجام شد",
+      "sent_back": "برگشت داده شد",
+      "taken_back": "پس گرفته شد",
+      "closed": "بسته شد"
+    }
+  },
   "action": {
     "title": "اقدام شما",
     "titleStep": "اقدام شما: {{step}}",
