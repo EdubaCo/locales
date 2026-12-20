@@ -101,6 +101,9 @@
     "error": "The check could not be run.",
     "invalid": "Fix the problems in the form first.",
     "nothing": "There is nothing new to publish.",
+    "untranslated_one": "{{count}} label has no {{language}} translation.",
+    "untranslated_other": "{{count}} labels have no {{language}} translation.",
+    "untranslatedHint": "They show in the language they were written in, with a small language tag. You can still publish.",
     "diff": {
       "first": "This is the first version.",
       "none": "The fields are the same; only layout or labels changed.",
