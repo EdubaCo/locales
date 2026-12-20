@@ -195,11 +195,11 @@
           },
           "created": "{{actor}} وظیفه را ایجاد کرد",
           "reopened": "{{actor}} وظیفه را دوباره باز کرد",
-          "reassigned": "{{actor}} «{{step}}» را دوباره به {{target}} واگذار کرد",
-          "reassignedNoTarget": "{{actor}} «{{step}}» را دوباره واگذار کرد",
+          "reassigned": "{{actor}} «{{step}}» را به {{target}} واگذار کرد",
+          "reassignedNoTarget": "{{actor}} «{{step}}» را واگذار کرد",
           "takenBack": "{{actor}} «{{step}}» را پس گرفت",
           "sentBack": "{{actor}} «{{step}}» را برگرداند",
-          "claimed": "{{actor}} «{{step}}» را برداشت",
+          "claimed": "{{actor}} «{{step}}» را بر عهده گرفت",
           "released": "{{actor}} «{{step}}» را رها کرد"
         }
       }
