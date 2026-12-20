@@ -71,6 +71,8 @@
     "workflowAll": "همهٔ گردش‌کارها",
     "sla": "وضعیت SLA",
     "slaAll": "همهٔ وضعیت‌ها",
+    "priority": "اولویت",
+    "priorityAll": "همهٔ اولویت‌ها",
     "context": "نوع ارتباط",
     "contextAll": "همهٔ انواع",
     "groupBy": "گروه‌بندی بر اساس",
