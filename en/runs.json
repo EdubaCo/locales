@@ -194,9 +194,20 @@
             "created": "{{actor}} posted a comment"
           },
           "created": "{{actor}} created the task",
-          "reopened": "{{actor}} reopened the task"
+          "reopened": "{{actor}} reopened the task",
+          "reassigned": "{{actor}} reassigned {{step}} to {{target}}",
+          "reassignedNoTarget": "{{actor}} reassigned {{step}}",
+          "takenBack": "{{actor}} took back {{step}}",
+          "sentBack": "{{actor}} sent {{step}} back",
+          "claimed": "{{actor}} claimed {{step}}",
+          "released": "{{actor}} released {{step}}"
         }
       }
+    },
+    "detail": {
+      "to": "To",
+      "from": "From",
+      "reason": "Reason"
     }
   },
   "context": {
