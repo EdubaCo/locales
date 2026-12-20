@@ -174,11 +174,25 @@
       "saved": "The person was updated.",
       "unset": "Not chosen yet",
       "error": "That person could not be saved.",
-      "reason": "Reason for the change"
+      "reason": "Reason for the change",
+      "edit": "Edit",
+      "close": "Close"
     },
     "noOpenStep": "No action required",
     "noOpenStepBody": "There's no step waiting on you for this task right now.",
     "actionIntro": "Review the task and submit your decision. Your decision routes the task forward.",
+    "requires": {
+      "title": "Before you submit",
+      "note": "A note",
+      "file": "At least one file on the task",
+      "form": "The form filled in",
+      "missing": "Still needed",
+      "forOutcomes": "only for: {{outcomes}}"
+    },
+    "stepDescription": {
+      "more": "Show more",
+      "less": "Show less"
+    },
     "failure": {
       "title": "This step failed",
       "code": "Error code:",
@@ -392,6 +406,11 @@
     "step1": {
       "searchPlaceholder": "Search workflows…",
       "revision": "v{{number}}",
+      "steps_one": "{{count}} step",
+      "steps_other": "{{count}} steps",
+      "preview": "Preview the workflow",
+      "previewClose": "Close",
+      "previewUse": "Use this workflow",
       "noMatch": "No workflows match your search.",
       "emptyTitle": "No published workflows",
       "emptyHint": "Publish one from Settings → Workflows to create tasks from it.",
@@ -430,7 +449,14 @@
       "handOffLabel": "Hand off project documents",
       "handOffEmpty": "This project has no documents to hand off yet.",
       "handOffCount_one": "{{count}} document selected",
-      "handOffCount_other": "{{count}} documents selected"
+      "handOffCount_other": "{{count}} documents selected",
+      "newProjectOption": "+ New project…",
+      "newProjectName": "New project name",
+      "newProjectNamePlaceholder": "For example, Pump station upgrade",
+      "newProjectCreate": "Create project",
+      "newProjectCancel": "Cancel",
+      "newProjectMore": "More fields…",
+      "newProjectError": "The project could not be created. Try again."
     },
     "priority": {
       "low": "Low",

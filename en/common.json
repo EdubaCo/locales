@@ -170,5 +170,16 @@
     "banner": "This workspace is read-only because its plan has ended. You can still sign in, read, search and download. Paying restores it at once.",
     "bannerLink": "Go to subscription",
     "refused": "This workspace is read-only because its plan has ended, so your change was not saved. Ask an administrator to pay and restore it."
+  },
+  "dateField": {
+    "open": "Choose a date",
+    "placeholder": "Pick a date",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "nextWeek": "Next week",
+    "clear": "Clear date",
+    "close": "Close calendar",
+    "echoGregorian": "Gregorian: {{date}}",
+    "echoPersian": "Persian calendar: {{date}}"
   }
 }
