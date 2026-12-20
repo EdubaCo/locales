@@ -692,6 +692,7 @@
         "linkTargetsNotFound": "The linked-task list names a workflow that was not found ({{target}}). Untick it.",
         "linkTargetsNotPublished": "The linked-task list names a workflow that is not published ({{target}}). Publish it first, or untick it.",
         "callableInterfaceInvalid": "This workflow is set up to be used as a step, but its inputs and outputs are not valid. Open Use as a step and save them again.",
+        "uploadRuleInvalid": "The rule for who may add files is not valid. Open Who may add files and save it again.",
         "callableOneProcess": "A workflow used as a step must hold exactly one process.",
         "callableOneStart": "A workflow used as a step must have exactly one start.",
         "callableLinkedTaskStart": "Step '{{node}}' starts a linked task, which a workflow used as a step cannot do. Move that step to the workflow that uses this one, or turn off Use as a step."
@@ -711,6 +712,18 @@
       "portsSubtitle": "Say what a step that uses this workflow passes in and gets back.",
       "toggle": "Other workflows can use this one as a step",
       "hint": "A step that uses this workflow passes each input under its name. When this workflow ends, each output is the value it holds under that name. Its start form and automatic starts do not run then.",
+      "save": "Save",
+      "cancel": "Cancel",
+      "close": "Close"
+    },
+    "uploadRule": {
+      "action": "Who may add files",
+      "title": "Who may add files to a task",
+      "intro": "By default only the person who holds the open step can add files. Name more people here: they can add files at any time, and a file never moves the workflow.",
+      "rolesLabel": "Roles that can always add files",
+      "noRoles": "No roles yet.",
+      "everyone": "Anyone who can see the task can add files",
+      "everyoneHint": "Off by default.",
       "save": "Save",
       "cancel": "Cancel",
       "close": "Close"
