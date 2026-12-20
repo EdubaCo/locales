@@ -15,7 +15,15 @@
     "add": "افزودن نظر",
     "delete": "حذف نظر",
     "unknownAuthor": "ناشناس",
-    "deletedAuthor": "کاربر حذف‌شده"
+    "deletedAuthor": "کاربر حذف‌شده",
+    "discussion": "گفت‌وگو",
+    "about": "دربارهٔ",
+    "aboutWhole": "کل وظیفه",
+    "removed": {
+      "author": "نویسنده نظر را حذف کرد",
+      "admin": "مدیر نظر را حذف کرد",
+      "unknown": "نظر حذف شد"
+    }
   },
   "detail": {
     "cancelTask": {
@@ -112,6 +120,7 @@
       "parallel": "همزمان: هر دو باید تمام شوند",
       "round": "دور {{round}}",
       "you": "شما",
+      "earlierAttempts": "تلاش‌های قبلی ({{count}})",
       "systemNote": "مرحله‌های سیستمی مثل «بررسی شرط‌ها» فهرست و شمرده نمی‌شوند.",
       "doneChip_one": "{{count}} مرحلهٔ انجام‌شده",
       "doneChip_other": "{{count}} مرحلهٔ انجام‌شده",
