@@ -452,8 +452,6 @@
       "descriptionLabel": "Description",
       "descriptionPlaceholder": "What is this task about?",
       "optional": "Optional",
-      "notesLabel": "Notes",
-      "notesPlaceholder": "Extra context passed along with the workflow (optional)",
       "personPlaceholder": "Choose a person",
       "personEmpty": "Nobody with this role is available",
       "personSearch": "Search by name or email…",

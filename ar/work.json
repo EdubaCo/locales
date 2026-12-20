@@ -268,8 +268,6 @@
       "descriptionLabel": "الوصف",
       "descriptionPlaceholder": "ما موضوع هذه المهمة؟",
       "optional": "اختياري",
-      "notesLabel": "ملاحظات",
-      "notesPlaceholder": "سياق إضافي يُمرَّر مع سير العمل (اختياري)",
       "handOffLabel": "تسليم مستندات المشروع",
       "handOffEmpty": "لا توجد مستندات في هذا المشروع لتسليمها بعد.",
       "handOffCount_one": "تم اختيار مستند واحد",
