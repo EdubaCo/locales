@@ -377,6 +377,18 @@
         "taken_back": "Taken back",
         "closed": "Closed"
       },
+      "events": {
+        "fileAdded": "{{actor}} added {{file}}",
+        "fileAddedNoActor": "{{file}} was added",
+        "reassigned": "{{actor}} reassigned this step to {{target}}",
+        "reassignedNoTarget": "{{actor}} reassigned this step",
+        "reassignedNoActor": "This step was reassigned",
+        "takenBack": "{{actor}} took this step back",
+        "takenBackNoActor": "This step was taken back",
+        "sentBack": "{{actor}} sent this step back",
+        "sentBackNoActor": "This step was sent back",
+        "reason": "Reason: {{reason}}"
+      },
       "next": "Next"
     },
     "dueChip": {

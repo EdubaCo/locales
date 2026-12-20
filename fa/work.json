@@ -377,6 +377,18 @@
         "taken_back": "پس گرفته شد",
         "closed": "بسته شد"
       },
+      "events": {
+        "fileAdded": "{{actor}} فایل {{file}} را اضافه کرد",
+        "fileAddedNoActor": "فایل {{file}} اضافه شد",
+        "reassigned": "{{actor}} این مرحله را به {{target}} واگذار کرد",
+        "reassignedNoTarget": "{{actor}} این مرحله را واگذار کرد",
+        "reassignedNoActor": "این مرحله واگذار شد",
+        "takenBack": "{{actor}} این مرحله را پس گرفت",
+        "takenBackNoActor": "این مرحله پس گرفته شد",
+        "sentBack": "{{actor}} این مرحله را برگشت داد",
+        "sentBackNoActor": "این مرحله برگشت داده شد",
+        "reason": "دلیل: {{reason}}"
+      },
       "next": "بعدی"
     },
     "dueChip": {
