@@ -181,6 +181,10 @@
     "noOpenStep": "No action required",
     "noOpenStepBody": "There's no step waiting on you for this task right now.",
     "actionIntro": "Review the task and submit your decision. Your decision routes the task forward.",
+    "after": {
+      "title": "After you decide",
+      "ends": "The task is closed"
+    },
     "requires": {
       "title": "Before you submit",
       "note": "A note",
