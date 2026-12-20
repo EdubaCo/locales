@@ -71,6 +71,8 @@
     "workflowAll": "All workflows",
     "sla": "SLA status",
     "slaAll": "All SLA",
+    "priority": "Priority",
+    "priorityAll": "All priorities",
     "context": "Context type",
     "contextAll": "All contexts",
     "groupBy": "Group by",
