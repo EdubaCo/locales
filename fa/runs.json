@@ -194,9 +194,20 @@
             "created": "{{actor}} نظری ثبت کرد"
           },
           "created": "{{actor}} وظیفه را ایجاد کرد",
-          "reopened": "{{actor}} وظیفه را دوباره باز کرد"
+          "reopened": "{{actor}} وظیفه را دوباره باز کرد",
+          "reassigned": "{{actor}} «{{step}}» را به {{target}} واگذار کرد",
+          "reassignedNoTarget": "{{actor}} «{{step}}» را واگذار کرد",
+          "takenBack": "{{actor}} «{{step}}» را پس گرفت",
+          "sentBack": "{{actor}} «{{step}}» را برگرداند",
+          "claimed": "{{actor}} «{{step}}» را بر عهده گرفت",
+          "released": "{{actor}} «{{step}}» را رها کرد"
         }
       }
+    },
+    "detail": {
+      "to": "به",
+      "from": "از",
+      "reason": "دلیل"
     }
   },
   "context": {
