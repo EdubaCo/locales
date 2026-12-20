@@ -722,8 +722,8 @@
       "intro": "By default only the person who holds the open step can add files. Name more people here: they can add files at any time, and a file never moves the workflow.",
       "rolesLabel": "Roles that can always add files",
       "noRoles": "No roles yet.",
-      "everyone": "Anyone who can see the task can add files",
-      "everyoneHint": "Off by default.",
+      "everyone": "Everyone on the task can add files",
+      "everyoneHint": "The people who take part in the task: its creator, responsible people and reviewer. A tenant administrator is not included. Off by default.",
       "save": "Save",
       "cancel": "Cancel",
       "close": "Close"
