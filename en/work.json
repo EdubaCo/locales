@@ -15,7 +15,15 @@
     "add": "Add comment",
     "delete": "Delete comment",
     "unknownAuthor": "Unknown",
-    "deletedAuthor": "Deleted user"
+    "deletedAuthor": "Deleted user",
+    "discussion": "Discussion",
+    "about": "About",
+    "aboutWhole": "The whole task",
+    "removed": {
+      "author": "Comment removed by its author",
+      "admin": "Comment removed by an administrator",
+      "unknown": "Comment removed"
+    }
   },
   "detail": {
     "cancelTask": {
@@ -112,6 +120,7 @@
       "parallel": "In parallel: both must finish",
       "round": "Round {{round}}",
       "you": "You",
+      "earlierAttempts": "Earlier attempts ({{count}})",
       "systemNote": "System steps such as “Evaluate conditions” are not listed or counted.",
       "doneChip_one": "{{count}} step done",
       "doneChip_other": "{{count}} steps done",
