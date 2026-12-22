@@ -204,6 +204,7 @@
     "removeOption": "حذف گزینه",
     "condition": "شرط",
     "hideIf": "شرط پنهان شدن",
+    "hideMatch": "این فیلد پنهان شود وقتی",
     "conditionValid": "معتبر",
     "conditionInvalid": "عبارت معتبر نیست",
     "types": {

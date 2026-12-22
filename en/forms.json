@@ -204,6 +204,7 @@
     "removeOption": "Remove option",
     "condition": "Condition",
     "hideIf": "Hide if",
+    "hideMatch": "Hide this field when",
     "conditionValid": "Valid",
     "conditionInvalid": "Not a valid expression",
     "types": {
