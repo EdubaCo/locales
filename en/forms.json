@@ -285,6 +285,7 @@
     "uploading": "Uploading…",
     "remove": "Remove",
     "failed": "We couldn’t upload this file. Try again.",
+    "removeFailed": "We couldn’t remove this file. Try again.",
     "denied": "You can’t add files to this task.",
     "limit": "No more than {{count}} files.",
     "tooFew": "Add at least {{count}} files.",
