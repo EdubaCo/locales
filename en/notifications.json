@@ -22,6 +22,7 @@
   "types": {
     "token_assigned": "Task assigned",
     "token_takenBack": "A step offered to you was taken back",
+    "task_fileAdded": "A file was added to your task",
     "token_slaWarning": "Task due soon",
     "check_requested": "Review requested",
     "run_failed": "Workflow failed",

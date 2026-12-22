@@ -19,6 +19,7 @@
     "groupFinance": "Finance",
     "groupYou": "You",
     "general": "General",
+    "files": "Files on tasks",
     "branding": "Branding",
     "notifications": "Notifications",
     "inboundEmail": "Email & inbox",
@@ -49,6 +50,17 @@
     "profile": "Profile",
     "profileFields": "Profile fields",
     "accountSecurity": "Sign-in security"
+  },
+  "files": {
+    "title": "Files on tasks",
+    "intro": "Who may add files to a task, for every workflow that does not set its own rule. The person holding the open step may always add files.",
+    "summaryHolderOnly": "Only the person holding the open step may add files.",
+    "summaryRoles": "Members of {{roles}} may add files to any task.",
+    "summaryParticipants": "Everyone on the task may add files.",
+    "edit": "Change",
+    "view": "View",
+    "loadError": "We couldn’t load this setting. Try again.",
+    "saveError": "We couldn’t save this setting. Try again."
   },
   "comingSoon": {
     "title": "{{section}} coming soon",
