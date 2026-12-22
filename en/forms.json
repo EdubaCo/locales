@@ -89,6 +89,7 @@
         "options": "options",
         "key": "key",
         "validation": "validation",
+        "attachment": "attachment",
         "prefill": "prefill",
         "group": "group",
         "type": "type",
