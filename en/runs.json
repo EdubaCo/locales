@@ -226,9 +226,26 @@
     "title": "Latest stage comment",
     "byline": "— {{actor}}"
   },
+  "stepTable": {
+    "step": "Step",
+    "status": "Status",
+    "responsible": "Responsible",
+    "completedBy": "Completed by",
+    "you": "You",
+    "someone": "Someone else",
+    "statuses": {
+      "open": "Waiting",
+      "completed": "Done",
+      "sent_back": "Sent back",
+      "taken_back": "Taken back",
+      "closed": "Closed"
+    }
+  },
   "action": {
     "title": "Your action",
+    "titleStep": "Your action: {{step}}",
     "submit": "Submit",
+    "submitStep": "Submit and complete this step",
     "submitting": "Submitting…",
     "confirmOnly": "This step needs no input. Add a note if you like, then submit to complete it.",
     "formUnavailable": "Couldn't load this step's form, so there's nothing safe to submit yet. Refresh to try again.",

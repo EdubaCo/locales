@@ -707,6 +707,7 @@
       "designWorkflow": "Design workflows",
       "publishDefinition": "Publish definitions",
       "cancelRun": "Cancel tasks",
+      "viewRunInspector": "View run inspector",
       "startRun": "Start runs",
       "attachPlugin": "Attach plugins",
       "createProject": "Create projects",
