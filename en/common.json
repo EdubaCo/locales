@@ -72,6 +72,10 @@
     "description": "Your session is fine. The server did not answer; this is usually brief.",
     "retry": "Try again"
   },
+  "workspaceMoving": {
+    "title": "This workspace is paused while its data is moved",
+    "description": "An administrator started the move. Nothing is lost, and this page continues by itself when it is done."
+  },
   "actions": {
     "save": "Save",
     "cancel": "Cancel",

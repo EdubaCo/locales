@@ -1137,7 +1137,8 @@
       "validating": "Validating",
       "active": "Active",
       "error": "Error",
-      "suspended": "Suspended"
+      "suspended": "Suspended",
+      "moving": "Moving"
     },
     "byoTitle": "Bring-your-own storage (S3-compatible)",
     "byoSub": "Point this workspace at your own MinIO, AWS S3, or S3-compatible endpoint.",
@@ -1195,7 +1196,8 @@
       "validating": "Validating",
       "active": "Active",
       "error": "Error",
-      "suspended": "Suspended"
+      "suspended": "Suspended",
+      "moving": "Moving"
     },
     "byoTitle": "Bring-your-own database (PostgreSQL)",
     "byoSub": "Point this workspace at your own PostgreSQL server.",
@@ -1216,11 +1218,64 @@
     "password": "Password",
     "passwordPlaceholder": "Enter the database password",
     "keySaved": "•••••••• (saved — leave blank to keep)",
-    "backupWarning": "Switching to a bring-your-own database will migrate your data. Back up first.",
     "credentialNote": "Credentials are encrypted at rest and never shown again. The connection is validated before it goes active.",
     "enterpriseOnly": {
       "title": "Your own database is available on Enterprise",
       "body": "Your data is kept on our managed database, within your plan's quota. To run on your own PostgreSQL server, contact us about the Enterprise plan."
+    }
+  },
+  "move": {
+    "outTitle": "Move to this {{place}}",
+    "outBody": "Your data is still in the current {{place}}. Check this one first; nothing changes until you confirm the move.",
+    "check": "Check it",
+    "backTitle": "Move back to Eduba",
+    "backBody": "Eduba keeps the {{place}} for you again, within your plan's quota.",
+    "backCheck": "Move back to Eduba",
+    "ready": "It can be used. {{size}} to copy.",
+    "failedCheck": "It can't be used yet. Nothing was changed.",
+    "checkError": "The check didn't finish. Please try again.",
+    "startError": "The move didn't start. Please try again.",
+    "inProgress": "A move of this workspace is already under way.",
+    "active": "The data is being moved. You can leave this page.",
+    "progress": "{{done}} of {{total}} files copied",
+    "failed": "The last move stopped. The workspace works as before.",
+    "oldCopy": "Eduba deletes its old copy on {{date}}. Until then nothing uses it.",
+    "moveRequired": "This is another place than the one in use, so saving would leave your data behind. Check it and move the data there.",
+    "place": {
+      "database": "database",
+      "storage": "storage"
+    },
+    "dialog": {
+      "title": {
+        "byo": "Move your data to your own {{place}}?",
+        "managed": "Move your data back to Eduba?"
+      },
+      "size": "{{size}} will be copied. The more data, the longer it takes.",
+      "pause": {
+        "database": "The workspace is paused during the copy: nobody can sign in or work, and automatic steps wait.",
+        "storage": "People can keep working while the files are copied. At the end, files can't be opened or added for a short time."
+      },
+      "failure": "If anything goes wrong, the workspace continues in the current place.",
+      "keepManaged": "Eduba deletes its old copy {{days}} days after the move. From then on only you have the data, so back it up yourself.",
+      "keepOwn": "The copy on your side stays. Eduba doesn't delete it.",
+      "understood": "I understand that the workspace is paused and what happens to the old copy.",
+      "confirm": "Type {{slug}} to confirm",
+      "start": "Move the data"
+    },
+    "problem": {
+      "address": "This address isn't allowed or can't be found. Use a public address, or ask Eduba support to allow your private one.",
+      "connect": "The connection failed. Check the host, port, database name, user and password, and that the server accepts TLS with a valid certificate.",
+      "version_older": "This PostgreSQL is older than the one in use. Use the same major version.",
+      "version_newer": "This PostgreSQL is newer than Eduba supports. Use the same major version as the current database.",
+      "encoding": "The database must use the UTF8 encoding.",
+      "rights": "This user can't create tables, schemas or extensions in the database.",
+      "not_empty": "It already holds data. Use an empty one, so nothing of yours is overwritten.",
+      "same_place": "This is already the place in use, so there is nothing to move. If you only changed how it is reached, press Save.",
+      "storage_checks": "The store failed these checks:",
+      "plan_limit": "Your data ({{size}}) is larger than your plan's quota. Upgrade the plan or remove data first.",
+      "copy_failed": "The copy broke off.",
+      "copy_differs": "The copy did not match the original.",
+      "interrupted": "The connection settings changed during the move."
     }
   },
   "subscription": {
