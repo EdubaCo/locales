@@ -26,6 +26,10 @@
     }
   },
   "detail": {
+    "parallel": {
+      "done": "{{done}} از {{total}} انجام‌شده",
+      "waiting": "در انتظار {{name}}"
+    },
     "cancelTask": {
       "action": "لغو وظیفه",
       "title": "این وظیفه لغو شود؟",
