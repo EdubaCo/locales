@@ -940,7 +940,7 @@
       "sub": "How long a sign-in lasts and whether multi-factor is required.",
       "lifetime": "Session lifetime (hours)",
       "mfaRequired": "Require multi-factor authentication",
-      "mfaRequiredHint": "Every member must enrol an authenticator app."
+      "mfaRequiredHint": "Every member must set up an authenticator app. Anyone who has not, including you, has to do it before they can go on."
     },
     "sso": {
       "title": "Single sign-on (SSO)",
@@ -1972,7 +1972,8 @@
       "codeOrBackup": "Authenticator or backup code",
       "confirm": "Turn off",
       "badPassword": "That password is not right.",
-      "done": "The second step is off."
+      "done": "The second step is off.",
+      "required": "This workspace requires the second step, so it cannot be turned off."
     },
     "passkeys": {
       "title": "Passkeys",
@@ -1999,6 +2000,11 @@
       "duplicate": "This device already has a passkey here.",
       "failed": "We couldn’t add the passkey. Try again.",
       "loadError": "We couldn’t load your passkeys. Try again."
+    },
+    "required": {
+      "title": "Set up two-step sign-in",
+      "body": "This workspace asks for a code from an authenticator app when you sign in. Set it up once to continue.",
+      "start": "Set it up"
     }
   }
 }
