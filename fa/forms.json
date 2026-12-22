@@ -90,7 +90,7 @@
         "key": "کلید",
         "validation": "اعتبارسنجی",
         "attachment": "پیوست",
-        "prefill": "پیش‌پرکردن",
+        "prefill": "مقدار اولیه",
         "group": "گروه",
         "type": "نوع",
         "condition": "شرط",
@@ -112,7 +112,7 @@
       "attachmentInvalid": "تنظیمات فایل «{{key}}» قابل اجرا نیست (تعداد و نوع فایل‌ها را بررسی کنید).",
       "conditionSyntax": "عبارت شرط پنهان‌سازی درست نیست.",
       "conditionUnknownName": "شرط پنهان‌سازی «{{name}}» را می‌خواند، ولی این فرم فیلدی با این کلید ندارد.",
-      "conditionSelf": "شرط پنهان‌سازی «{{name}}» را می‌خواند که خودش با همین شرط پنهان می‌شود.",
+      "conditionSelf": "شرط پنهان‌سازی «{{name}}» را می‌خواند؛ در نتیجه همین فیلد را پنهان می‌کند.",
       "conditionValue": "«{{value}}» جزو گزینه‌های «{{name}}» نیست.",
       "conditionListCompare": "«{{name}}» فهرستی از مقدارهاست. بنویسید: list contains({{name}}, \"value\")"
     },
@@ -205,7 +205,7 @@
     "removeOption": "حذف گزینه",
     "condition": "شرط",
     "hideIf": "شرط پنهان شدن",
-    "hideMatch": "این فیلد پنهان شود وقتی",
+    "hideMatch": "این فیلد پنهان شود اگر",
     "conditionValid": "معتبر",
     "conditionInvalid": "عبارت معتبر نیست",
     "types": {
