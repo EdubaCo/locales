@@ -229,7 +229,7 @@
   "stepTable": {
     "step": "مرحله",
     "status": "وضعیت",
-    "responsible": "مسئول",
+    "responsible": "عهده‌دار",
     "completedBy": "انجام‌دهنده",
     "you": "شما",
     "someone": "شخص دیگری",
@@ -238,7 +238,7 @@
       "completed": "انجام شد",
       "sent_back": "برگشت داده شد",
       "taken_back": "پس گرفته شد",
-      "closed": "بسته شد"
+      "closed": "پایان‌یافته"
     }
   },
   "action": {

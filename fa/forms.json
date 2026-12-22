@@ -100,8 +100,8 @@
     "loading": "در حال بررسی اثر این تغییر…",
     "error": "بررسی انجام نشد.",
     "invalid": "اول مشکل‌های فرم را برطرف کنید.",
-    "untranslated_one": "{{count}} برچسب ترجمهٔ {{language}} ندارد.",
-    "untranslated_other": "{{count}} برچسب ترجمهٔ {{language}} ندارند.",
+    "untranslated_one": "ترجمهٔ {{language}} برای {{count}} برچسب ثبت نشده است.",
+    "untranslated_other": "ترجمهٔ {{language}} برای {{count}} برچسب ثبت نشده است.",
     "untranslatedHint": "این برچسب‌ها به زبانی که نوشته شده‌اند و با یک نشانهٔ کوچک زبان دیده می‌شوند. انتشار همچنان ممکن است.",
     "nothing": "چیز جدیدی برای انتشار نیست.",
     "diff": {
