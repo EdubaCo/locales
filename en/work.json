@@ -1,5 +1,17 @@
 {
   "comments": {
+    "reply": "Reply",
+    "replyingTo": "Replying to {{name}}",
+    "cancelReply": "Cancel",
+    "react": "Add a reaction",
+    "removedQuote": "The quoted comment was removed",
+    "reaction": {
+      "thumbs_up": "Thumbs up",
+      "heart": "Heart",
+      "eyes": "Looking",
+      "done": "Done",
+      "question": "Question"
+    },
     "title": "Comments",
     "routeTitle": "Task comments",
     "routeSubtitle": "Discussion for this task. This panel mounts in the Task Detail right rail.",
