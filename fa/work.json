@@ -26,6 +26,15 @@
     }
   },
   "detail": {
+    "history": {
+      "title": "تاریخچه",
+      "sort": "ترتیب تاریخچه",
+      "newest": "تازه‌ترین اول",
+      "oldest": "قدیمی‌ترین اول",
+      "person": "پالایش بر اساس فرد",
+      "everyone": "همه",
+      "showStep": "نمایش در گردش کار"
+    },
     "parallel": {
       "done": "{{done}} از {{total}} انجام‌شده",
       "waiting": "در انتظار {{name}}"
