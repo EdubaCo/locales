@@ -91,7 +91,8 @@
       "keyInvalid": "The key “{{key}}” must start with a letter and use only letters, digits and underscores.",
       "keyReserved": "The key “{{key}}” is reserved by the workflow.",
       "keyDuplicate": "The key “{{key}}” is used by more than one field.",
-      "componentIdDuplicate": "Two fields share the same internal id."
+      "componentIdDuplicate": "Two fields share the same internal id.",
+      "attachmentInvalid": "The file settings of “{{key}}” cannot be met (check the counts and the accepted types)."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -199,6 +200,22 @@
       "separator": "Separator",
       "attachment": "File upload"
     },
+    "attachment": {
+      "title": "Files",
+      "minCount": "Minimum files",
+      "maxCount": "Maximum files",
+      "accept": "Accepted file types",
+      "acceptHint": "Extensions or types, separated by commas, for example .pdf, image/*",
+      "folder": "Saved in",
+      "folderDefault": "Default",
+      "folders": {
+        "attachments": "Attachments",
+        "deliverables": "Deliverables",
+        "shared": "Shared"
+      },
+      "rangeError": "Maximum must be at least the minimum.",
+      "acceptError": "Use extensions like .pdf or types like image/*."
+    },
     "source": {
       "label": "Options come from",
       "static": "A list I write",
@@ -261,5 +278,17 @@
       "presentation": "Presentation",
       "containers": "Containers"
     }
+  },
+  "attachment": {
+    "editorHint": "The person filling the form adds files here.",
+    "add": "Add a file",
+    "uploading": "Uploading…",
+    "remove": "Remove",
+    "failed": "We couldn’t upload this file. Try again.",
+    "removeFailed": "We couldn’t remove this file. Try again.",
+    "denied": "You can’t add files to this task.",
+    "limit": "No more than {{count}} files.",
+    "tooFew": "Add at least {{count}} files.",
+    "accept": "Accepted types: {{types}}"
   }
 }
