@@ -221,6 +221,8 @@
     "outcome": {
       "approved": "تأیید شد",
       "approved_minor": "تأیید با ملاحظات",
+      "approved_with_comments": "تأیید با ملاحظات",
+      "revise_resubmit": "اصلاح و ارسال دوباره",
       "commented": "فقط نظر",
       "rejected": "رد شد",
       "skipped": "صرف‌نظر شد",

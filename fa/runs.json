@@ -265,6 +265,8 @@
     },
     "options": {
       "approved": "تأیید",
+      "approved_with_comments": "تأیید با ملاحظات",
+      "revise_resubmit": "اصلاح و ارسال دوباره",
       "commented": "نظر",
       "rejected": "رد",
       "skipped": "صرف‌نظر",
