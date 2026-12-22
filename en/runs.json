@@ -265,6 +265,8 @@
     },
     "options": {
       "approved": "Approve",
+      "approved_with_comments": "Approve with comments",
+      "revise_resubmit": "Revise and resubmit",
       "commented": "Comment",
       "rejected": "Reject",
       "skipped": "Skip",

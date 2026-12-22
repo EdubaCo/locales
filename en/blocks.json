@@ -76,7 +76,19 @@
     },
     "externalReview": {
       "name": "External review",
-      "description": "Waits while you get sign-off from a customer or another outside party. The due date only sends reminders."
+      "description": "Waits while you get sign-off from a customer or another outside party. The due date only sends reminders.",
+      "config": {
+        "outcomes": {
+          "hint": "The answers the customer can give. Leave empty for approved, commented and rejected.",
+          "options": {
+            "approved": "Approved",
+            "approved_with_comments": "Approved with comments",
+            "revise_resubmit": "Revise and resubmit",
+            "commented": "Commented",
+            "rejected": "Rejected"
+          }
+        }
+      }
     },
     "fileContainer": {
       "name": "File container",

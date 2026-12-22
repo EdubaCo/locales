@@ -221,6 +221,8 @@
     "outcome": {
       "approved": "Approved",
       "approved_minor": "Approved with comments",
+      "approved_with_comments": "Approved with comments",
+      "revise_resubmit": "Revise and resubmit",
       "commented": "Commented",
       "rejected": "Rejected",
       "skipped": "Skipped",
