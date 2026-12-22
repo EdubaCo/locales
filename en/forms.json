@@ -80,6 +80,22 @@
       "errorCount_one": "{{count}} error",
       "errorCount_other": "{{count}} errors"
     },
+    "issueWhere": {
+      "field": "Field: {{name}}",
+      "group": "Group: {{name}}",
+      "setting": {
+        "sourceOrOptions": "source or options",
+        "source": "source",
+        "options": "options",
+        "key": "key",
+        "validation": "validation",
+        "prefill": "prefill",
+        "group": "group",
+        "type": "type",
+        "condition": "condition",
+        "other": "other"
+      }
+    },
     "issues": {
       "title": "This form cannot be published yet",
       "schemaNotObject": "The form is empty or damaged.",
@@ -92,7 +108,12 @@
       "keyReserved": "The key “{{key}}” is reserved by the workflow.",
       "keyDuplicate": "The key “{{key}}” is used by more than one field.",
       "componentIdDuplicate": "Two fields share the same internal id.",
-      "attachmentInvalid": "The file settings of “{{key}}” cannot be met (check the counts and the accepted types)."
+      "attachmentInvalid": "The file settings of “{{key}}” cannot be met (check the counts and the accepted types).",
+      "conditionSyntax": "The hide condition is not a valid expression.",
+      "conditionUnknownName": "The hide condition reads “{{name}}”, which is not a field of this form.",
+      "conditionSelf": "The hide condition reads “{{name}}”, which it would itself hide.",
+      "conditionValue": "“{{value}}” is not one of the options of “{{name}}”.",
+      "conditionListCompare": "“{{name}}” holds a list. Write: list contains({{name}}, \"value\")"
     },
     "save": "Save",
     "liveVersion": "Live version"
