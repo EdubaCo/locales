@@ -18,6 +18,10 @@
     }
   },
   "doc": {
+    "checkInputs": {
+      "name": "Check input revisions",
+      "description": "Checks whether the work uses the latest revision of the project inputs handed off to it, and lists the outdated ones. It changes nothing; route on its status."
+    },
     "issueRevision": {
       "name": "Issue document revision",
       "description": "Gives the task's selected documents their next revision label."
