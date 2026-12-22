@@ -311,7 +311,9 @@
           "in": "is one of",
           "notIn": "is none of",
           "isTrue": "is ticked",
-          "isFalse": "is not ticked"
+          "isFalse": "is not ticked",
+          "contains": "includes",
+          "notContains": "does not include"
         }
       },
       "conditionCheck": {

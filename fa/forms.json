@@ -80,6 +80,23 @@
       "errorCount_one": "{{count}} خطا",
       "errorCount_other": "{{count}} خطا"
     },
+    "issueWhere": {
+      "field": "فیلد: {{name}}",
+      "group": "گروه: {{name}}",
+      "setting": {
+        "sourceOrOptions": "منبع یا گزینه‌ها",
+        "source": "منبع",
+        "options": "گزینه‌ها",
+        "key": "کلید",
+        "validation": "اعتبارسنجی",
+        "attachment": "پیوست",
+        "prefill": "مقدار اولیه",
+        "group": "گروه",
+        "type": "نوع",
+        "condition": "شرط",
+        "other": "سایر"
+      }
+    },
     "issues": {
       "title": "این فرم هنوز قابل انتشار نیست",
       "schemaNotObject": "فرم خالی یا خراب است.",
@@ -92,7 +109,12 @@
       "keyReserved": "کلید «{{key}}» برای گردش‌کار رزرو شده است.",
       "keyDuplicate": "کلید «{{key}}» در بیش از یک فیلد استفاده شده است.",
       "componentIdDuplicate": "دو فیلد شناسهٔ داخلی یکسان دارند.",
-      "attachmentInvalid": "تنظیمات فایل «{{key}}» قابل اجرا نیست (تعداد و نوع فایل‌ها را بررسی کنید)."
+      "attachmentInvalid": "تنظیمات فایل «{{key}}» قابل اجرا نیست (تعداد و نوع فایل‌ها را بررسی کنید).",
+      "conditionSyntax": "عبارت شرط پنهان‌سازی درست نیست.",
+      "conditionUnknownName": "شرط پنهان‌سازی «{{name}}» را می‌خواند، ولی این فرم فیلدی با این کلید ندارد.",
+      "conditionSelf": "شرط پنهان‌سازی «{{name}}» را می‌خواند؛ در نتیجه همین فیلد را پنهان می‌کند.",
+      "conditionValue": "«{{value}}» جزو گزینه‌های «{{name}}» نیست.",
+      "conditionListCompare": "«{{name}}» فهرستی از مقدارهاست. بنویسید: list contains({{name}}, \"value\")"
     },
     "save": "ذخیره",
     "liveVersion": "نسخهٔ منتشرشده"
@@ -183,6 +205,7 @@
     "removeOption": "حذف گزینه",
     "condition": "شرط",
     "hideIf": "شرط پنهان شدن",
+    "hideMatch": "این فیلد پنهان شود اگر",
     "conditionValid": "معتبر",
     "conditionInvalid": "عبارت معتبر نیست",
     "types": {
