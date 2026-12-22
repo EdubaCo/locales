@@ -111,6 +111,7 @@
       "componentIdDuplicate": "Two fields share the same internal id.",
       "attachmentInvalid": "The file settings of “{{key}}” cannot be met (check the counts and the accepted types).",
       "conditionSyntax": "The hide condition is not a valid expression.",
+      "conditionTooCostly": "The hide condition takes too long to run. Use smaller ranges or fewer loops.",
       "conditionUnknownName": "The hide condition reads “{{name}}”, which is not a field of this form.",
       "conditionSelf": "The hide condition reads “{{name}}”, which it would itself hide.",
       "conditionValue": "“{{value}}” is not one of the options of “{{name}}”.",
