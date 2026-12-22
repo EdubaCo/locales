@@ -646,6 +646,7 @@
         "loopUncontrolled": "The loop through '{{node}}' is uncontrolled: every loop must pass through an exclusive gateway.",
         "assigneeMissing": "User task '{{node}}' has no assignee.",
         "assigneeInvalidJson": "The assignee of '{{node}}' is not valid JSON: {{error}}",
+        "assigneeIncomplete": "Choose who does '{{node}}': its assignee does not name a person, role or group.",
         "assigneeTypeInvalid": "The assignee of '{{node}}' is not valid: its type is missing or unknown.",
         "assigneePathUnknown": "Step '{{node}}' is assigned from '{{path}}', but nothing in this workflow sets that value. Check the spelling, or pick the person another way.",
         "assigneePathNotUpstream": "Step '{{node}}' is assigned from '{{path}}', but step '{{step}}' does not run before it, so nobody would be assigned.",
