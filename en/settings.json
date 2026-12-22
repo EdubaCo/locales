@@ -1232,7 +1232,7 @@
     "backBody": "Eduba keeps the {{place}} for you again, within your plan's quota.",
     "backCheck": "Move back to Eduba",
     "ready": "It can be used. {{size}} to copy.",
-    "failedCheck": "It can't be used yet. Nothing was changed.",
+    "failedCheck": "The data can't be moved there yet. Nothing was changed.",
     "checkError": "The check didn't finish. Please try again.",
     "startError": "The move didn't start. Please try again.",
     "inProgress": "A move of this workspace is already under way.",
