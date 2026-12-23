@@ -1507,7 +1507,13 @@
     "languageLabel": "Default language",
     "languageHint": "Members who haven't picked a language of their own see the app in this one.",
     "uiModeLabel": "Default display mode",
-    "uiModeHint": "Members who haven't picked a mode of their own start in this one."
+    "uiModeHint": "Members who haven't picked a mode of their own start in this one.",
+    "theta": {
+      "name": "Name",
+      "otherNames": "Name in other languages",
+      "defaults": "Defaults for new people",
+      "data": "Where data is kept"
+    }
   },
   "branding": {
     "title": "Branding",
@@ -1897,7 +1903,13 @@
     },
     "save": "Save profile settings",
     "saved": "Profile settings saved.",
-    "saveFailed": "The profile settings could not be saved. Try again."
+    "saveFailed": "The profile settings could not be saved. Try again.",
+    "theta": {
+      "fields": "What people fill in",
+      "field": "Field",
+      "selfEdit": "Person may change it",
+      "seenBy": "Seen by"
+    }
   },
   "payments": {
     "renew": {
