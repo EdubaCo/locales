@@ -666,5 +666,29 @@
   "export": {
     "success": "خروجی کارتابل گرفته شد.",
     "error": "خروجی کارتابل گرفته نشد. دوباره تلاش کنید."
+  },
+  "theta": {
+    "addFile": "افزودن فایل",
+    "changes": "تغییرات",
+    "needed": "لازم است",
+    "filled": "{{done}} از {{total}} پر شده",
+    "goesNextTo": "نفر بعد",
+    "workflow": "گردش‌کار",
+    "step": "مرحله",
+    "stepOf": "{{current}} از {{total}}",
+    "due": "سررسید",
+    "finished": "پایان",
+    "thisStep": "این مرحله",
+    "record": "سوابق",
+    "parts": "بخش‌های این وظیفه",
+    "yourTurn": "نوبت شماست:",
+    "less": "کمتر: {{field}}",
+    "more": "بیشتر: {{field}}",
+    "whoFixes": "اصلاح با",
+    "sendBackTo": "برگرداندن به {{name}}",
+    "handOver": "واگذاری",
+    "handOverFrom": "واگذاری کار {{name}}",
+    "giveTo": "واگذاری به",
+    "handOverTo": "واگذاری به {{name}}"
   }
 }
