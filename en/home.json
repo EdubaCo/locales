@@ -202,7 +202,9 @@
       "delayedLegend": "Late, not critical",
       "critical": "Urgent or high priority, late or due soon"
     },
-    "pageSize": "Rows per page"
+    "pageSize": "Rows per page",
+    "breakdown": "Breakdown",
+    "clear": "Clear"
   },
   "goToMyWork": "Go to my work",
   "kpiHint": {
