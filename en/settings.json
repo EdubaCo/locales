@@ -419,6 +419,41 @@
       "passkeys": "Also remove their passkeys",
       "cancel": "Cancel",
       "confirm": "Reset 2FA"
+    },
+    "theta": {
+      "seats": "{{used}} of {{cap}} seats",
+      "fromFile": "Add from a file",
+      "invite": "Invite",
+      "find": "Find a person",
+      "people": "People",
+      "invited": "Invited",
+      "machines": "Machines",
+      "off": "Switched off",
+      "person": "Person",
+      "unit": "Unit",
+      "status": {
+        "active": "Active",
+        "invited": "Invited",
+        "suspended": "Switched off",
+        "retired": "Retired"
+      },
+      "sendAgain": "Send again",
+      "open": "Open {{name}}",
+      "listSeparator": ", ",
+      "since": "Here since",
+      "place": "Place",
+      "reportsTo": "Reports to",
+      "groups": "Groups",
+      "access": "Access",
+      "signIn": "Sign-in",
+      "password": "Password",
+      "authenticator": "authenticator",
+      "passkeys_one": "{{count}} passkey",
+      "passkeys_other": "{{count}} passkeys",
+      "leaving": "Leaving",
+      "account": "Account",
+      "eraseData": "Erase personal data",
+      "erase": "Erase..."
     }
   },
   "groups": {
@@ -477,6 +512,12 @@
       "deleted": "Group “{{name}}” deleted.",
       "membersSaved": "Members of “{{name}}” updated.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "edit": "Edit",
+      "people": "People",
+      "add": "Add a person",
+      "remove": "Remove {{name}}"
     }
   },
   "orgChart": {
@@ -561,7 +602,17 @@
     "collapseUnit": "Hide the units under {{name}}",
     "moreMembers": "+{{count}} more",
     "membersListTitle": "Members of {{name}}",
-    "close": "Close"
+    "close": "Close",
+    "theta": {
+      "chart": "Chart",
+      "list": "List",
+      "newUnit": "New unit",
+      "noHead": "No head",
+      "people": "People",
+      "remove": "Remove {{name}}",
+      "addPerson": "Add a person",
+      "addBelow": "Add a unit below"
+    }
   },
   "delegations": {
     "title": "Delegations",
@@ -640,6 +691,21 @@
       "created": "Delegation created.",
       "revoked": "Delegation revoked.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "status": {
+        "active": "Now",
+        "scheduled": "Coming",
+        "expired": "Finished",
+        "revoked": "Stopped"
+      },
+      "filter": {
+        "all": "All",
+        "now": "Now",
+        "coming": "Coming",
+        "past": "Past"
+      },
+      "stop": "Stop"
     }
   },
   "roles": {
@@ -752,6 +818,13 @@
         "ruleRemoved": "Rule removed",
         "other": "Policy change"
       }
+    },
+    "theta": {
+      "find": "Find a permission",
+      "notSet": "Not set",
+      "holders": "People with this role",
+      "people": "People",
+      "remove": "Remove {{name}}"
     }
   },
   "packs": {
@@ -985,6 +1058,12 @@
       "enforceHint": "Disable password sign-in except for admin break-glass.",
       "allowAdminFallback": "Allow admin password fallback",
       "allowAdminFallbackHint": "Admins can still sign in with a password if SSO is down."
+    },
+    "theta": {
+      "mustContain": "Must contain",
+      "capital": "Capital letter",
+      "number": "Number",
+      "symbol": "Symbol"
     }
   },
   "eventLog": {
@@ -1524,7 +1603,12 @@
     "languageLabel": "Default language",
     "languageHint": "Members who haven't picked a language of their own see the app in this one.",
     "uiModeLabel": "Default display mode",
-    "uiModeHint": "Members who haven't picked a mode of their own start in this one."
+    "uiModeHint": "Members who haven't picked a mode of their own start in this one.",
+    "theta": {
+      "name": "Name",
+      "defaults": "Defaults for new people",
+      "data": "Where data is kept"
+    }
   },
   "branding": {
     "title": "Branding",
@@ -1581,6 +1665,16 @@
     "readOnly": {
       "title": "View-only access",
       "body": "Branding is managed by a tenant admin. You can view it but not make changes."
+    },
+    "theta": {
+      "mark": "Mark",
+      "words": "Words",
+      "preview": "Preview",
+      "view": {
+        "login": "Sign-in",
+        "shell": "App",
+        "email": "Email"
+      }
     }
   },
   "preferences": {
@@ -1922,7 +2016,13 @@
     },
     "save": "Save profile settings",
     "saved": "Profile settings saved.",
-    "saveFailed": "The profile settings could not be saved. Try again."
+    "saveFailed": "The profile settings could not be saved. Try again.",
+    "theta": {
+      "fields": "What people fill in",
+      "field": "Field",
+      "selfEdit": "Person may change it",
+      "seenBy": "Seen by"
+    }
   },
   "payments": {
     "renew": {
