@@ -2182,6 +2182,10 @@
       "title": "Set up two-step sign-in",
       "body": "This workspace asks for a code from an authenticator app when you sign in. Set it up once to continue.",
       "start": "Set it up"
+    },
+    "theta": {
+      "secondStep": "Second step",
+      "left": "{{count}} left"
     }
   },
   "theta": {
