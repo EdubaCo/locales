@@ -836,9 +836,7 @@
   },
   "ai": {
     "title": "AI and credit",
-    "sub": "The model, endpoint and key that every workspace without its own AI configuration falls back to.",
-    "section": "Platform default",
-    "sectionSub": "Used only by workspaces whose plan includes AI and that have not set a model of their own.",
+    "section": "Eduba AI",
     "tenantsOptIn": "Each workspace still turns AI on from its own Settings → AI page.",
     "save": "Save changes",
     "saved": "AI default saved.",
@@ -846,23 +844,24 @@
     "credit": {
       "loadError": "Could not load AI credit.",
       "prices": {
-        "title": "Prices",
-        "sub": "What the supplier charges for the model, in US dollars per million tokens, and what you add on top.",
+        "title": "Price per million tokens (USD)",
         "needsModel": "Choose a platform model above and save it first.",
         "needsPrices": "AI on the platform key is off until you save prices for {{model}}.",
-        "input": "Input price",
-        "output": "Output price",
-        "markup": "Markup (%)",
+        "input": "Input",
+        "output": "Output",
+        "markup": "We add (%)",
         "reported": "Use the cost the supplier reports",
         "reportedHint": "Some suppliers, such as OpenRouter, send the exact cost with each reply. When they don't, the prices above are used.",
         "invalid": "Enter a number from 0 to 1,000.",
         "save": "Save prices",
         "saved": "Prices saved.",
-        "saveError": "Couldn't save the prices. Please try again."
+        "saveError": "Couldn't save the prices. Please try again.",
+        "token": "Tokens",
+        "pay": "We pay",
+        "customer": "Customer pays"
       },
       "month": {
-        "title": "AI on the platform key",
-        "sub": "{{month}}, all workspaces",
+        "title": "This month",
         "cost": "Supplier cost",
         "charged": "Charged to workspaces",
         "unspent": "Unused purchased credit"
@@ -887,7 +886,8 @@
         "insufficient": "This workspace has less purchased credit than that.",
         "error": "Couldn't change the credit. Please try again."
       }
-    }
+    },
+    "loadError": "Could not load the AI settings."
   },
   "connectorEgress": {
     "title": "Connector network",
