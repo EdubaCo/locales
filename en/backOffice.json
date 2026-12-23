@@ -896,16 +896,16 @@
   },
   "connectorEgress": {
     "title": "Connector network",
-    "sub": "Which servers on private networks connectors and tenants' own storage may reach.",
-    "section": "Private hosts",
-    "sectionSub": "Connectors and a tenant's own storage never reach a private, loopback or link-local address, such as a server on an office network, unless the server is listed here.",
-    "hostsLabel": "Allowed private hosts",
-    "hostsHint": "One per line: a name such as mail.lan.example.com, an address such as 10.0.0.25, host:port, or *.lan.example.com for every subdomain. The host must also be in the allowed hosts of the connector’s secret.",
+    "section": "Private addresses connectors may reach",
+    "hostsLabel": "Host name",
+    "hostsHint": "A name such as mail.lan.example.com, an address such as 10.0.0.25, host:port, or *.lan.example.com for every subdomain. The host must also be in the allowed hosts of the connector’s secret.",
     "invalid": "Not a valid host: {{hosts}}",
-    "applies": "Changes reach every connector within 5 minutes.",
-    "save": "Save changes",
-    "saved": "Connector network saved.",
-    "saveError": "Couldn't save your changes. Please try again."
+    "saved": "Saved. It reaches every connector within 5 minutes.",
+    "saveError": "Couldn't save your changes. Please try again.",
+    "allow": "Allow",
+    "remove": "Remove {{host}}",
+    "empty": "No private address is allowed.",
+    "loadError": "Could not load the connector network."
   },
   "onlinePayments": {
     "title": "Payments",
@@ -1022,17 +1022,16 @@
   },
   "accessRequests": {
     "title": "Access requests",
-    "subtitle": "Requests from the public request-access page. Approving one creates the workspace and e-mails the requester an invite to become its first admin. A request nobody answers expires after 30 days.",
     "status": {
-      "pending": "Pending",
+      "pending": "Waiting",
       "approved": "Approved",
-      "rejected": "Rejected",
+      "rejected": "Refused",
       "expired": "Expired"
     },
     "empty": {
       "pending": "No requests are waiting.",
       "approved": "No requests have been approved yet.",
-      "rejected": "No requests have been rejected.",
+      "rejected": "No requests have been refused.",
       "expired": "No requests have expired."
     },
     "error": "Could not load access requests.",
@@ -1040,11 +1039,10 @@
     "erased": "Visitor details erased",
     "approve": "Approve",
     "resume": "Finish approval",
-    "reject": "Reject",
+    "reject": "Refuse",
     "cancel": "Cancel",
-    "approveTitle": "Approve and create the workspace",
-    "approveHint": "{{name}} ({{email}}) becomes the first workspace admin and gets an e-mail with a link to set a password.",
-    "approveSubmit": "Approve and create",
+    "approveTitle": "Open {{name}}",
+    "approveSubmit": "Open and invite {{name}}",
     "approving": "Creating the workspace…",
     "approveError": {
       "slugExists": "That slug is already in use. Choose another.",
@@ -1061,13 +1059,21 @@
       "close": "Done"
     },
     "rejectConfirm": {
-      "title": "Reject request",
-      "body": "Reject the request from {{name}}? Nothing is created, and they get an e-mail saying the request was not approved."
+      "title": "Refuse request",
+      "body": "Refuse the request from {{name}}? Nothing is created, and they get an e-mail saying the request was not approved."
     },
     "toast": {
-      "rejected": "Request rejected.",
+      "rejected": "Request refused.",
       "error": "Something went wrong. Please try again."
-    }
+    },
+    "waiting": "{{time}} waiting",
+    "peopleRange": "{{from}} to {{to}} people",
+    "peopleOver": "Over {{count}} people",
+    "address": "Address",
+    "plan": "Plan",
+    "language": "Language",
+    "firstAdmin": "First admin",
+    "closeDialog": "Close"
   },
   "pager": {
     "range": "{{first}}–{{last}} of {{total}}",
