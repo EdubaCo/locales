@@ -221,6 +221,12 @@
       "openSubflow": "باز کردن زیرگردش",
       "editSubflowInputs": "ویرایش ورودی‌ها",
       "openSubflowRevision": "باز کردن زیرگردش (بازنگری {{revision}})",
+      "deprecated": {
+        "badge": "منسوخ",
+        "hint": "این نوع مرحله منسوخ شده است. پیش از انتشار، «{{replacement}}» را جایگزین آن کنید.",
+        "hint_noReplacement": "این نوع مرحله منسوخ شده است. پیش از انتشار، این مرحله را حذف کنید.",
+        "convert": "تبدیل"
+      },
       "empty": "برای ویرایش ویژگی‌ها، یک عنصر را انتخاب کنید.",
       "name": "نام",
       "configuration": "پیکربندی",
@@ -677,6 +683,8 @@
         "checkpointBranchNotHuman": "در مرحلهٔ «{{node}}» (کنترل با هوش مصنوعی)، شاخهٔ ناموفق یا کم‌اطمینان به {{target}} می‌رود، نه به یک مرحلهٔ انسانی (ADR-0064 §5).",
         "humanBlockWrongElement": "مرحلهٔ «{{node}}» بلوک انسانی «{{block}}» را به عنصری از نوع {{elementType}} وصل کرده که نمی‌تواند منتظر بماند. آن را به یک serviceTask (که هنگام انتشار به مراحل لازم باز می‌شود) یا یک userTask وصل کنید.",
         "blockVersionIncompatible": "بلوک «{{block}}» روی نسخهٔ {{version}} ثابت شده که با نسخه‌های نصب‌شده ({{installed}}) سازگار نیست.",
+        "blockDeprecated": "مرحلهٔ «{{step}}» از «{{block}}» استفاده می‌کند که منسوخ شده است. پیش از انتشار، «{{replacedBy}}» را جایگزین آن کنید.",
+        "blockDeprecated_noReplacement": "مرحلهٔ «{{step}}» از «{{block}}» استفاده می‌کند که منسوخ شده است. پیش از انتشار، این مرحله را حذف کنید.",
         "blockConfigRejected": "مرحلهٔ «{{step}}» ({{block}}) تنظیماتی دارد که بلوک با آن‌ها اجرا نمی‌شود: {{error}}",
         "policyCapabilityUnsatisfiable": "هیچ‌کدام از نقش‌های فعلی نمی‌تواند مجوز «{{capability}}» را که این بلوک لازم دارد بدهد.",
         "diagramParseFailed": "نمودار BPMN خوانده نشد: {{error}}",
