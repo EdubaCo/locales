@@ -732,22 +732,18 @@
   },
   "packModeration": {
     "title": "Pack moderation",
-    "subtitle": "Review public marketplace submissions before they go live.",
-    "empty": "No submissions match this filter.",
+    "empty": "No submissions here.",
     "error": "Could not load the moderation queue.",
     "tab": {
-      "pending": "Pending",
+      "pending": "Waiting",
       "certified": "Certified",
-      "rejected": "Rejected",
+      "rejected": "Refused",
       "none": "Unsubmitted"
     },
     "table": {
-      "pack": "Pack",
       "publisher": "Publisher",
       "visibility": "Visibility",
-      "submitted": "Submitted",
-      "status": "Status",
-      "actions": "Actions"
+      "submitted": "Sent"
     },
     "visibility": {
       "private": "Private",
@@ -756,23 +752,22 @@
     },
     "status": {
       "none": "Unsubmitted",
-      "pending": "Pending",
+      "pending": "Waiting",
       "certified": "Certified",
-      "rejected": "Rejected"
+      "rejected": "Refused"
     },
-    "rejectionReasonLabel": "Rejection reason",
+    "rejectionReasonLabel": "Note to the author",
     "certify": "Certify",
-    "reject": "Reject",
-    "rejectTitle": "Reject submission",
-    "rejectSubtitle": "The publisher will see this reason on their publish history.",
-    "reason": "Reason",
-    "reasonPlaceholder": "Explain why this submission was rejected…",
+    "reject": "Refuse",
+    "rejectTitle": "Refuse submission",
+    "reason": "Note to the author",
+    "reasonPlaceholder": "Why is it refused?",
     "reasonRequired": "A reason is required.",
     "cancel": "Cancel",
-    "confirmReject": "Reject submission",
+    "confirmReject": "Refuse submission",
     "toast": {
       "certified": "Pack certified.",
-      "rejected": "Pack rejected.",
+      "rejected": "Pack refused.",
       "error": "Could not update the submission."
     }
   },
@@ -841,9 +836,7 @@
   },
   "ai": {
     "title": "AI and credit",
-    "sub": "The model, endpoint and key that every workspace without its own AI configuration falls back to.",
-    "section": "Platform default",
-    "sectionSub": "Used only by workspaces whose plan includes AI and that have not set a model of their own.",
+    "section": "Eduba AI",
     "tenantsOptIn": "Each workspace still turns AI on from its own Settings → AI page.",
     "save": "Save changes",
     "saved": "AI default saved.",
@@ -851,23 +844,24 @@
     "credit": {
       "loadError": "Could not load AI credit.",
       "prices": {
-        "title": "Prices",
-        "sub": "What the supplier charges for the model, in US dollars per million tokens, and what you add on top.",
+        "title": "Price per million tokens (USD)",
         "needsModel": "Choose a platform model above and save it first.",
         "needsPrices": "AI on the platform key is off until you save prices for {{model}}.",
-        "input": "Input price",
-        "output": "Output price",
-        "markup": "Markup (%)",
+        "input": "Input",
+        "output": "Output",
+        "markup": "We add (%)",
         "reported": "Use the cost the supplier reports",
         "reportedHint": "Some suppliers, such as OpenRouter, send the exact cost with each reply. When they don't, the prices above are used.",
         "invalid": "Enter a number from 0 to 1,000.",
         "save": "Save prices",
         "saved": "Prices saved.",
-        "saveError": "Couldn't save the prices. Please try again."
+        "saveError": "Couldn't save the prices. Please try again.",
+        "token": "Tokens",
+        "pay": "We pay",
+        "customer": "Customer pays"
       },
       "month": {
-        "title": "AI on the platform key",
-        "sub": "{{month}}, all workspaces",
+        "title": "This month",
         "cost": "Supplier cost",
         "charged": "Charged to workspaces",
         "unspent": "Unused purchased credit"
@@ -892,20 +886,21 @@
         "insufficient": "This workspace has less purchased credit than that.",
         "error": "Couldn't change the credit. Please try again."
       }
-    }
+    },
+    "loadError": "Could not load the AI settings."
   },
   "connectorEgress": {
     "title": "Connector network",
-    "sub": "Which servers on private networks connectors and tenants' own storage may reach.",
-    "section": "Private hosts",
-    "sectionSub": "Connectors and a tenant's own storage never reach a private, loopback or link-local address, such as a server on an office network, unless the server is listed here.",
-    "hostsLabel": "Allowed private hosts",
-    "hostsHint": "One per line: a name such as mail.lan.example.com, an address such as 10.0.0.25, host:port, or *.lan.example.com for every subdomain. The host must also be in the allowed hosts of the connector’s secret.",
+    "section": "Private addresses connectors may reach",
+    "hostsLabel": "Host name",
+    "hostsHint": "A name such as mail.lan.example.com, an address such as 10.0.0.25, host:port, or *.lan.example.com for every subdomain. The host must also be in the allowed hosts of the connector’s secret.",
     "invalid": "Not a valid host: {{hosts}}",
-    "applies": "Changes reach every connector within 5 minutes.",
-    "save": "Save changes",
-    "saved": "Connector network saved.",
-    "saveError": "Couldn't save your changes. Please try again."
+    "saved": "Saved. It reaches every connector within 5 minutes.",
+    "saveError": "Couldn't save your changes. Please try again.",
+    "allow": "Allow",
+    "remove": "Remove {{host}}",
+    "empty": "No private address is allowed.",
+    "loadError": "Could not load the connector network."
   },
   "onlinePayments": {
     "title": "Payments",
@@ -985,29 +980,26 @@
   },
   "dependencies": {
     "title": "Dependencies",
-    "sub": "The libraries, images and tools this build uses, and how far behind they are. For information only.",
-    "liveOff": "The live check is off, so only the versions in use are listed. Set DEPENDENCY_STATUS_ENABLED=true on the worker to compare them with npm, Maven Central and OSV.dev.",
+    "liveOff": "The live check is off (DEPENDENCY_STATUS_ENABLED).",
     "loadError": "The dependency status could not be loaded.",
     "search": "Search by name",
-    "checkedAt": "Last checked {{time}}",
-    "notChecked": "Not checked yet. The worker checks once when it starts, then daily.",
+    "checkedAt": "Checked {{time}}",
+    "notChecked": "Not checked yet",
     "loading": "Loading",
     "empty": "Nothing to show.",
-    "dev": "build only",
+    "dev": "Build only",
     "fixedIn": "fixed in {{version}}",
     "col": {
-      "name": "Name",
-      "inUse": "In use",
-      "latest": "Latest",
-      "status": "Upgrade",
-      "usedBy": "Used by",
-      "fixes": "Advisories"
+      "name": "Part",
+      "inUse": "We run",
+      "latest": "Newest",
+      "status": "Why it matters"
     },
     "status": {
       "all": "All",
       "critical": "Upgrade now",
-      "recommended": "Recommended",
-      "current": "Up to date",
+      "recommended": "Behind",
+      "current": "Fine",
       "unknown": "Not checked"
     },
     "ecosystem": {
@@ -1015,7 +1007,8 @@
       "maven": "Maven",
       "image": "image",
       "tool": "tool"
-    }
+    },
+    "newMajor": "New major version"
   },
   "roles": {
     "tenant_admin": "Workspace admin (tenant_admin)",
@@ -1025,17 +1018,16 @@
   },
   "accessRequests": {
     "title": "Access requests",
-    "subtitle": "Requests from the public request-access page. Approving one creates the workspace and e-mails the requester an invite to become its first admin. A request nobody answers expires after 30 days.",
     "status": {
-      "pending": "Pending",
+      "pending": "Waiting",
       "approved": "Approved",
-      "rejected": "Rejected",
+      "rejected": "Refused",
       "expired": "Expired"
     },
     "empty": {
       "pending": "No requests are waiting.",
       "approved": "No requests have been approved yet.",
-      "rejected": "No requests have been rejected.",
+      "rejected": "No requests have been refused.",
       "expired": "No requests have expired."
     },
     "error": "Could not load access requests.",
@@ -1043,11 +1035,10 @@
     "erased": "Visitor details erased",
     "approve": "Approve",
     "resume": "Finish approval",
-    "reject": "Reject",
+    "reject": "Refuse",
     "cancel": "Cancel",
-    "approveTitle": "Approve and create the workspace",
-    "approveHint": "{{name}} ({{email}}) becomes the first workspace admin and gets an e-mail with a link to set a password.",
-    "approveSubmit": "Approve and create",
+    "approveTitle": "Open {{name}}",
+    "approveSubmit": "Open and invite {{name}}",
     "approving": "Creating the workspace…",
     "approveError": {
       "slugExists": "That slug is already in use. Choose another.",
@@ -1064,13 +1055,21 @@
       "close": "Done"
     },
     "rejectConfirm": {
-      "title": "Reject request",
-      "body": "Reject the request from {{name}}? Nothing is created, and they get an e-mail saying the request was not approved."
+      "title": "Refuse request",
+      "body": "Refuse the request from {{name}}? Nothing is created, and they get an e-mail saying the request was not approved."
     },
     "toast": {
-      "rejected": "Request rejected.",
+      "rejected": "Request refused.",
       "error": "Something went wrong. Please try again."
-    }
+    },
+    "waiting": "{{time}} waiting",
+    "peopleRange": "{{from}} to {{to}} people",
+    "peopleOver": "Over {{count}} people",
+    "address": "Address",
+    "plan": "Plan",
+    "language": "Language",
+    "firstAdmin": "First admin",
+    "closeDialog": "Close"
   },
   "pager": {
     "range": "{{first}}–{{last}} of {{total}}",
@@ -1081,20 +1080,22 @@
     "title": "Notifications",
     "loading": "Loading…",
     "loadError": "Your notification settings could not be loaded.",
-    "card": "Email notices",
+    "card": "Tell me about",
     "email": "Email me about events that need a platform admin",
     "events": {
       "accessRequest": "A new access request",
       "fxRatePaused": "Online payments are paused because there is no usable exchange rate",
       "aiUnpriced": "AI is off because the model has no prices"
     },
-    "locale": "Language of the emails",
+    "locale": "Language",
     "locales": {
       "en": "English",
       "fa": "Persian"
     },
     "saved": "Saved",
-    "saveError": "Your change was not saved. Try again."
+    "saveError": "Your change was not saved. Try again.",
+    "where": "Where",
+    "channel": "Email"
   },
   "planEnd": {
     "title": "Plan end",
