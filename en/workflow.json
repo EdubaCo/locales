@@ -546,7 +546,7 @@
         "supervisorRole": "Supervisor's role",
         "checkerRole": "Checker's role",
         "approverRole": "Approver's role",
-        "notResolverOf": "Reviewer must not have done (step ids)",
+        "notResolverOf": "The reviewer must not be the person who did",
         "description": "Description for the person doing this step",
         "titleInput": "Title from input",
         "descriptionInput": "Description from input",
@@ -561,6 +561,11 @@
       "translationsFailed": "Translations weren't saved. Try again.",
       "outcomeNames": "Decision outcomes",
       "fieldNames": "Decision form fields",
+      "stepRefs": {
+        "unknown": "Unknown step {{id}}",
+        "remove": "Remove",
+        "none": "No earlier steps to choose from"
+      },
       "outcomeStyle": {
         "empty": "Add the outcomes first.",
         "toneLabel": "Colour of {{outcome}}",

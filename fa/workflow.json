@@ -546,7 +546,7 @@
         "supervisorRole": "نقش سرپرست",
         "checkerRole": "نقش کنترل‌کننده",
         "approverRole": "نقش تأییدکننده",
-        "notResolverOf": "بازبین نباید انجام‌دهندهٔ این مرحله‌ها باشد (شناسهٔ مرحله)",
+        "notResolverOf": "بازبین نباید انجام‌دهندهٔ این مرحله‌ها باشد",
         "description": "توضیح برای کسی که این گام را انجام می‌دهد",
         "titleInput": "عنوان از ورودی",
         "descriptionInput": "توضیح از ورودی",
@@ -561,6 +561,11 @@
       "translationsFailed": "ترجمه‌ها ذخیره نشد. دوباره تلاش کنید.",
       "outcomeNames": "گزینه‌های تصمیم",
       "fieldNames": "فیلدهای فرم تصمیم",
+      "stepRefs": {
+        "unknown": "مرحلهٔ ناشناخته: {{id}}",
+        "remove": "حذف",
+        "none": "مرحلهٔ دیگری برای انتخاب نیست"
+      },
       "outcomeStyle": {
         "empty": "اول نتیجه‌ها را اضافه کنید.",
         "toneLabel": "رنگ {{outcome}}",
