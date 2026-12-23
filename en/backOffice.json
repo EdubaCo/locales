@@ -643,7 +643,6 @@
   },
   "feedback": {
     "title": "Feedback",
-    "subtitle": "Triage the change requests and corrections readers submit from the documentation.",
     "filterByArticle": "Filter by article",
     "articlePlaceholder": "Filter by article slug…",
     "apply": "Apply",
@@ -692,11 +691,18 @@
     },
     "open": "Open",
     "hasScreenshot": "Screenshot attached",
-    "hasRecording": "Recording attached"
+    "hasRecording": "Recording attached",
+    "col": {
+      "page": "Page",
+      "message": "What they said",
+      "type": "Type",
+      "status": "Status",
+      "when": "When",
+      "actions": "Actions"
+    }
   },
   "emailLog": {
     "title": "Outgoing email",
-    "subtitle": "Every message the app handed to the mail server, with its status and any error.",
     "note": "“Sent” means the mail server accepted the message, not that it reached the inbox. “Bounced” means a permanent delivery failure was reported afterwards.",
     "empty": "No email matches these filters.",
     "error": "Could not load the email log.",
@@ -734,8 +740,7 @@
       "status": "Status",
       "recipient": "Recipient",
       "kind": "Kind",
-      "tenant": "Workspace",
-      "detail": "Detail"
+      "tenant": "Workspace"
     }
   },
   "packModeration": {
@@ -1139,7 +1144,8 @@
     "online": "Connection",
     "effectiveType": "Connection type",
     "rtt": "Round trip",
-    "downlink": "Download speed"
+    "downlink": "Download speed",
+    "openPage": "Open the page"
   },
   "replay": {
     "title": "Recording",
@@ -1188,7 +1194,7 @@
     }
   },
   "feedbackSettings": {
-    "title": "Feedback",
+    "title": "Feedback settings",
     "save": "Save",
     "saved": "Saved.",
     "saveError": "Your changes were not saved. Try again.",
