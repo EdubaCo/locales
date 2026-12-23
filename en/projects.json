@@ -342,6 +342,8 @@
       "tomorrow": "Tomorrow",
       "late_one": "{{count}} day late",
       "late_other": "{{count}} days late"
-    }
+    },
+    "sendBack_one": "Send {{count}} task back",
+    "sendBack_other": "Send {{count}} tasks back"
   }
 }
