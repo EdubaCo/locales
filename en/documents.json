@@ -318,5 +318,16 @@
   "tabs": {
     "files": "Files",
     "standards": "Standards"
+  },
+  "theta": {
+    "by": "By",
+    "changed": "Changed",
+    "closeDetails": "Close details",
+    "task": "Task",
+    "path": "Path",
+    "preview": "First sheet",
+    "drop": "Drop a file here or choose one",
+    "upTo": "Up to {{limit}}",
+    "removeFile": "Remove the file"
   }
 }
