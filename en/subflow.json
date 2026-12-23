@@ -196,5 +196,19 @@
     "applyError": "The drafts were not created. Nothing changed.",
     "cancel": "Cancel",
     "done": "Done"
+  },
+  "theta": {
+    "all": "All",
+    "yours": "Yours",
+    "packs": "From packs",
+    "subflow": "Subflow",
+    "route": "Route",
+    "revision": "Revision",
+    "changed": "Changed",
+    "live": "Live",
+    "edit": "Edit",
+    "copy": "Make a copy",
+    "menu": "Actions for {{name}}",
+    "find": "Find a subflow"
   }
 }
