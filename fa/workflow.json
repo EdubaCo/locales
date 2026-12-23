@@ -223,6 +223,7 @@
       "openSubflowRevision": "باز کردن زیرگردش (بازنگری {{revision}})",
       "deprecated": {
         "badge": "قدیمی‌شده",
+        "setting": "تنظیم قدیمی‌شده",
         "hint": "دیگر از این نوع مرحله استفاده نمی‌شود. پیش از انتشار، آن را با «{{replacement}}» جایگزین کنید.",
         "hint_noReplacement": "دیگر از این نوع مرحله استفاده نمی‌شود. پیش از انتشار، آن را حذف کنید.",
         "convert": "تبدیل"
@@ -685,6 +686,7 @@
         "blockVersionIncompatible": "بلوک «{{block}}» روی نسخهٔ {{version}} ثابت شده که با نسخه‌های نصب‌شده ({{installed}}) سازگار نیست.",
         "blockDeprecated": "مرحلهٔ «{{step}}» از «{{block}}» استفاده می‌کند که منسوخ شده است. پیش از انتشار، «{{replacedBy}}» را جایگزین آن کنید.",
         "blockDeprecated_noReplacement": "مرحلهٔ «{{step}}» از «{{block}}» استفاده می‌کند که منسوخ شده است. پیش از انتشار، این مرحله را حذف کنید.",
+        "configKeyDeprecated": "مرحلهٔ «{{step}}» تنظیم «{{key}}» را دارد که دیگر استفاده نمی‌شود. پیش از انتشار، آن را پاک کنید.",
         "blockConfigRejected": "مرحلهٔ «{{step}}» ({{block}}) تنظیماتی دارد که بلوک با آن‌ها اجرا نمی‌شود: {{error}}",
         "policyCapabilityUnsatisfiable": "هیچ‌کدام از نقش‌های فعلی نمی‌تواند مجوز «{{capability}}» را که این بلوک لازم دارد بدهد.",
         "diagramParseFailed": "نمودار BPMN خوانده نشد: {{error}}",

@@ -223,6 +223,7 @@
       "openSubflowRevision": "Open the subflow (revision {{revision}})",
       "deprecated": {
         "badge": "Deprecated",
+        "setting": "Deprecated setting",
         "hint": "This step type is retired. Replace it with {{replacement}} before you publish.",
         "hint_noReplacement": "This step type is retired. Remove the step before you publish.",
         "convert": "Convert"
@@ -685,6 +686,7 @@
         "blockVersionIncompatible": "Block '{{block}}' is pinned to version {{version}}, which is outside the installed compatibility range (installed: {{installed}}).",
         "blockDeprecated": "Step '{{step}}' uses {{block}}, which is retired. Replace it with {{replacedBy}} before you publish.",
         "blockDeprecated_noReplacement": "Step '{{step}}' uses {{block}}, which is retired. Remove the step before you publish.",
+        "configKeyDeprecated": "Step '{{step}}' uses the setting '{{key}}', which is retired. Clear it before you publish.",
         "blockConfigRejected": "Step '{{step}}' ({{block}}) has settings its block cannot run with: {{error}}",
         "policyCapabilityUnsatisfiable": "No current role in your organization can grant the capability '{{capability}}' this block needs.",
         "diagramParseFailed": "The BPMN diagram could not be parsed: {{error}}",
