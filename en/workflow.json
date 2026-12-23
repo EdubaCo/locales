@@ -225,7 +225,12 @@
         "badge": "Deprecated",
         "hint": "This step type is retired. Replace it with {{replacement}} before you publish.",
         "hint_noReplacement": "This step type is retired. Remove the step before you publish.",
-        "convert": "Convert"
+        "convert": "Convert to {{replacement}}",
+        "hints": {
+          "eduba": {
+            "approve": "Delete this step; it does nothing."
+          }
+        }
       },
       "empty": "Select an element to edit its properties.",
       "name": "Name",
