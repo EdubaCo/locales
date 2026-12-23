@@ -153,5 +153,37 @@
   "tabs": {
     "label": "Quick filters",
     "all": "All"
+  },
+  "theta": {
+    "assignedToMe": "Assigned to me",
+    "withRequests": "With my requests",
+    "scope": "Whose tasks",
+    "late": "Late",
+    "done": "Done",
+    "toTable": "Show as a table",
+    "toPane": "Show beside a preview",
+    "lateBy": "{{time}} late",
+    "openPage": "Open full page",
+    "openTask": "Open the task",
+    "keysMove": "Move",
+    "keysOpen": "Open",
+    "task": "Task",
+    "route": "Route",
+    "file": "File",
+    "revision": "Revision",
+    "from": "From",
+    "role": "Role",
+    "you": "You",
+    "sentTag": "Sent",
+    "sentBack": "Sent back",
+    "submitted": "Submitted",
+    "nowWith": "Now with {{names}}",
+    "nowAt": "Next step: {{step}}",
+    "routeEnd": "The route is finished",
+    "next": "Next in my work",
+    "files": "Files",
+    "openFile": "Open {{name}}",
+    "noDone": "No finished tasks yet.",
+    "chooseTask": "No task is open here."
   }
 }
