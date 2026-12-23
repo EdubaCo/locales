@@ -325,5 +325,23 @@
     "hoursLate_other": "{{count}} h late",
     "points": "{{value}} pts",
     "barLabel": "Actual progress: {{value}}"
+  },
+  "theta": {
+    "all": "All",
+    "type": "Type",
+    "round": "Round",
+    "rounds": "Rounds",
+    "completed": "Completed",
+    "of": "{{done}} of {{total}}",
+    "dates": "Dates",
+    "start": "Start",
+    "finish": "Finish",
+    "forecast": "Forecast",
+    "due": {
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "late_one": "{{count}} day late",
+      "late_other": "{{count}} days late"
+    }
   }
 }

@@ -325,5 +325,23 @@
     "hoursLate_other": "{{count}} ساعت تأخیر",
     "points": "{{value}} واحد درصد",
     "barLabel": "پیشرفت واقعی: {{value}}"
+  },
+  "theta": {
+    "all": "همه",
+    "type": "نوع",
+    "round": "دور",
+    "rounds": "دورها",
+    "completed": "تمام‌شده",
+    "of": "{{done}} از {{total}}",
+    "dates": "تاریخ‌ها",
+    "start": "شروع",
+    "finish": "پایان",
+    "forecast": "پیش‌بینی",
+    "due": {
+      "today": "امروز",
+      "tomorrow": "فردا",
+      "late_one": "{{count}} روز دیرکرد",
+      "late_other": "{{count}} روز دیرکرد"
+    }
   }
 }
