@@ -596,7 +596,17 @@
     "collapseUnit": "Hide the units under {{name}}",
     "moreMembers": "+{{count}} more",
     "membersListTitle": "Members of {{name}}",
-    "close": "Close"
+    "close": "Close",
+    "theta": {
+      "chart": "Chart",
+      "list": "List",
+      "newUnit": "New unit",
+      "noHead": "No head",
+      "people": "People",
+      "remove": "Remove {{name}}",
+      "addPerson": "Add a person",
+      "addBelow": "Add a unit below"
+    }
   },
   "delegations": {
     "title": "Delegations",

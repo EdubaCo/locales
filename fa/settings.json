@@ -918,7 +918,17 @@
     "collapseUnit": "پنهان کردن واحدهای زیرمجموعهٔ {{name}}",
     "moreMembers": "{{count}} نفر دیگر",
     "membersListTitle": "اعضای {{name}}",
-    "close": "بستن"
+    "close": "بستن",
+    "theta": {
+      "chart": "چارت",
+      "list": "فهرست",
+      "newUnit": "واحد جدید",
+      "noHead": "بدون سرپرست",
+      "people": "افراد",
+      "remove": "حذف {{name}}",
+      "addPerson": "افزودن فرد",
+      "addBelow": "افزودن زیرواحد"
+    }
   },
   "delegations": {
     "title": "تفویض‌ها",
