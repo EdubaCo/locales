@@ -886,6 +886,49 @@
     "brief": "Tell us how the work moves",
     "draftWithAi": "Draft it with AI",
     "blankCanvas": "A blank canvas",
-    "orStartFrom": "Or start from"
+    "orStartFrom": "Or start from",
+    "savedAt": "Saved {{time}}",
+    "askAi": "Ask AI",
+    "noName": "No name",
+    "settings": "Workflow settings",
+    "menu": "More actions",
+    "check": "Check",
+    "toFix_one": "{{n}} thing to fix",
+    "toFix_other": "{{n}} things to fix",
+    "add": {
+      "task": "Task",
+      "approval": "Approval",
+      "decision": "Decision",
+      "parallel": "In parallel",
+      "join": "Join",
+      "wait": "Wait",
+      "message": "Message",
+      "subflow": "Subflow",
+      "ai": "AI step",
+      "phase": "Phase",
+      "more": "More"
+    },
+    "part": {
+      "step": "Step",
+      "files": "Files",
+      "after": "After",
+      "more": "More"
+    },
+    "views": {
+      "label": "View",
+      "canvas": "Canvas",
+      "steps": "Steps",
+      "try": "Try it"
+    },
+    "next": {
+      "then": "Then",
+      "otherwise": "Otherwise",
+      "join": "When all of them are done",
+      "end": "Finished"
+    },
+    "days_one": "{{n}} day",
+    "days_other": "{{n}} days",
+    "hours_one": "{{n}} hour",
+    "hours_other": "{{n}} hours"
   }
 }
