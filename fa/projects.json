@@ -342,6 +342,8 @@
       "tomorrow": "فردا",
       "late_one": "{{count}} روز دیرکرد",
       "late_other": "{{count}} روز دیرکرد"
-    }
+    },
+    "sendBack_one": "برگرداندن {{count}} وظیفه",
+    "sendBack_other": "برگرداندن {{count}} وظیفه"
   }
 }
