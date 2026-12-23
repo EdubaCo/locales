@@ -34,30 +34,15 @@
   },
   "plans": {
     "title": "Plan catalog",
-    "subtitle": "Manage the plans tenants can subscribe to.",
     "newPlan": "New plan",
-    "empty": "No plans yet. Create the first plan to get started.",
+    "empty": "No plans yet.",
     "error": "Could not load plans.",
     "free": "Free",
-    "table": {
-      "plan": "Plan",
-      "tier": "Tier",
-      "price": "Price",
-      "interval": "Interval",
-      "visibility": "Visibility",
-      "status": "Status",
-      "actions": "Actions"
-    },
     "tier": {
       "trial": "Trial",
       "starter": "Starter",
       "professional": "Professional",
       "enterprise": "Enterprise"
-    },
-    "interval": {
-      "monthly": "Monthly",
-      "annual": "Annual",
-      "custom": "Custom"
     },
     "visibility": {
       "public": "Public",
@@ -74,14 +59,16 @@
       "retire": "Retire"
     },
     "caps": {
-      "unlimited": "Unlimited",
-      "publishedWorkflows": "Published workflows",
-      "runsPerMonth": "Runs / month",
-      "storageGb": "Storage (GB)",
+      "unlimited": "No limit",
+      "publishedWorkflows": "Workflows",
+      "runsPerMonth": "Runs a month",
+      "storageGb": "Files",
       "seats": "Seats",
-      "databaseGb": "Database (GB)",
-      "aiAllowance": "AI allowance (US$ / month)",
-      "tierDefault": "Tier default"
+      "databaseGb": "Database",
+      "aiAllowance": "AI credit a month",
+      "tierDefault": "Tier default",
+      "byDefault": "{{value}} by default",
+      "gb": "{{value}} GB"
     },
     "retire": {
       "title": "Retire plan",
@@ -95,66 +82,75 @@
       "retired": "Plan “{{name}}” retired.",
       "error": "Something went wrong. Please try again.",
       "codeExists": "A plan with that code already exists."
-    }
+    },
+    "notFound": "This plan does not exist.",
+    "agreed": "Agreed",
+    "yes": "Yes",
+    "no": "No",
+    "per": {
+      "monthly": "a month",
+      "annual": "a year",
+      "custom": "by contract"
+    },
+    "facts": {
+      "code": "Code",
+      "plan": "Plan",
+      "price": "Price",
+      "tier": "Tier",
+      "visibility": "Visibility",
+      "status": "Status",
+      "referral": "Earns referral rewards",
+      "credit": "Payable with account credit"
+    },
+    "retiredList": "Retired:"
   },
   "planForm": {
     "createTitle": "New plan",
-    "editTitle": "Edit plan",
     "code": "Code",
-    "codeHint": "Stable identifier — lowercase letters, digits, hyphens. Immutable once created.",
+    "codeHint": "Lowercase letters, digits and hyphens. It cannot change later.",
     "codeInvalid": "Use lowercase letters, digits, hyphens or underscores.",
     "name": "Name",
     "description": "Description",
-    "optional": "Optional",
     "tier": "Tier",
-    "interval": "Interval",
     "price": "Price",
-    "priceHint": "Amount in the major currency unit (e.g. 49.00). 0 for a free / trial plan.",
     "priceInvalid": "Enter a valid, non-negative amount.",
     "currency": "Currency",
     "visibility": "Visibility",
     "status": "Status",
-    "sortOrder": "Sort order",
-    "limits": "Limits",
-    "limitsHint": "Leave a field blank for unlimited. On Starter and Professional, a blank storage or database cap uses the tier default. A blank AI allowance always uses the tier default.",
-    "aiFeatures": "AI features",
+    "sortOrder": "Order",
+    "limits": "How much",
     "aiFeaturesHint": "A workspace gets these when the plan is next assigned to it.",
     "referralEligible": "Earns referral rewards",
     "creditEligible": "Payable with account credit",
-    "cancel": "Cancel",
     "create": "Create plan",
-    "save": "Save changes"
+    "save": "Save changes",
+    "tierHint": "It cannot change later.",
+    "per": "Per",
+    "features": "What is in it",
+    "selling": "Selling",
+    "gb": "GB"
   },
   "tenants": {
-    "title": "Tenant subscriptions",
-    "subtitle": "Assign a plan and record manual payments for a tenant.",
-    "newTenant": "New tenant",
-    "selectTenant": "Tenant",
+    "title": "Workspaces",
+    "newTenant": "New workspace",
     "selectPlaceholder": "Select…",
-    "error": "Could not load tenants.",
-    "currentPlan": "Current subscription",
-    "noSubscription": "This tenant has no active subscription.",
+    "error": "Could not load the workspaces.",
+    "noSubscription": "No active subscription.",
     "plan": "Plan",
-    "snapshotPrice": "Snapshot price",
-    "period": "Period",
     "status": "Status",
-    "assign": "Assign / change plan",
-    "assignPlan": "Plan",
     "assignStatus": "Initial status",
     "assignSubmit": "Assign plan",
     "noActivePlans": "No active plans to assign. Create or activate a plan first.",
-    "changeStatus": "Change status",
     "statusSubmit": "Update status",
-    "recordPayment": "Record payment",
-    "details": "Tenant details",
+    "recordPayment": "Record a payment",
     "edit": "Edit",
     "reprovision": "Re-run provisioning",
-    "suspend": "Suspend",
+    "suspend": "Suspend…",
     "unsuspend": "Unsuspend",
     "subStatus": {
       "trial": "Trial",
       "active": "Active",
-      "past_due": "Past due",
+      "past_due": "Payment late",
       "suspended": "Suspended",
       "canceled": "Canceled"
     },
@@ -163,14 +159,13 @@
       "trial": "Trial"
     },
     "tenantStatus": {
-      "pending": "Pending",
-      "active": "Active",
+      "pending": "Not set up",
+      "active": "Working",
       "suspended": "Suspended",
       "offboarding": "Offboarding"
     },
     "connector": {
-      "title": "Database connector",
-      "byoHint": "Point this tenant at your own Postgres instance instead of the managed database.",
+      "title": "Database",
       "mode": "Mode",
       "modeValue": {
         "managed": "Managed",
@@ -187,7 +182,6 @@
       "provider": "Provider",
       "validatedAt": "Last validated",
       "never": "Never",
-      "none": "No connector configured yet.",
       "form": {
         "host": "Host",
         "port": "Port",
@@ -196,51 +190,50 @@
         "password": "Password",
         "sslmode": "SSL mode",
         "sslmodeValue": {
-          "disable": "Disable",
           "require": "Require",
           "verify-ca": "Verify CA",
           "verify-full": "Verify full"
         },
         "submit": "Save connector",
         "invalid": "Fill in host, port, database, user and password."
-      }
+      },
+      "ownTitle": "Connect their own database"
     },
     "suspendConfirm": {
-      "title": "Suspend tenant",
-      "body": "Suspend “{{name}}”? Its users will immediately lose access until it's unsuspended.",
-      "confirm": "Suspend tenant",
+      "title": "Suspend workspace",
+      "body": "Suspend “{{name}}”? Its people lose access at once, until you unsuspend it.",
+      "confirm": "Suspend workspace",
       "cancel": "Cancel"
     },
     "reprovisionConfirm": {
       "title": "Re-run provisioning",
-      "body": "Re-run managed provisioning for “{{name}}”? If any step fails partway through, its database is rolled back and dropped — this can affect a tenant that's already in use. Only do this to finish setting up a tenant that failed provisioning.",
+      "body": "Run setup again for “{{name}}”? If a step fails, its database is dropped, even when the workspace is in use. Do this only to finish a workspace whose setup failed.",
       "confirm": "Re-run provisioning",
       "cancel": "Cancel"
     },
     "toast": {
       "assigned": "Plan assigned.",
-      "statusChanged": "Subscription status updated.",
+      "statusChanged": "Subscription updated.",
       "paymentRecorded": "Payment recorded.",
       "paymentReversed": "Payment reversed.",
       "error": "Something went wrong. Please try again.",
       "notPurchasable": "That plan is not purchasable (it must be active).",
       "illegalTransition": "That status change is not allowed.",
-      "created": "Tenant “{{name}}” created.",
-      "provisionFailed": "Tenant “{{name}}” was created but provisioning failed. It won't be usable until provisioning is retried.",
-      "slugExists": "That slug is already in use.",
-      "slugReserved": "That slug is reserved.",
-      "updated": "Tenant “{{name}}” updated.",
-      "suspended": "Tenant “{{name}}” suspended.",
-      "unsuspended": "Tenant “{{name}}” unsuspended.",
-      "provisioned": "Provisioning re-run for “{{name}}”.",
-      "connectorConfigured": "Database connector updated.",
-      "connectorFailed": "Connector validation failed — see the status above for details.",
+      "created": "Workspace “{{name}}” created.",
+      "provisionFailed": "Workspace “{{name}}” was created, but its setup failed. Run the setup again before anyone uses it.",
+      "slugExists": "That address is already in use.",
+      "slugReserved": "That address is reserved.",
+      "updated": "Workspace “{{name}}” updated.",
+      "suspended": "Workspace “{{name}}” suspended.",
+      "unsuspended": "Workspace “{{name}}” unsuspended.",
+      "provisioned": "Setup of “{{name}}” ran again.",
+      "connectorConfigured": "Database connected.",
+      "connectorFailed": "Could not connect to that database. The reason is under Database.",
       "userCreated": "User {{email}} created."
     },
     "addUser": "Add user",
     "userForm": {
       "title": "Add user",
-      "sub": "Create a user in this tenant's database.",
       "name": "Display name",
       "namePlaceholder": "Full name",
       "email": "Email",
@@ -254,13 +247,11 @@
     },
     "admins": {
       "title": "Administrators",
-      "hint": "Use these when an administrator of this workspace is locked out. Each action signs them out everywhere, is recorded in the security log, and they are told by e-mail.",
+      "hint": "For an admin who is locked out. Each action signs them out everywhere, is recorded in the security log, and they are told by e-mail.",
       "empty": "This workspace has no active administrator.",
       "loadError": "Could not load the administrators.",
       "table": {
-        "name": "Administrator",
-        "mfa": "Two-step verification",
-        "actions": "Actions"
+        "mfa": "Two-step verification"
       },
       "mfaOn": "On",
       "mfaOff": "Off",
@@ -274,26 +265,46 @@
         "mfaReset": "Two-step verification reset for {{name}}. They were signed out and told by e-mail.",
         "mfaNotOn": "{{name}} no longer has two-step verification on.",
         "error": "Something went wrong. Nothing was changed."
-      }
-    }
+      },
+      "menu": "Actions for {{name}}"
+    },
+    "find": "Find a workspace",
+    "filter": "Show",
+    "filterAll": "All",
+    "empty": "No workspaces yet.",
+    "noMatch": "No workspace matches.",
+    "loadError": "Could not load this workspace.",
+    "notFound": "This workspace does not exist.",
+    "name": "Workspace",
+    "address": "Address",
+    "tier": "Tier",
+    "opened": "Opened",
+    "openRow": "Open {{name}}",
+    "openWorkspace": "Open their workspace",
+    "subscription": "Subscription",
+    "paidUntil": "Paid until",
+    "since": "since {{date}}",
+    "assignAgain": "{{name}}, assign again",
+    "ownDatabase": "Own database and storage",
+    "ownDatabaseHint": "Enterprise workspaces always can. Turn this on to let a smaller plan connect its own servers.",
+    "limits": "Limits",
+    "stopping": "Stopping"
   },
   "tenantForm": {
-    "createTitle": "New tenant",
-    "editTitle": "Edit tenant",
+    "createTitle": "New workspace",
+    "editTitle": "Edit workspace",
     "slug": "Slug",
-    "slugHint": "Subdomain identifier — lowercase letters, digits, hyphens.",
+    "slugHint": "The first part of the workspace's web address. Lowercase letters, digits and hyphens.",
     "slugInvalid": "Use lowercase letters, digits or hyphens; don't start or end with a hyphen.",
     "name": "Name",
     "tier": "Tier",
     "cancel": "Cancel",
-    "create": "Create tenant",
-    "save": "Save changes",
-    "byoAllowed": "Allow own database and storage (BYO)",
-    "byoAllowedHint": "Enterprise tenants always can. Turn this on to let a tenant on a smaller plan connect its own servers."
+    "create": "Create workspace",
+    "save": "Save changes"
   },
   "payments": {
     "title": "Payments",
-    "empty": "No payments recorded for this tenant.",
+    "empty": "No payments recorded for this workspace.",
     "table": {
       "date": "Date",
       "amount": "Amount",
@@ -308,8 +319,7 @@
     "reverse": "Reverse"
   },
   "paymentForm": {
-    "title": "Record manual payment",
-    "subtitle": "Records an offline payment and emits a payment.recorded event.",
+    "title": "Record a payment",
     "amount": "Amount",
     "amountInvalid": "Enter an amount greater than zero.",
     "currency": "Currency",
