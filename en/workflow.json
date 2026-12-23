@@ -224,6 +224,13 @@
       "deprecated": {
         "badge": "Deprecated",
         "setting": "Deprecated setting",
+        "convertFile": "Replace with a file field",
+        "hints": {
+          "requireFile": "Add a required file field to this step's form, then turn this off.",
+          "requireFile_decisions": "This applies to some decisions only, but a required file field asks for the file on every decision. If that suits this step, add the field to its form. Either way, turn this off before you publish.",
+          "requireFile_fields": "First use Convert to form on this step's own fields. Then add a required file field to that form and turn this off.",
+          "slaAt": "Use Time allowed (hours) or the task's due date instead, then clear this date."
+        },
         "hint": "This step type is retired. Replace it with {{replacement}} before you publish.",
         "hint_noReplacement": "This step type is retired. Remove the step before you publish.",
         "convert": "Convert"
