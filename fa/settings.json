@@ -1591,6 +1591,41 @@
       "passkeys": "کلیدهای عبور او هم حذف شوند",
       "cancel": "انصراف",
       "confirm": "بازنشانی مرحلهٔ دوم"
+    },
+    "theta": {
+      "seats": "{{used}} از {{cap}} جایگاه",
+      "fromFile": "افزودن از فایل",
+      "invite": "دعوت",
+      "find": "جست‌وجوی افراد",
+      "people": "افراد",
+      "invited": "دعوت‌شده",
+      "machines": "کاربران ماشینی",
+      "off": "غیرفعال",
+      "person": "شخص",
+      "unit": "واحد",
+      "status": {
+        "active": "فعال",
+        "invited": "دعوت‌شده",
+        "suspended": "غیرفعال",
+        "retired": "بازنشسته"
+      },
+      "sendAgain": "ارسال دوباره",
+      "open": "باز کردن {{name}}",
+      "listSeparator": "، ",
+      "since": "عضو از",
+      "place": "جایگاه سازمانی",
+      "reportsTo": "مدیر",
+      "groups": "گروه‌ها",
+      "access": "دسترسی",
+      "signIn": "ورود",
+      "password": "گذرواژه",
+      "authenticator": "برنامهٔ احراز هویت",
+      "passkeys_one": "{{count}} کلید عبور",
+      "passkeys_other": "{{count}} کلید عبور",
+      "leaving": "خروج",
+      "account": "حساب",
+      "eraseData": "پاک کردن داده‌های شخصی",
+      "erase": "پاک کردن…"
     }
   },
   "secrets": {

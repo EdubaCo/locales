@@ -413,6 +413,41 @@
       "passkeys": "Also remove their passkeys",
       "cancel": "Cancel",
       "confirm": "Reset 2FA"
+    },
+    "theta": {
+      "seats": "{{used}} of {{cap}} seats",
+      "fromFile": "Add from a file",
+      "invite": "Invite",
+      "find": "Find a person",
+      "people": "People",
+      "invited": "Invited",
+      "machines": "Machines",
+      "off": "Switched off",
+      "person": "Person",
+      "unit": "Unit",
+      "status": {
+        "active": "Active",
+        "invited": "Invited",
+        "suspended": "Switched off",
+        "retired": "Retired"
+      },
+      "sendAgain": "Send again",
+      "open": "Open {{name}}",
+      "listSeparator": ", ",
+      "since": "Here since",
+      "place": "Place",
+      "reportsTo": "Reports to",
+      "groups": "Groups",
+      "access": "Access",
+      "signIn": "Sign-in",
+      "password": "Password",
+      "authenticator": "authenticator",
+      "passkeys_one": "{{count}} passkey",
+      "passkeys_other": "{{count}} passkeys",
+      "leaving": "Leaving",
+      "account": "Account",
+      "eraseData": "Erase personal data",
+      "erase": "Erase..."
     }
   },
   "groups": {
