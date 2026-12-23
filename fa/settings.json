@@ -1294,6 +1294,17 @@
         "published": "«{{packId}}» به‌صورت پیش‌نویس منتشر شد.",
         "submitted": "«{{packId}}» ارسال شد."
       }
+    },
+    "theta": {
+      "title": "بسته‌ها",
+      "browse": "مرور",
+      "search": "جست‌وجوی بسته",
+      "noMatch": "بسته‌ای پیدا نشد.",
+      "importFile": "درون‌ریزی فایل",
+      "notCertified": "بدون گواهی",
+      "who": "این کارها اینجا با کیست؟",
+      "official": "رسمی · {{publisher}}",
+      "community": "انجمنی · {{publisher}}"
     }
   },
   "members": {

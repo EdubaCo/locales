@@ -912,6 +912,17 @@
         "published": "“{{packId}}” published as a draft.",
         "submitted": "“{{packId}}” submitted."
       }
+    },
+    "theta": {
+      "title": "Packs",
+      "browse": "Browse",
+      "search": "Find a pack",
+      "noMatch": "No pack matches.",
+      "importFile": "Import a file",
+      "notCertified": "Not certified",
+      "who": "Who does these jobs here?",
+      "official": "Official · {{publisher}}",
+      "community": "Community · {{publisher}}"
     }
   },
   "fieldHints": {
