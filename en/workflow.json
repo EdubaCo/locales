@@ -929,6 +929,23 @@
     "days_one": "{{n}} day",
     "days_other": "{{n}} days",
     "hours_one": "{{n}} hour",
-    "hours_other": "{{n}} hours"
+    "hours_other": "{{n}} hours",
+    "thinking": "Working on it",
+    "change": {
+      "added": "Added",
+      "removed": "Removed",
+      "changed": "Changed"
+    },
+    "ask": {
+      "label": "What to ask for",
+      "change": "Change it",
+      "new": "Draw it anew"
+    },
+    "publish": {
+      "title": "Publish version {{number}}",
+      "running_one": "{{n}} already running stays on version {{number}}",
+      "running_other": "{{n}} already running stay on version {{number}}",
+      "show": "Show"
+    }
   }
 }

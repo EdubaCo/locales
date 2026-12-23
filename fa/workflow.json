@@ -929,6 +929,23 @@
     "days_one": "{{n}} روز",
     "days_other": "{{n}} روز",
     "hours_one": "{{n}} ساعت",
-    "hours_other": "{{n}} ساعت"
+    "hours_other": "{{n}} ساعت",
+    "thinking": "در حال انجام",
+    "change": {
+      "added": "اضافه شد",
+      "removed": "حذف شد",
+      "changed": "تغییر کرد"
+    },
+    "ask": {
+      "label": "نوع درخواست",
+      "change": "تغییر همین",
+      "new": "رسم از نو"
+    },
+    "publish": {
+      "title": "انتشار نسخهٔ {{number}}",
+      "running_one": "{{n}} مورد در جریان روی نسخهٔ {{number}} می‌ماند",
+      "running_other": "{{n}} مورد در جریان روی نسخهٔ {{number}} می‌ماند",
+      "show": "نمایش"
+    }
   }
 }
