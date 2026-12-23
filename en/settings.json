@@ -675,6 +675,21 @@
       "created": "Delegation created.",
       "revoked": "Delegation revoked.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "status": {
+        "active": "Now",
+        "scheduled": "Coming",
+        "expired": "Finished",
+        "revoked": "Stopped"
+      },
+      "filter": {
+        "all": "All",
+        "now": "Now",
+        "coming": "Coming",
+        "past": "Past"
+      },
+      "stop": "Stop"
     }
   },
   "roles": {
@@ -1014,6 +1029,12 @@
       "enforceHint": "Disable password sign-in except for admin break-glass.",
       "allowAdminFallback": "Allow admin password fallback",
       "allowAdminFallbackHint": "Admins can still sign in with a password if SSO is down."
+    },
+    "theta": {
+      "mustContain": "Must contain",
+      "capital": "Capital letter",
+      "number": "Number",
+      "symbol": "Symbol"
     }
   },
   "eventLog": {
