@@ -316,6 +316,7 @@
         "rows": "Back to rows",
         "tooComplex": "This condition is more than rows can show, so it stays as written. You can still edit the text.",
         "unknownField": "{{name}} (unknown field)",
+        "rowCount": "{{field}} (number of rows)",
         "empty": "No conditions yet.",
         "joinAll": "and",
         "joinAny": "or",
@@ -340,7 +341,8 @@
           "conditionNotBoolean": "This condition is never true or false. Compare with a single =, and each field with a value of its type.",
           "conditionUnknownName": "No step is known to set <v>{{name}}</v>. Check the spelling.",
           "conditionNotUpstream": "<v>{{name}}</v> comes from step “<v>{{step}}</v>”, which does not run before this gate.",
-          "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>."
+          "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>.",
+          "conditionRowsCount": "<v>{{name}}</v> is a list of rows. Compare how many it has: <v>count({{name}})</v>."
       },
       "mappings": "Mappings (FEEL)",
       "mappingDirection": "Direction",
@@ -653,6 +655,7 @@
         "conditionUnknownName": "The condition reads '{{name}}', which no step is known to set.",
         "conditionNotUpstream": "The condition reads '{{name}}' from step '{{step}}', which does not run before this gate.",
         "conditionValueNotAllowed": "'{{name}}' is compared with '{{value}}', but it can only be: {{values}}.",
+        "conditionRowsCount": "'{{name}}' is a list of rows. A condition can only read how many it has: count({{name}}).",
         "gatewayNoDefault": "Gateway '{{gateway}}' has no default path: if no condition matches, the run stops. Make one path the default.",
         "stepNameUnusable": "Step '{{step}}' has the reference name '{{id}}', which a condition cannot read. Rename it in the step's properties.",
         "requiredPortUnwired": "Step '{{node}}' ({{block}}) has a required input port ({{ports}}) with no incoming connection.",
