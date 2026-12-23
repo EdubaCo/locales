@@ -408,6 +408,8 @@
       "due": "سررسید: {{date}}",
       "yes": "بله",
       "no": "خیر",
+      "rows_one": "{{count}} ردیف",
+      "rows_other": "{{count}} ردیف",
       "status": {
         "open": "در انتظار",
         "sent_back": "برگشت داده شد",

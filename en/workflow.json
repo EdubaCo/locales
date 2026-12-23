@@ -223,9 +223,21 @@
       "openSubflowRevision": "Open the subflow (revision {{revision}})",
       "deprecated": {
         "badge": "Deprecated",
+        "setting": "Deprecated setting",
+        "convertFile": "Replace with a file field",
+        "hints": {
+          "eduba": {
+            "approve": "Delete this step; it does nothing."
+          },
+          "fields": "Text, number and yes/no answers are collected by a form now. Use Convert to form, or remove these entries and link a form, before you publish.",
+          "requireFile": "Add a required file field to this step's form, then turn this off.",
+          "requireFile_decisions": "This applies to some decisions only, but a required file field asks for the file on every decision. If that suits this step, add the field to its form. Either way, turn this off before you publish.",
+          "requireFile_fields": "First use Convert to form on this step's own fields. Then add a required file field to that form and turn this off.",
+          "slaAt": "Use Time allowed (hours) or the task's due date instead, then clear this date."
+        },
         "hint": "This step type is retired. Replace it with {{replacement}} before you publish.",
         "hint_noReplacement": "This step type is retired. Remove the step before you publish.",
-        "convert": "Convert"
+        "convert": "Convert to {{replacement}}"
       },
       "empty": "Select an element to edit its properties.",
       "name": "Name",
@@ -304,6 +316,7 @@
         "rows": "Back to rows",
         "tooComplex": "This condition is more than rows can show, so it stays as written. You can still edit the text.",
         "unknownField": "{{name}} (unknown field)",
+        "rowCount": "{{field}} (number of rows)",
         "empty": "No conditions yet.",
         "joinAll": "and",
         "joinAny": "or",
@@ -328,7 +341,8 @@
           "conditionNotBoolean": "This condition is never true or false. Compare with a single =, and each field with a value of its type.",
           "conditionUnknownName": "No step is known to set <v>{{name}}</v>. Check the spelling.",
           "conditionNotUpstream": "<v>{{name}}</v> comes from step “<v>{{step}}</v>”, which does not run before this gate.",
-          "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>."
+          "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>.",
+          "conditionRowsCount": "<v>{{name}}</v> is a list of rows. Compare how many it has: <v>count({{name}})</v>."
       },
       "mappings": "Mappings (FEEL)",
       "mappingDirection": "Direction",
@@ -497,7 +511,7 @@
         "documentRefs": "Documents",
         "emptyRoundPolicy": "If a round has nothing to review",
         "entityRef": "Record",
-        "escalation": "Escalation",
+        "escalation": "If late, move to",
         "file": "File",
         "gate": "Approval step",
         "inquiryNo": "Inquiry number",
@@ -538,7 +552,7 @@
         "supervisorRole": "Supervisor's role",
         "checkerRole": "Checker's role",
         "approverRole": "Approver's role",
-        "notResolverOf": "Reviewer must not have done (step ids)",
+        "notResolverOf": "The reviewer must not be the person who did",
         "description": "Description for the person doing this step",
         "titleInput": "Title from input",
         "descriptionInput": "Description from input",
@@ -553,6 +567,17 @@
       "translationsFailed": "Translations weren't saved. Try again.",
       "outcomeNames": "Decision outcomes",
       "fieldNames": "Decision form fields",
+      "escalation": {
+        "hint": "Each time the time allowed runs out, the step moves to the next person here. Everyone gets the same time, and the last person keeps the step.",
+        "person": "Person {{number}}",
+        "add": "Add a person",
+        "remove": "Remove {{person}}"
+      },
+      "stepRefs": {
+        "unknown": "Unknown step {{id}}",
+        "remove": "Remove",
+        "none": "No earlier steps to choose from"
+      },
       "outcomeStyle": {
         "empty": "Add the outcomes first.",
         "toneLabel": "Colour of {{outcome}}",
@@ -630,6 +655,7 @@
         "conditionUnknownName": "The condition reads '{{name}}', which no step is known to set.",
         "conditionNotUpstream": "The condition reads '{{name}}' from step '{{step}}', which does not run before this gate.",
         "conditionValueNotAllowed": "'{{name}}' is compared with '{{value}}', but it can only be: {{values}}.",
+        "conditionRowsCount": "'{{name}}' is a list of rows. A condition can only read how many it has: count({{name}}).",
         "gatewayNoDefault": "Gateway '{{gateway}}' has no default path: if no condition matches, the run stops. Make one path the default.",
         "stepNameUnusable": "Step '{{step}}' has the reference name '{{id}}', which a condition cannot read. Rename it in the step's properties.",
         "requiredPortUnwired": "Step '{{node}}' ({{block}}) has a required input port ({{ports}}) with no incoming connection.",
@@ -685,6 +711,7 @@
         "blockVersionIncompatible": "Block '{{block}}' is pinned to version {{version}}, which is outside the installed compatibility range (installed: {{installed}}).",
         "blockDeprecated": "Step '{{step}}' uses {{block}}, which is retired. Replace it with {{replacedBy}} before you publish.",
         "blockDeprecated_noReplacement": "Step '{{step}}' uses {{block}}, which is retired. Remove the step before you publish.",
+        "configKeyDeprecated": "Step '{{step}}' uses the setting '{{key}}', which is retired. Clear it before you publish.",
         "blockConfigRejected": "Step '{{step}}' ({{block}}) has settings its block cannot run with: {{error}}",
         "policyCapabilityUnsatisfiable": "No current role in your organization can grant the capability '{{capability}}' this block needs.",
         "diagramParseFailed": "The BPMN diagram could not be parsed: {{error}}",
@@ -702,6 +729,7 @@
         "aiNoDraft": "No draft could be made. Try rephrasing your request.",
         "reviewMakerNotHumanStep": "Review '{{node}}' says its reviewer must not be whoever did '{{maker}}', but '{{maker}}' is not another human step in this workflow.",
         "paletteEscalationLadderIgnored": "Step '{{node}}' has an escalation ladder, which only runs when the step is inside a subflow or on a service task. Here a missed deadline only reminds the step's own assignee again.",
+        "escalationWithoutDeadline": "Step '{{node}}' moves to someone else when it is late, but it has no time allowed. Set Time allowed (hours), or remove the people it moves to.",
         "subflowLinkedTaskStart": "Step '{{node}}' starts a linked task, which a subflow cannot do. Put it in the workflow that uses the subflow.",
         "subflowCallsItself": "Step '{{node}}' uses this same subflow. A subflow cannot call itself.",
         "subflowCallsItselfThrough": "Step '{{node}}' uses '{{subflow}}', which leads back to this subflow. A subflow cannot call itself, even through another one.",

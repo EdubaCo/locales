@@ -408,6 +408,8 @@
       "due": "Due {{date}}",
       "yes": "Yes",
       "no": "No",
+      "rows_one": "{{count}} row",
+      "rows_other": "{{count}} rows",
       "status": {
         "open": "Waiting",
         "sent_back": "Sent back",
