@@ -78,5 +78,8 @@
     "unpublished": "Moved \"{{title}}\" to draft.",
     "deleted": "Deleted \"{{title}}\".",
     "error": "Something went wrong. Please try again."
+  },
+  "theta": {
+    "filter": "Show"
   }
 }
