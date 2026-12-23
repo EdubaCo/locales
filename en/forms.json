@@ -110,6 +110,7 @@
       "keyDuplicate": "The key “{{key}}” is used by more than one field.",
       "componentIdDuplicate": "Two fields share the same internal id.",
       "attachmentInvalid": "The file settings of “{{key}}” cannot be met (check the counts and the accepted types).",
+      "appearanceInvalid": "The unit of “{{key}}” must be plain text of at most 12 characters.",
       "conditionSyntax": "The hide condition is not a valid expression.",
       "conditionTooCostly": "The hide condition takes too long to run. Use smaller ranges or fewer loops.",
       "conditionUnknownName": "The hide condition reads “{{name}}”, which is not a field of this form.",
@@ -191,6 +192,14 @@
     "maxLength": "Maximum length",
     "rangeError": "Maximum must be at least the minimum.",
     "lengthError": "Maximum length must be at least the minimum length.",
+    "unit": {
+      "label": "Unit",
+      "hint": "Shown next to the number, for example kg or Rial"
+    },
+    "unitIn": {
+      "en": "Unit in English",
+      "fa": "Unit in Persian"
+    },
     "decimalDigits": "Decimal digits",
     "step": "Step",
     "format": "Format",
