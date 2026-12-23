@@ -28,7 +28,8 @@
     "accessRequestsPendingCount_other": "{{count}} pending requests",
     "notifications": "Notifications",
     "planEnd": "Plan end",
-    "feedbackSettings": "Feedback"
+    "feedbackSettings": "Feedback",
+    "blockUsage": "Block usage"
   },
   "plans": {
     "title": "Plan catalog",
@@ -1253,5 +1254,30 @@
     "revokeError": "The token was not revoked. Try again.",
     "cancel": "Cancel",
     "loadError": "The tokens could not be loaded."
+  },
+  "blockUsage": {
+    "title": "Block usage",
+    "loadError": "The block usage report couldn't be loaded.",
+    "loading": "Loading",
+    "empty": "No blocks to show.",
+    "deprecatedOnly": "Deprecated only",
+    "incomplete": "This report is incomplete because some tenants couldn't be read. Don't remove any block until it is complete.",
+    "releaseNote": "Before removing a block, also check that a numbered release has shipped since it was deprecated.",
+    "inPack": "Declared by a pack",
+    "col": {
+      "name": "Block",
+      "version": "Version",
+      "state": "State",
+      "tenants": "Tenants",
+      "workflows": "Workflows",
+      "subflows": "Subflows",
+      "runs": "Unfinished runs"
+    },
+    "state": {
+      "active": "Active",
+      "deprecated": "Deprecated",
+      "safe": "Safe to remove",
+      "unregistered": "Not registered"
+    }
   }
 }
