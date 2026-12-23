@@ -320,25 +320,17 @@
     "submit": "Record payment"
   },
   "wallet": {
-    "title": "Account credit wallets",
-    "subtitle": "View a tenant's credit balance and grant or deduct credit with a reason.",
-    "selectTenant": "Tenant",
-    "selectPlaceholder": "Select…",
-    "tenantsError": "Could not load tenants.",
-    "balance": "Wallet balance",
+    "title": "Wallets",
+    "tenantsError": "Could not load workspaces.",
     "balanceError": "Could not load the wallet balance.",
-    "spendable": "Spendable",
-    "pending": "Pending",
-    "adjust": "Adjust credit",
-    "history": "Ledger history",
-    "historyEmpty": "No ledger entries for this tenant yet.",
+    "spendable": "To spend",
+    "pending": "Waiting",
+    "adjust": "Change balance",
     "table": {
-      "date": "Date",
-      "type": "Type",
-      "source": "Source",
-      "amount": "Amount",
+      "date": "When",
+      "reason": "What",
       "status": "Status",
-      "reason": "Reason"
+      "amount": "Amount"
     },
     "kind": {
       "grant": "Grant",
@@ -360,11 +352,14 @@
     "toast": {
       "adjusted": "Credit adjusted.",
       "error": "Something went wrong. Please try again."
-    }
+    },
+    "search": "Find a workspace",
+    "workspaces": "Workspaces",
+    "noWorkspaces": "No workspaces yet.",
+    "ledgerError": "Could not load the history."
   },
   "adjustForm": {
-    "title": "Adjust account credit",
-    "subtitle": "Grant or deduct credit. Every adjustment requires a reason and is audited.",
+    "title": "Change balance",
     "direction": "Direction",
     "grant": "Grant",
     "deduct": "Deduct",
@@ -376,11 +371,10 @@
       "goodwill": "Goodwill"
     },
     "reason": "Reason",
-    "required": "Required",
-    "reasonPlaceholder": "Why is this adjustment being made?",
     "reasonRequired": "A reason is required for every adjustment.",
     "cancel": "Cancel",
-    "submit": "Post adjustment"
+    "submit": "Post adjustment",
+    "close": "Close"
   },
   "affiliates": {
     "title": "Affiliates",
@@ -786,26 +780,23 @@
   },
   "invoices": {
     "title": "Invoices",
-    "subtitle": "Record and track manual invoices for tenants or the platform.",
     "newInvoice": "New invoice",
-    "filterByTenant": "Filter by tenant",
-    "allTenants": "All tenants",
     "platformWide": "Platform-wide",
     "empty": "No invoices recorded yet.",
     "error": "Could not load invoices.",
     "table": {
-      "id": "ID",
-      "tenant": "Tenant",
+      "id": "Number",
+      "tenant": "Workspace",
       "amount": "Amount",
-      "dueDate": "Due date",
+      "dueDate": "Due",
       "status": "Status",
-      "notes": "Notes",
-      "actions": "Actions"
+      "notes": "For"
     },
     "status": {
       "paid": "Paid",
-      "overdue": "Overdue",
-      "unpaid": "Unpaid"
+      "unpaid": "Not paid",
+      "overdue_one": "{{count}} day late",
+      "overdue_other": "{{count}} days late"
     },
     "actions": {
       "edit": "Edit"
@@ -819,25 +810,36 @@
       "net": "Net {{amount}}",
       "credit": "Wallet credit {{amount}}",
       "vat": "VAT ({{percent}}%) {{amount}}"
-    }
+    },
+    "filter": {
+      "all": "All",
+      "overdue": "Late",
+      "unpaid": "Not paid",
+      "paid": "Paid"
+    },
+    "search": "Find an invoice",
+    "noMatch": "No matching invoices.",
+    "unpaidTotal": "Not paid yet"
   },
   "invoiceForm": {
     "createTitle": "New invoice",
     "editTitle": "Edit invoice",
-    "tenant": "Tenant",
+    "tenant": "Workspace",
     "amount": "Amount",
     "amountInvalid": "Enter an amount greater than zero.",
     "currency": "Currency",
     "markPaid": "Mark as paid",
-    "dueDate": "Due date",
-    "optional": "Optional",
-    "notes": "Notes",
+    "dueDate": "Due",
+    "notes": "For",
     "cancel": "Cancel",
     "create": "Record invoice",
     "save": "Save changes",
     "credit": "Covered by wallet credit",
     "creditInvalid": "Enter an amount between zero and the invoice amount.",
-    "vatHint": "VAT is added on the rest, at the rate set on the Payments page. This does not take credit out of the wallet."
+    "creditTip": "VAT is charged on the rest. This does not take credit out of the wallet.",
+    "vat": "VAT, {{percent}}%",
+    "toPay": "To pay",
+    "close": "Close"
   },
   "ai": {
     "title": "AI and credit",
@@ -909,75 +911,78 @@
   },
   "onlinePayments": {
     "title": "Payments",
-    "sub": "The exchange rate online payments use, and what is added on top.",
     "loading": "Loading payments",
     "loadError": "Could not load the payment settings. Refresh the page to try again.",
     "rate": {
-      "title": "US dollar rate",
-      "sub": "Measured every minute from the USDT market on Nobitex.",
       "state": {
         "live": "Live",
         "last_live": "Last live rate",
         "paused": "Paused"
       },
-      "market": "Market rate per dollar",
-      "withMarkup": "With the markup",
-      "toman": "{{value}} Toman",
       "measuredAt": "Last measured with active trading: {{time}}",
       "noRate": "No rate has been measured yet. Rates are collected while FX_RATE_ENABLED is on in the worker.",
       "stale": "No rate with active trading since {{time}}. No online price is offered until trading is measured again.",
-      "held": "A rate of {{value}} Toman was measured at {{time}}, far from the last rate. It is not used until you accept it.",
+      "held": "A new rate of {{value}} Toman is held back, measured {{time}}.",
       "accept": "Use this rate",
-      "acceptError": "That rate is no longer waiting. Check the current rate and try again."
+      "acceptError": "That rate is no longer waiting. Check the current rate and try again.",
+      "soldAt": "1 US dollar, sold at",
+      "marketLine": "Toman. Market {{market}} plus {{markup}}%"
     },
     "settings": {
-      "title": "Settings",
-      "sub": "Changes apply to new prices. Payments already made keep the rate they used.",
-      "save": "Save",
+      "save": "Save changes",
       "saved": "Saved.",
       "saveError": "Could not save. Try again.",
       "invalid": "Fill in every field with a number inside its range.",
       "markupBps": {
-        "label": "Markup on the rate (%)",
-        "hint": "Added to the market rate. 0 to 50."
+        "label": "Added to the market rate"
       },
       "vatBps": {
-        "label": "VAT (%)",
-        "hint": "Added on top of the price, as its own line. 0 to 50."
+        "label": "VAT"
       },
       "quoteTtlMinutes": {
-        "label": "Price lock (minutes)",
-        "hint": "How long a buyer has to pay at the price they were shown."
+        "label": "Hold a price for"
       },
       "maxRateAgeHours": {
-        "label": "Oldest usable rate (hours)",
-        "hint": "When the market is quiet the last live rate is used, up to this age."
+        "label": "Oldest usable rate",
+        "tip": "When the market is quiet, the last live rate is used up to this age."
       },
       "liveMaxSpreadBps": {
-        "label": "Largest spread for a live rate (%)",
-        "hint": "A wider gap between buyers and sellers counts as a quiet market."
+        "label": "Largest spread for a live rate",
+        "tip": "A wider gap between buyers and sellers counts as a quiet market."
       },
       "liveMinVolumeUsdt": {
-        "label": "Least trading for a live rate (USDT)",
-        "hint": "Less than this traded in the last 30 minutes counts as a quiet market."
+        "label": "Least trading for a live rate",
+        "tip": "Less than this in the last 30 minutes counts as a quiet market."
       },
       "topUpFeeBps": {
-        "label": "Fee on AI credit top-ups (%)",
-        "hint": "Kept from the amount paid. It is not returned when the credit is refunded."
+        "label": "Top-up fee",
+        "tip": "Kept from the amount paid. It is not returned when the credit is refunded."
       },
       "minTopUpUsdCents": {
-        "label": "Smallest AI credit top-up (US$)",
-        "hint": "The smallest purchase, worth this much at the selling rate, rounded up to the next 100,000 Toman."
+        "label": "Smallest top-up",
+        "tip": "Worth this much at the selling rate, rounded up to the next 100,000 Toman."
+      },
+      "group": {
+        "price": "Price",
+        "market": "Market rate",
+        "topUp": "AI credit top-up"
+      },
+      "unit": {
+        "percent": "%",
+        "minutes": "minutes",
+        "hours": "hours",
+        "usdt": "USDT",
+        "usd": "US$"
       }
     },
     "history": {
-      "title": "Rate over the last 14 days",
-      "sub": "Toman per dollar, from hours with active trading.",
+      "title": "Rate by day",
       "empty": "No rates with active trading yet.",
       "day": "Day",
       "low": "Lowest",
       "high": "Highest",
-      "last": "Last"
+      "last": "Last",
+      "chart": "Market rate over the last 14 days, from {{low}} to {{high}} Toman"
     }
   },
   "dependencies": {
@@ -1095,29 +1100,24 @@
   },
   "planEnd": {
     "title": "Plan end",
-    "sub": "A daily job can end plans whose period is over. Each of those workspaces becomes read-only for 30 days, and paying restores it at once.",
     "job": {
-      "title": "Daily job",
       "label": "End plans automatically",
-      "help": "Off until you turn it on. The job reads this switch every time it runs, once a day.",
-      "on": "On",
-      "off": "Off",
+      "tip": "Once a day, workspaces whose period is over become read-only for 30 days. Paying restores them at once.",
       "saveError": "Your change was not saved. Try again."
     },
     "review": {
-      "title": "Check these first",
-      "sub": "Workspaces without a subscription, and subscriptions whose end date is missing or past. A subscription without an end date never ends by itself.",
       "empty": "Every active workspace has a subscription that ends in the future.",
       "workspace": "Workspace",
       "problem": "Problem",
-      "periodEnd": "Period ends",
+      "periodEnd": "Ended",
       "noDate": "No date",
       "loadError": "The list could not be loaded. Try again.",
       "kind": {
         "no_subscription": "No subscription",
         "no_end_date": "No end date",
         "past_end_date": "Period is over"
-      }
+      },
+      "daysSince": "Days since"
     }
   },
   "feedbackDetail": {
