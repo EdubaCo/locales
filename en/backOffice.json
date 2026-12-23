@@ -384,22 +384,14 @@
   },
   "affiliates": {
     "title": "Affiliates",
-    "subtitle": "Manage affiliates, their codes and commission rules, statements, attributions and fraud holds.",
     "tabs": {
       "affiliates": "Affiliates",
       "attributions": "Attributions",
       "fraud": "Fraud review"
     },
-    "listTitle": "Affiliates",
     "new": "New affiliate",
     "empty": "No affiliates yet. Create the first affiliate to get started.",
     "error": "Could not load affiliates.",
-    "table": {
-      "name": "Name",
-      "email": "Contact email",
-      "status": "Status",
-      "actions": "Actions"
-    },
     "status": {
       "active": "Active",
       "paused": "Paused",
@@ -416,7 +408,6 @@
     "form": {
       "createTitle": "New affiliate",
       "editTitle": "Edit affiliate",
-      "subtitle": "A marketer profile. Payout coordinates are a v1 placeholder (no rails).",
       "name": "Name",
       "nameRequired": "A name is required.",
       "email": "Contact email",
@@ -424,19 +415,25 @@
       "status": "Status",
       "cancel": "Cancel",
       "save": "Save"
-    }
+    },
+    "toPay": "{{amount}} to pay"
   },
   "statement": {
-    "title": "Statement",
-    "owed": "Owed",
-    "pending": "Pending",
-    "paid": "Paid",
-    "reversed": "Reversed"
+    "owed": "To pay",
+    "pending": "Waiting",
+    "paid": "Paid so far",
+    "held": "Held",
+    "reversed": "Reversed",
+    "workspaces": "Workspaces they brought",
+    "earned": "Earned",
+    "heldNotice_one": "{{n}} commission is held for review: {{amount}}.",
+    "heldNotice_other": "{{n}} commissions are held for review: {{amount}}.",
+    "look": "Look",
+    "showAll": "Show all"
   },
   "codes": {
-    "title": "Referral codes",
+    "title": "Codes and rates",
     "issue": "Issue code",
-    "empty": "No codes issued yet.",
     "status": {
       "active": "Active",
       "disabled": "Disabled"
@@ -446,13 +443,9 @@
     }
   },
   "rules": {
-    "cardTitle": "Commission rules",
     "add": "Add rule",
-    "empty": "No commission rules yet.",
-    "default": "Default",
     "override": "Override",
     "title": "New commission rule",
-    "subtitle": "How this affiliate earns on a referred tenant's qualifying payments.",
     "type": "Type",
     "types": {
       "oneTime": "One-time",
@@ -478,6 +471,14 @@
     "toast": {
       "created": "Commission rule created.",
       "error": "Could not create the rule."
+    },
+    "summary": {
+      "oneTime": "{{value}} once",
+      "recurring_one": "{{rate}} for {{n}} payment",
+      "recurring_other": "{{rate}} for {{n}} payments",
+      "lifetime": "{{rate}} for life",
+      "stepwise": "Stepwise",
+      "stepwiseUpTo": "Up to {{rate}}"
     }
   },
   "ledger": {
@@ -505,11 +506,11 @@
   "attributions": {
     "title": "Attributions",
     "subtitle": "First-touch referral attributions, newest first.",
-    "empty": "No attributions yet.",
+    "empty": "No sign-ups yet.",
     "table": {
-      "tenant": "Referred tenant",
+      "tenant": "Workspace",
       "referrer": "Referrer",
-      "date": "Attributed"
+      "date": "Joined"
     },
     "referrerType": {
       "affiliate": "Affiliate",
@@ -518,7 +519,6 @@
   },
   "fraud": {
     "title": "Fraud review",
-    "subtitle": "Commission entries held for review — release after checking.",
     "empty": "Nothing held for review.",
     "table": {
       "date": "Held",
@@ -528,7 +528,6 @@
     },
     "release": "Release",
     "holdTitle": "Hold for review",
-    "holdSubtitle": "Freeze this pending commission for fraud review. A reason is required and audited.",
     "reason": "Reason",
     "reasonPlaceholder": "Why is this being held?",
     "reasonRequired": "A reason is required.",
@@ -540,17 +539,16 @@
   },
   "program": {
     "title": "Referral program",
-    "subtitle": "Configure the customer reward model, default commission rule, controls and step schedules.",
     "save": "Save",
     "toast": {
       "saved": "Program configuration saved.",
       "error": "Something went wrong. Please try again."
     },
     "rewardModel": {
-      "title": "Customer reward model",
-      "sub": "How an existing tenant is rewarded for a successful referral.",
-      "flatCredit": "Flat credit",
-      "tieredDiscount": "Tiered discount"
+      "title": "What the workspace gets",
+      "flatCredit": "Same each time",
+      "tieredDiscount": "More for more",
+      "kind": "Kind"
     },
     "flatCredit": {
       "amount": "Credit amount"
@@ -562,36 +560,32 @@
       "window": "Validity window",
       "windowNone": "No window",
       "windowRolling": "Rolling duration",
-      "windowCampaign": "Campaign end date"
+      "windowCampaign": "Campaign end date",
+      "atLeast": "{{n}} or more"
     },
     "defaultRule": {
       "title": "Default commission rule",
-      "sub": "Applied to a new affiliate that has no rule of its own.",
       "type": "Type",
       "none": "None"
     },
     "controls": {
-      "title": "Controls",
-      "holdWindow": "Hold window (days)",
+      "title": "When it counts",
+      "holdWindow": "New workspace must stay paid for",
       "velocityWindow": "Velocity window (hours)",
       "velocityAffiliate": "Max affiliate rewards / window",
-      "velocityTenant": "Max tenant rewards / window"
+      "velocityTenant": "Max tenant rewards / window",
+      "days": "days"
     },
     "eligiblePlans": {
-      "title": "Referral-eligible plans",
-      "sub": "Only payments on these plans trigger a reward.",
+      "title": "Who can take part",
       "empty": "No plans yet.",
-      "eligible": "Eligible",
       "toast": "Plan updated."
     },
     "steps": {
       "title": "Step schedules",
-      "sub": "Shared N → value tiers used by stepwise commission and tiered discount.",
       "name": "Name",
       "cap": "Cap (%)",
       "tiers": "Tiers",
-      "tiersLabel": "tiers",
-      "capLabel": "Cap {{pct}}%",
       "minReferrals": "Min referrals",
       "percent": "Percent (%)",
       "addTier": "Add tier",
