@@ -249,6 +249,7 @@
       "document": "Task documents",
       "project": "Projects",
       "task": "Tasks",
+      "customer": "Customers",
       "limitRole": "Only people with this role",
       "limitGroup": "Only people in this group"
     },
