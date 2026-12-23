@@ -47,6 +47,16 @@
       "everyone": "همه",
       "showStep": "نمایش در گردش‌کار"
     },
+    "chain": {
+      "yours": "مرحلهٔ شما",
+      "assignedLater": "هنگام باز شدن به کسی سپرده می‌شود",
+      "after": "پس از {{step}}",
+      "showEarlier": "نمایش قبلی‌ها ({{count}} انجام‌شده)",
+      "showMore": "نمایش بیشتر ({{count}} مرحلهٔ دیگر)",
+      "backToCurrent": "بازگشت به مرحلهٔ فعلی",
+      "thenDecision": "ادامهٔ کار به تصمیم «{{step}}» بستگی دارد.",
+      "thenSplit": "پس از «{{step}}» چند مرحله هم‌زمان پیش می‌روند."
+    },
     "parallel": {
       "done": "{{done}} از {{total}} انجام‌شده",
       "waiting": "در انتظار {{name}}"
