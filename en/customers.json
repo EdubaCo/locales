@@ -75,7 +75,8 @@
     "nameTaken": "A customer with this name already exists.",
     "openExisting": "Open it",
     "invalid": "Check the marked fields.",
-    "error": "Couldn't save the customer. Please try again."
+    "error": "Couldn't save the customer. Please try again.",
+    "close": "Close"
   },
   "logo": {
     "label": "Logo",
@@ -107,5 +108,19 @@
     "removeConfirm": "Remove contact",
     "removeError": "Couldn't remove the contact. Please try again.",
     "error": "Couldn't save the contact. Please try again."
+  },
+  "theta": {
+    "activeProjects": "Active projects",
+    "added": "Added",
+    "projectsFact": "{{active}} active, {{finished}} finished",
+    "people": "People",
+    "project": "Project",
+    "progress": "Progress",
+    "finish": "Finish",
+    "write": "Email {{name}}",
+    "call": "Call {{name}}",
+    "more": "More actions",
+    "moreFor": "More actions for {{name}}",
+    "edit": "Edit"
   }
 }
