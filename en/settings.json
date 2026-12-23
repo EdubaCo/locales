@@ -1510,7 +1510,6 @@
     "uiModeHint": "Members who haven't picked a mode of their own start in this one.",
     "theta": {
       "name": "Name",
-      "otherNames": "Name in other languages",
       "defaults": "Defaults for new people",
       "data": "Where data is kept"
     }
@@ -1570,6 +1569,16 @@
     "readOnly": {
       "title": "View-only access",
       "body": "Branding is managed by a tenant admin. You can view it but not make changes."
+    },
+    "theta": {
+      "mark": "Mark",
+      "words": "Words",
+      "preview": "Preview",
+      "view": {
+        "login": "Sign-in",
+        "shell": "App",
+        "email": "Email"
+      }
     }
   },
   "preferences": {
