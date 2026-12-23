@@ -306,6 +306,7 @@
     "allSelected": "All values selected",
     "skipToSearch": "Skip to search",
     "removeTag": "Remove",
+    "repeats": "Repeats",
     "addRow": "Add a row",
     "removeRow": "Remove row {{index}}",
     "rowsRequired": "{{label}}: add at least one row.",

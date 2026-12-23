@@ -306,6 +306,7 @@
     "allSelected": "همهٔ مقدارها انتخاب شده‌اند",
     "skipToSearch": "رفتن به جست‌وجو",
     "removeTag": "حذف",
+    "repeats": "تکرار می‌شود",
     "addRow": "افزودن ردیف",
     "removeRow": "حذف ردیف {{index}}",
     "rowsRequired": "{{label}}: دست‌کم یک ردیف اضافه کنید.",
