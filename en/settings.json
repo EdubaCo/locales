@@ -922,7 +922,9 @@
       "notCertified": "Not certified",
       "who": "Who does these jobs here?",
       "official": "Official · {{publisher}}",
-      "community": "Community · {{publisher}}"
+      "community": "Community · {{publisher}}",
+      "inside": "Inside",
+      "revision": "Revision {{number}}"
     }
   },
   "fieldHints": {

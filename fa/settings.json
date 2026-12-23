@@ -1304,7 +1304,9 @@
       "notCertified": "بدون گواهی",
       "who": "این کارها اینجا با کیست؟",
       "official": "رسمی · {{publisher}}",
-      "community": "انجمنی · {{publisher}}"
+      "community": "انجمنی · {{publisher}}",
+      "inside": "محتوا",
+      "revision": "بازنگری {{number}}"
     }
   },
   "members": {
