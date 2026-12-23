@@ -1269,10 +1269,10 @@
   },
   "blockUsage": {
     "title": "Block usage",
+    "all": "All",
     "loadError": "The block usage report couldn't be loaded.",
     "loading": "Loading",
     "empty": "No blocks to show.",
-    "deprecatedOnly": "Deprecated only",
     "incomplete": "This report is incomplete because some tenants couldn't be read. Don't remove any block until it is complete.",
     "releaseNote": "Before removing a block, also check that a numbered release has shipped since it was deprecated.",
     "inPack": "Declared by a pack",
