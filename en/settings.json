@@ -506,6 +506,12 @@
       "deleted": "Group “{{name}}” deleted.",
       "membersSaved": "Members of “{{name}}” updated.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "edit": "Edit",
+      "people": "People",
+      "add": "Add a person",
+      "remove": "Remove {{name}}"
     }
   },
   "orgChart": {
