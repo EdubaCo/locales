@@ -47,6 +47,20 @@
       "none": "استفاده نشده",
       "count_one": "{{count}} گردش‌کار",
       "count_other": "{{count}} گردش‌کار"
+    },
+    "theta": {
+      "all": "همه",
+      "live": "فعال",
+      "drafts": "پیش‌نویس‌ها",
+      "form": "فرم",
+      "version": "نسخه",
+      "used": "کاربرد",
+      "changed": "آخرین تغییر",
+      "liveVersion": "نسخهٔ {{version}} فعال",
+      "nextDraft": "پیش‌نویس نسخهٔ {{version}}",
+      "find": "جستجوی فرم",
+      "menu": "کارهای {{name}}",
+      "noMatch": "فرمی پیدا نشد."
     }
   },
   "editor": {

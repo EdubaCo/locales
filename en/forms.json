@@ -47,6 +47,20 @@
       "none": "Not used",
       "count_one": "{{count}} workflow",
       "count_other": "{{count}} workflows"
+    },
+    "theta": {
+      "all": "All",
+      "live": "Live",
+      "drafts": "Drafts",
+      "form": "Form",
+      "version": "Version",
+      "used": "Used in",
+      "changed": "Changed",
+      "liveVersion": "Live v{{version}}",
+      "nextDraft": "v{{version}} draft",
+      "find": "Find a form",
+      "menu": "Actions for {{name}}",
+      "noMatch": "No matching forms."
     }
   },
   "editor": {
