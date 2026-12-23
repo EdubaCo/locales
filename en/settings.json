@@ -49,7 +49,9 @@
     "privacy": "Privacy",
     "profile": "Profile",
     "profileFields": "Profile fields",
-    "accountSecurity": "Sign-in security"
+    "accountSecurity": "Sign-in security",
+    "find": "Find a setting",
+    "noneFound": "No setting found."
   },
   "files": {
     "title": "Files on tasks",
@@ -2006,5 +2008,18 @@
       "body": "This workspace asks for a code from an authenticator app when you sign in. Set it up once to continue.",
       "start": "Set it up"
     }
+  },
+  "theta": {
+    "workspace": "Workspace",
+    "people": "People",
+    "data": "Data and connections",
+    "needsYou": "Needs you",
+    "parked_one": "{{count}} email is parked",
+    "parked_other": "{{count}} emails are parked",
+    "sort": "Sort them",
+    "full": "{{what}} is almost full, {{used}} of {{max}}",
+    "storage": "File storage",
+    "database": "Database",
+    "plan": "See the plan"
   }
 }
