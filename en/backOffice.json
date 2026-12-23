@@ -602,19 +602,17 @@
     }
   },
   "adminAuth": {
-    "title": "Back office sign-in",
-    "subtitle": "Platform administrators only",
+    "title": "Back office",
     "email": "Email",
     "password": "Password",
     "signIn": "Sign in",
     "signingIn": "Signing in…",
-    "mfaPrompt": "Enter the 6-digit code from your authenticator app.",
     "enrollTitle": "Set up two-factor authentication",
     "enrollBody": "Scan the QR code with your authenticator app, or type the secret below into it, then enter the generated code.",
     "qrLabel": "QR code to scan with your authenticator app",
     "copySecret": "Copy secret",
     "secretCopied": "Secret copied.",
-    "code": "Authentication code",
+    "code": "Authenticator code",
     "verify": "Verify",
     "verifying": "Verifying…",
     "error": {
@@ -622,24 +620,25 @@
       "rateLimited": "Too many attempts. Try again shortly.",
       "invalidCode": "Invalid or expired code.",
       "generic": "Could not sign in. Try again in a moment."
-    }
+    },
+    "language": "Language",
+    "version": "Version"
   },
   "adminSetup": {
-    "title": "Set up the operator account",
-    "subtitle": "One-time setup. This page disappears once an operator exists.",
+    "title": "Set up this server",
     "token": "Setup token",
     "tokenHint": "The APP_ADMIN_SETUP_TOKEN value, or the token printed once in the api log at startup.",
     "name": "Name",
-    "email": "Email",
+    "email": "Your email",
     "password": "Password",
-    "passwordHint": "At least 12 characters.",
-    "submit": "Create operator account",
+    "submit": "Create the first operator",
     "submitting": "Creating…",
     "error": {
       "invalidToken": "That setup token is not correct.",
       "rateLimited": "Too many attempts. Try again shortly.",
       "generic": "Could not create the account. Check the fields and try again."
-    }
+    },
+    "passwordRule": "{{min}} characters or more"
   },
   "feedback": {
     "title": "Feedback",
