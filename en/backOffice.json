@@ -34,30 +34,47 @@
   },
   "plans": {
     "title": "Plan catalog",
-    "subtitle": "Manage the plans tenants can subscribe to.",
     "newPlan": "New plan",
-    "empty": "No plans yet. Create the first plan to get started.",
+    "empty": "No plans yet.",
     "error": "Could not load plans.",
+    "notFound": "This plan does not exist.",
     "free": "Free",
-    "table": {
+    "agreed": "Agreed",
+    "yes": "Yes",
+    "no": "No",
+    "per": {
+      "monthly": "a month",
+      "annual": "a year",
+      "custom": "by contract"
+    },
+    "facts": {
+      "code": "Code",
       "plan": "Plan",
-      "tier": "Tier",
       "price": "Price",
-      "interval": "Interval",
+      "tier": "Tier",
       "visibility": "Visibility",
       "status": "Status",
-      "actions": "Actions"
+      "referral": "Earns referral rewards",
+      "credit": "Payable with account credit"
     },
+    "caps": {
+      "unlimited": "No limit",
+      "tierDefault": "Tier default",
+      "byDefault": "{{value}} by default",
+      "gb": "{{value}} GB",
+      "seats": "Seats",
+      "publishedWorkflows": "Workflows",
+      "runsPerMonth": "Runs a month",
+      "storageGb": "Files",
+      "databaseGb": "Database",
+      "aiAllowance": "AI credit a month"
+    },
+    "retiredList": "Retired:",
     "tier": {
       "trial": "Trial",
       "starter": "Starter",
       "professional": "Professional",
       "enterprise": "Enterprise"
-    },
-    "interval": {
-      "monthly": "Monthly",
-      "annual": "Annual",
-      "custom": "Custom"
     },
     "visibility": {
       "public": "Public",
@@ -72,16 +89,6 @@
     "actions": {
       "edit": "Edit",
       "retire": "Retire"
-    },
-    "caps": {
-      "unlimited": "Unlimited",
-      "publishedWorkflows": "Published workflows",
-      "runsPerMonth": "Runs / month",
-      "storageGb": "Storage (GB)",
-      "seats": "Seats",
-      "databaseGb": "Database (GB)",
-      "aiAllowance": "AI allowance (US$ / month)",
-      "tierDefault": "Tier default"
     },
     "retire": {
       "title": "Retire plan",
@@ -99,29 +106,27 @@
   },
   "planForm": {
     "createTitle": "New plan",
-    "editTitle": "Edit plan",
-    "code": "Code",
-    "codeHint": "Stable identifier — lowercase letters, digits, hyphens. Immutable once created.",
-    "codeInvalid": "Use lowercase letters, digits, hyphens or underscores.",
     "name": "Name",
-    "description": "Description",
-    "optional": "Optional",
+    "code": "Code",
+    "codeHint": "Lowercase letters, digits and hyphens. It cannot change later.",
+    "codeInvalid": "Use lowercase letters, digits, hyphens or underscores.",
     "tier": "Tier",
-    "interval": "Interval",
+    "tierHint": "It cannot change later.",
+    "description": "Description",
     "price": "Price",
-    "priceHint": "Amount in the major currency unit (e.g. 49.00). 0 for a free / trial plan.",
+    "per": "Per",
     "priceInvalid": "Enter a valid, non-negative amount.",
     "currency": "Currency",
+    "limits": "How much",
+    "features": "What is in it",
+    "aiFeaturesHint": "A workspace gets these when the plan is next assigned to it.",
+    "selling": "Selling",
     "visibility": "Visibility",
     "status": "Status",
-    "sortOrder": "Sort order",
-    "limits": "Limits",
-    "limitsHint": "Leave a field blank for unlimited. On Starter and Professional, a blank storage or database cap uses the tier default. A blank AI allowance always uses the tier default.",
-    "aiFeatures": "AI features",
-    "aiFeaturesHint": "A workspace gets these when the plan is next assigned to it.",
+    "sortOrder": "Order",
     "referralEligible": "Earns referral rewards",
     "creditEligible": "Payable with account credit",
-    "cancel": "Cancel",
+    "gb": "GB",
     "create": "Create plan",
     "save": "Save changes"
   },
