@@ -590,19 +590,17 @@
     }
   },
   "adminAuth": {
-    "title": "Back office sign-in",
-    "subtitle": "Platform administrators only",
+    "title": "Back office",
     "email": "Email",
     "password": "Password",
     "signIn": "Sign in",
     "signingIn": "Signing in…",
-    "mfaPrompt": "Enter the 6-digit code from your authenticator app.",
     "enrollTitle": "Set up two-factor authentication",
     "enrollBody": "Scan the QR code with your authenticator app, or type the secret below into it, then enter the generated code.",
     "qrLabel": "QR code to scan with your authenticator app",
     "copySecret": "Copy secret",
     "secretCopied": "Secret copied.",
-    "code": "Authentication code",
+    "code": "Authenticator code",
     "verify": "Verify",
     "verifying": "Verifying…",
     "error": {
@@ -610,28 +608,28 @@
       "rateLimited": "Too many attempts. Try again shortly.",
       "invalidCode": "Invalid or expired code.",
       "generic": "Could not sign in. Try again in a moment."
-    }
+    },
+    "language": "Language",
+    "version": "Version"
   },
   "adminSetup": {
-    "title": "Set up the operator account",
-    "subtitle": "One-time setup. This page disappears once an operator exists.",
+    "title": "Set up this server",
     "token": "Setup token",
     "tokenHint": "The APP_ADMIN_SETUP_TOKEN value, or the token printed once in the api log at startup.",
     "name": "Name",
-    "email": "Email",
+    "email": "Your email",
     "password": "Password",
-    "passwordHint": "At least 12 characters.",
-    "submit": "Create operator account",
+    "submit": "Create the first operator",
     "submitting": "Creating…",
     "error": {
       "invalidToken": "That setup token is not correct.",
       "rateLimited": "Too many attempts. Try again shortly.",
       "generic": "Could not create the account. Check the fields and try again."
-    }
+    },
+    "passwordRule": "{{min}} characters or more"
   },
   "feedback": {
     "title": "Feedback",
-    "subtitle": "Triage the change requests and corrections readers submit from the documentation.",
     "filterByArticle": "Filter by article",
     "articlePlaceholder": "Filter by article slug…",
     "apply": "Apply",
@@ -680,11 +678,18 @@
     },
     "open": "Open",
     "hasScreenshot": "Screenshot attached",
-    "hasRecording": "Recording attached"
+    "hasRecording": "Recording attached",
+    "col": {
+      "page": "Page",
+      "message": "What they said",
+      "type": "Type",
+      "status": "Status",
+      "when": "When",
+      "actions": "Actions"
+    }
   },
   "emailLog": {
     "title": "Outgoing email",
-    "subtitle": "Every message the app handed to the mail server, with its status and any error.",
     "note": "“Sent” means the mail server accepted the message, not that it reached the inbox. “Bounced” means a permanent delivery failure was reported afterwards.",
     "empty": "No email matches these filters.",
     "error": "Could not load the email log.",
@@ -722,8 +727,7 @@
       "status": "Status",
       "recipient": "Recipient",
       "kind": "Kind",
-      "tenant": "Workspace",
-      "detail": "Detail"
+      "tenant": "Workspace"
     }
   },
   "packModeration": {
@@ -1133,7 +1137,8 @@
     "online": "Connection",
     "effectiveType": "Connection type",
     "rtt": "Round trip",
-    "downlink": "Download speed"
+    "downlink": "Download speed",
+    "openPage": "Open the page"
   },
   "replay": {
     "title": "Recording",
@@ -1182,7 +1187,7 @@
     }
   },
   "feedbackSettings": {
-    "title": "Feedback",
+    "title": "Feedback settings",
     "save": "Save",
     "saved": "Saved.",
     "saveError": "Your changes were not saved. Try again.",
