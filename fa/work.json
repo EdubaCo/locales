@@ -680,6 +680,12 @@
     "parts": "بخش‌های این وظیفه",
     "yourTurn": "نوبت شماست:",
     "less": "کمتر: {{field}}",
-    "more": "بیشتر: {{field}}"
+    "more": "بیشتر: {{field}}",
+    "whoFixes": "اصلاح با",
+    "sendBackTo": "برگرداندن به {{name}}",
+    "handOver": "واگذاری",
+    "handOverFrom": "واگذاری کار {{name}}",
+    "giveTo": "واگذاری به",
+    "handOverTo": "واگذاری به {{name}}"
   }
 }

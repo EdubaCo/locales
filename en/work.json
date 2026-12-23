@@ -680,6 +680,12 @@
     "parts": "Parts of this task",
     "yourTurn": "Your turn:",
     "less": "Less: {{field}}",
-    "more": "More: {{field}}"
+    "more": "More: {{field}}",
+    "whoFixes": "Who fixes it",
+    "sendBackTo": "Send back to {{name}}",
+    "handOver": "Hand over",
+    "handOverFrom": "Hand over from {{name}}",
+    "giveTo": "Give to",
+    "handOverTo": "Hand over to {{name}}"
   }
 }
