@@ -426,7 +426,9 @@
         "sentBackNoActor": "این مرحله برگشت داده شد",
         "reason": "دلیل: {{reason}}"
       },
-      "next": "بعدی"
+      "next": "بعدی",
+      "rows_one": "{{count}} ردیف",
+      "rows_other": "{{count}} ردیف"
     },
     "dueChip": {
       "overdue": "سررسید گذشته: {{when}}",

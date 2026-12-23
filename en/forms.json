@@ -108,7 +108,8 @@
         "group": "group",
         "type": "type",
         "condition": "condition",
-        "other": "other"
+        "other": "other",
+        "rows": "rows and columns"
       }
     },
     "issues": {
@@ -129,7 +130,13 @@
       "conditionUnknownName": "The hide condition reads “{{name}}”, which is not a field of this form.",
       "conditionSelf": "The hide condition reads “{{name}}”, which it would itself hide.",
       "conditionValue": "“{{value}}” is not one of the options of “{{name}}”.",
-      "conditionListCompare": "“{{name}}” holds a list. Write: list contains({{name}}, \"value\")"
+      "conditionListCompare": "“{{name}}” holds a list. Write: list contains({{name}}, \"value\")",
+      "appearanceInvalid": "The unit of “{{key}}” must be plain text of at most 12 characters.",
+      "rowsColumnType": "This type of field cannot be a column. A list of rows takes text, number, date, checkbox and select columns.",
+      "rowsNested": "A list of rows cannot hold a group or another list.",
+      "rowsColumnCount": "“{{key}}” needs 1 to 8 columns.",
+      "rowsColumnCondition": "The column “{{key}}” cannot have a hide condition.",
+      "rowsSettings": "“{{key}}” must repeat, and can start with at most 50 rows."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -236,7 +243,9 @@
       "text": "Text",
       "spacer": "Spacer",
       "separator": "Separator",
-      "attachment": "File upload"
+      "attachment": "File upload",
+      "taglist": "Multi-select (searchable)",
+      "dynamiclist": "Repeating rows"
     },
     "attachment": {
       "title": "Files",
@@ -279,6 +288,14 @@
       "today": "Today's date",
       "answer": "An earlier answer",
       "answerKey": "Key of that answer"
+    },
+    "unit": {
+      "label": "Unit",
+      "hint": "Shown next to the number, for example kg or Rial"
+    },
+    "unitIn": {
+      "en": "Unit in English",
+      "fa": "Unit in Persian"
     }
   },
   "runtime": {
@@ -316,7 +333,13 @@
       "selection": "Selection",
       "presentation": "Presentation",
       "containers": "Containers"
-    }
+    },
+    "removeTag": "Remove",
+    "repeats": "Repeats",
+    "addRow": "Add a row",
+    "removeRow": "Remove row {{index}}",
+    "rowsRequired": "{{label}}: add at least one row.",
+    "rowsLimit": "{{label}}: no more than {{limit}} rows."
   },
   "attachment": {
     "editorHint": "The person filling the form adds files here.",

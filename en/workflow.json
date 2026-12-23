@@ -225,7 +225,19 @@
         "badge": "Deprecated",
         "hint": "This step type is retired. Replace it with {{replacement}} before you publish.",
         "hint_noReplacement": "This step type is retired. Remove the step before you publish.",
-        "convert": "Convert"
+        "convert": "Convert to {{replacement}}",
+        "setting": "Deprecated setting",
+        "convertFile": "Replace with a file field",
+        "hints": {
+          "eduba": {
+            "approve": "Delete this step; it does nothing."
+          },
+          "fields": "Text, number and yes/no answers are collected by a form now. Use Convert to form, or remove these entries and link a form, before you publish.",
+          "requireFile": "Add a required file field to this step's form, then turn this off.",
+          "requireFile_decisions": "This applies to some decisions only, but a required file field asks for the file on every decision. If that suits this step, add the field to its form. Either way, turn this off before you publish.",
+          "requireFile_fields": "First use Convert to form on this step's own fields. Then add a required file field to that form and turn this off.",
+          "slaAt": "Use Time allowed (hours) or the task's due date instead, then clear this date."
+        }
       },
       "empty": "Select an element to edit its properties.",
       "name": "Name",
@@ -259,8 +271,8 @@
         "complete": "Type a step or field name to insert it."
       },
       "otherwise": {
-          "label": "Otherwise (default path)",
-          "hint": "Work takes this path when no other condition at this gate is true."
+        "label": "Otherwise (default path)",
+        "hint": "Work takes this path when no other condition at this gate is true."
       },
       "referenceName": {
         "label": "Reference name",
@@ -320,15 +332,17 @@
           "isFalse": "is not ticked",
           "contains": "includes",
           "notContains": "does not include"
-        }
+        },
+        "rowCount": "{{field}} (number of rows)"
       },
       "conditionCheck": {
-          "ok": "Valid",
-          "conditionUnknownField": "Step “<v>{{step}}</v>” has no field <v>{{field}}</v>.",
-          "conditionNotBoolean": "This condition is never true or false. Compare with a single =, and each field with a value of its type.",
-          "conditionUnknownName": "No step is known to set <v>{{name}}</v>. Check the spelling.",
-          "conditionNotUpstream": "<v>{{name}}</v> comes from step “<v>{{step}}</v>”, which does not run before this gate.",
-          "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>."
+        "ok": "Valid",
+        "conditionUnknownField": "Step “<v>{{step}}</v>” has no field <v>{{field}}</v>.",
+        "conditionNotBoolean": "This condition is never true or false. Compare with a single =, and each field with a value of its type.",
+        "conditionUnknownName": "No step is known to set <v>{{name}}</v>. Check the spelling.",
+        "conditionNotUpstream": "<v>{{name}}</v> comes from step “<v>{{step}}</v>”, which does not run before this gate.",
+        "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>.",
+        "conditionRowsCount": "<v>{{name}}</v> is a list of rows. Compare how many it has: <v>count({{name}})</v>."
       },
       "mappings": "Mappings (FEEL)",
       "mappingDirection": "Direction",
@@ -497,7 +511,7 @@
         "documentRefs": "Documents",
         "emptyRoundPolicy": "If a round has nothing to review",
         "entityRef": "Record",
-        "escalation": "Escalation",
+        "escalation": "If late, move to",
         "file": "File",
         "gate": "Approval step",
         "inquiryNo": "Inquiry number",
@@ -538,7 +552,7 @@
         "supervisorRole": "Supervisor's role",
         "checkerRole": "Checker's role",
         "approverRole": "Approver's role",
-        "notResolverOf": "Reviewer must not have done (step ids)",
+        "notResolverOf": "The reviewer must not be the person who did",
         "description": "Description for the person doing this step",
         "titleInput": "Title from input",
         "descriptionInput": "Description from input",
@@ -579,6 +593,17 @@
         "hint": "People working on a task of this workflow can start a linked task on the workflows you tick.",
         "empty": "There are no other published workflows yet.",
         "unknown": "A workflow that is no longer published"
+      },
+      "escalation": {
+        "hint": "Each time the time allowed runs out, the step moves to the next person here. Everyone gets the same time, and the last person keeps the step.",
+        "person": "Person {{number}}",
+        "add": "Add a person",
+        "remove": "Remove {{person}}"
+      },
+      "stepRefs": {
+        "unknown": "Unknown step {{id}}",
+        "remove": "Remove",
+        "none": "No earlier steps to choose from"
       }
     },
     "validation": {
@@ -727,7 +752,10 @@
         "formKeyIsPort": "The form of step '{{step}}' has a field '{{key}}', which is also a value this step passes on. Rename the field.",
         "startFormNotFound": "The start step uses a form that does not exist or has no published version. Pick another form.",
         "formPathNotPerson": "Step '{{step}}' is assigned from '{{path}}', which is not a person field of that form. Pick a person field.",
-        "startFieldNotRequired": "Step '{{step}}' is assigned from '{{path}}', but that start form field is not required, so nobody may be assigned. Make the field required."
+        "startFieldNotRequired": "Step '{{step}}' is assigned from '{{path}}', but that start form field is not required, so nobody may be assigned. Make the field required.",
+        "conditionRowsCount": "'{{name}}' is a list of rows. A condition can only read how many it has: count({{name}}).",
+        "configKeyDeprecated": "Step '{{step}}' uses the setting '{{key}}', which is retired. Clear it before you publish.",
+        "escalationWithoutDeadline": "Step '{{node}}' moves to someone else when it is late, but it has no time allowed. Set Time allowed (hours), or remove the people it moves to."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {

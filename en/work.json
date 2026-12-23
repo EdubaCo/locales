@@ -426,7 +426,9 @@
         "sentBackNoActor": "This step was sent back",
         "reason": "Reason: {{reason}}"
       },
-      "next": "Next"
+      "next": "Next",
+      "rows_one": "{{count}} row",
+      "rows_other": "{{count}} rows"
     },
     "dueChip": {
       "overdue": "Overdue {{when}}",
