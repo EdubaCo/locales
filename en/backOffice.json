@@ -1082,20 +1082,22 @@
     "title": "Notifications",
     "loading": "Loading…",
     "loadError": "Your notification settings could not be loaded.",
-    "card": "Email notices",
+    "card": "Tell me about",
     "email": "Email me about events that need a platform admin",
     "events": {
       "accessRequest": "A new access request",
       "fxRatePaused": "Online payments are paused because there is no usable exchange rate",
       "aiUnpriced": "AI is off because the model has no prices"
     },
-    "locale": "Language of the emails",
+    "locale": "Language",
     "locales": {
       "en": "English",
       "fa": "Persian"
     },
     "saved": "Saved",
-    "saveError": "Your change was not saved. Try again."
+    "saveError": "Your change was not saved. Try again.",
+    "where": "Where",
+    "channel": "Email"
   },
   "planEnd": {
     "title": "Plan end",
