@@ -62,7 +62,11 @@
     "edit": "Change",
     "view": "View",
     "loadError": "We couldn’t load this setting. Try again.",
-    "saveError": "We couldn’t save this setting. Try again."
+    "saveError": "We couldn’t save this setting. Try again.",
+    "theta": {
+      "who": "Who may add files to any task",
+      "everyone": "Everyone on the task"
+    }
   },
   "comingSoon": {
     "title": "{{section}} coming soon",
@@ -1118,6 +1122,12 @@
       "edubaUnavailable": "Not set up on this installation.",
       "own": "Your own provider and key",
       "ownHint": "You pay your provider directly. Eduba does not measure or limit this use."
+    },
+    "theta": {
+      "cap": "Each person may use",
+      "aMonth": "a month",
+      "all": "All",
+      "left": "Credit left"
     }
   },
   "storage": {
@@ -1178,6 +1188,12 @@
       "cors_download": "Browsers can't download from your workspace. Add the CORS rule below.",
       "range_read": "Partial downloads ignore the file type and download name.",
       "cors_headers": "The bucket doesn't expose every header in the CORS rule below."
+    },
+    "theta": {
+      "managed": "Eduba keeps files",
+      "byo": "Our own storage",
+      "byoSub": "S3, MinIO and compatible",
+      "connection": "Connection"
     }
   },
   "dbConnector": {
@@ -1224,6 +1240,11 @@
     "enterpriseOnly": {
       "title": "Your own database is available on Enterprise",
       "body": "Your data is kept on our managed database, within your plan's quota. To run on your own PostgreSQL server, contact us about the Enterprise plan."
+    },
+    "theta": {
+      "managed": "Eduba runs it",
+      "byo": "Our own PostgreSQL",
+      "connection": "Connection"
     }
   },
   "move": {
@@ -1278,6 +1299,10 @@
       "copy_failed": "The copy broke off.",
       "copy_differs": "The copy did not match the original.",
       "interrupted": "The connection settings changed during the move."
+    },
+    "theta": {
+      "back": "Moving back",
+      "return": "Return the data to Eduba"
     }
   },
   "subscription": {
@@ -1336,6 +1361,23 @@
       "byo": "On your own server, so the plan limit does not apply",
       "storageFull": "Full. New uploads are refused until the plan is upgraded.",
       "databaseFull": "Full. New uploads, records and tasks are refused until the plan is upgraded."
+    },
+    "theta": {
+      "of": "of {{cap}}",
+      "database": "Database",
+      "storage": "Files",
+      "unlimited": "{{what}}: unlimited",
+      "seatCount_one": "{{n}} seat",
+      "seatCount_other": "{{n}} seats",
+      "workflowCount_one": "{{n}} workflow",
+      "workflowCount_other": "{{n}} workflows",
+      "runCount_one": "{{n}} run a month",
+      "runCount_other": "{{n}} runs a month",
+      "price": {
+        "monthly": "{{price}} a month",
+        "annual": "{{price}} a year",
+        "custom": "{{price}}, custom billing"
+      }
     }
   },
   "referralCredits": {
@@ -1419,6 +1461,14 @@
         "available": "Available",
         "reversed": "Reversed"
       }
+    },
+    "theta": {
+      "discount": "Your discount",
+      "brought": "Workspaces you brought",
+      "toSpend": "Credit to spend",
+      "highest": "Highest",
+      "workspaces_one": "{{n}} workspace",
+      "workspaces_other": "{{n}} workspaces"
     }
   },
   "landing": {
@@ -1649,6 +1699,11 @@
       "deleted": "{{name}} was deleted.",
       "inUse": "A connector still uses this secret. Remove it from the connector first.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "replace": "Replace",
+      "close": "Close",
+      "writeOnly": "No one can read the value again, only replace it."
     }
   },
   "privacy": {
@@ -1761,6 +1816,9 @@
       "resumed": "{{name}} was resumed.",
       "deleted": "{{name}} was deleted.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "open": "Open"
     }
   },
   "profile": {
@@ -1924,6 +1982,10 @@
       "quote_expired": "This price has expired. Get the new price.",
       "provider_unavailable": "The payment page is not answering. Try again in a moment.",
       "generic": "Something went wrong. Try again."
+    },
+    "theta": {
+      "credit": "Credit",
+      "cancel": "Cancel"
     }
   },
   "accountSecurity": {
