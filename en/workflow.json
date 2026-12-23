@@ -862,5 +862,30 @@
     "apply": "Apply rules",
     "cancel": "Cancel",
     "error": "Couldn't apply the pack's rules. Please try again."
+  },
+  "theta": {
+    "newWorkflow": "New workflow",
+    "search": "Find a workflow",
+    "none": "Nothing here.",
+    "filter": {
+      "active": "All",
+      "published": "Live",
+      "draft": "Drafts",
+      "archived": "Archived"
+    },
+    "column": {
+      "workflow": "Workflow",
+      "route": "Route",
+      "running": "Running"
+    },
+    "live": "Live v{{number}}",
+    "draft": "v{{number}} draft",
+    "start": "Start {{name}}",
+    "actionsFor": "Actions for {{name}}",
+    "atOnce": "{{n}} at once",
+    "brief": "Tell us how the work moves",
+    "draftWithAi": "Draft it with AI",
+    "blankCanvas": "A blank canvas",
+    "orStartFrom": "Or start from"
   }
 }
