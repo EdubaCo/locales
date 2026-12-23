@@ -740,8 +740,7 @@
   },
   "packModeration": {
     "title": "بررسی بسته‌ها",
-    "subtitle": "درخواست‌های بازارچهٔ عمومی را پیش از انتشار بررسی کنید.",
-    "empty": "درخواستی با این فیلتر پیدا نشد.",
+    "empty": "درخواستی اینجا نیست.",
     "error": "صف بررسی بارگذاری نشد.",
     "tab": {
       "pending": "در انتظار",
@@ -750,12 +749,9 @@
       "none": "ارسال‌نشده"
     },
     "table": {
-      "pack": "بسته",
       "publisher": "ناشر",
       "visibility": "نمایش",
-      "submitted": "تاریخ ارسال",
-      "status": "وضعیت",
-      "actions": "عملیات"
+      "submitted": "تاریخ ارسال"
     },
     "visibility": {
       "private": "خصوصی",
@@ -768,13 +764,12 @@
       "certified": "گواهی‌شده",
       "rejected": "ردشده"
     },
-    "rejectionReasonLabel": "دلیل رد",
+    "rejectionReasonLabel": "یادداشت برای ناشر",
     "certify": "گواهی کردن",
     "reject": "رد",
     "rejectTitle": "رد درخواست",
-    "rejectSubtitle": "ناشر این دلیل را در تاریخچهٔ انتشار خودش می‌بیند.",
-    "reason": "دلیل",
-    "reasonPlaceholder": "توضیح دهید چرا این درخواست رد شد…",
+    "reason": "یادداشت برای ناشر",
+    "reasonPlaceholder": "چرا رد می‌شود؟",
     "reasonRequired": "دلیل را بنویسید.",
     "cancel": "انصراف",
     "confirmReject": "رد درخواست",

@@ -740,22 +740,18 @@
   },
   "packModeration": {
     "title": "Pack moderation",
-    "subtitle": "Review public marketplace submissions before they go live.",
-    "empty": "No submissions match this filter.",
+    "empty": "No submissions here.",
     "error": "Could not load the moderation queue.",
     "tab": {
-      "pending": "Pending",
+      "pending": "Waiting",
       "certified": "Certified",
-      "rejected": "Rejected",
+      "rejected": "Refused",
       "none": "Unsubmitted"
     },
     "table": {
-      "pack": "Pack",
       "publisher": "Publisher",
       "visibility": "Visibility",
-      "submitted": "Submitted",
-      "status": "Status",
-      "actions": "Actions"
+      "submitted": "Sent"
     },
     "visibility": {
       "private": "Private",
@@ -764,23 +760,22 @@
     },
     "status": {
       "none": "Unsubmitted",
-      "pending": "Pending",
+      "pending": "Waiting",
       "certified": "Certified",
-      "rejected": "Rejected"
+      "rejected": "Refused"
     },
-    "rejectionReasonLabel": "Rejection reason",
+    "rejectionReasonLabel": "Note to the author",
     "certify": "Certify",
-    "reject": "Reject",
-    "rejectTitle": "Reject submission",
-    "rejectSubtitle": "The publisher will see this reason on their publish history.",
-    "reason": "Reason",
-    "reasonPlaceholder": "Explain why this submission was rejected…",
+    "reject": "Refuse",
+    "rejectTitle": "Refuse submission",
+    "reason": "Note to the author",
+    "reasonPlaceholder": "Why is it refused?",
     "reasonRequired": "A reason is required.",
     "cancel": "Cancel",
-    "confirmReject": "Reject submission",
+    "confirmReject": "Refuse submission",
     "toast": {
       "certified": "Pack certified.",
-      "rejected": "Pack rejected.",
+      "rejected": "Pack refused.",
       "error": "Could not update the submission."
     }
   },
