@@ -186,5 +186,19 @@
     "close": "بستن تقویم",
     "echoGregorian": "میلادی: {{date}}",
     "echoPersian": "شمسی: {{date}}"
+  },
+  "theta": {
+    "areas": "بخش‌ها",
+    "pages": "صفحه‌های این بخش",
+    "waiting_one": "یک وظیفه منتظر شماست",
+    "waiting_other": "{{count}} وظیفه منتظر شماست",
+    "theme": "پوسته",
+    "mode": {
+      "light": "روشن",
+      "dark": "تیره",
+      "system": "مطابق دستگاه"
+    },
+    "close": "بستن",
+    "language": "زبان"
   }
 }
