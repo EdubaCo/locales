@@ -47,6 +47,16 @@
       "everyone": "Everyone",
       "showStep": "Show in workflow"
     },
+    "chain": {
+      "yours": "Yours",
+      "assignedLater": "Assigned when it opens",
+      "after": "After {{step}}",
+      "showEarlier": "Show earlier ({{count}} done)",
+      "showMore": "Show more ({{count}} more)",
+      "backToCurrent": "Back to the current step",
+      "thenDecision": "What comes next depends on the decision in {{step}}.",
+      "thenSplit": "After {{step}}, several steps run side by side."
+    },
     "parallel": {
       "done": "{{done}} of {{total}} done",
       "waiting": "Waiting for {{name}}"
