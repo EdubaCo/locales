@@ -781,6 +781,13 @@
         "ruleRemoved": "Rule removed",
         "other": "Policy change"
       }
+    },
+    "theta": {
+      "find": "Find a permission",
+      "notSet": "Not set",
+      "holders": "People with this role",
+      "people": "People",
+      "remove": "Remove {{name}}"
     }
   },
   "packs": {
