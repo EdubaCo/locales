@@ -1699,6 +1699,11 @@
       "deleted": "{{name}} was deleted.",
       "inUse": "A connector still uses this secret. Remove it from the connector first.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "replace": "Replace",
+      "close": "Close",
+      "writeOnly": "No one can read the value again, only replace it."
     }
   },
   "privacy": {
@@ -1811,6 +1816,9 @@
       "resumed": "{{name}} was resumed.",
       "deleted": "{{name}} was deleted.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "open": "Open"
     }
   },
   "profile": {
