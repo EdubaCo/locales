@@ -62,7 +62,11 @@
     "edit": "Change",
     "view": "View",
     "loadError": "We couldn’t load this setting. Try again.",
-    "saveError": "We couldn’t save this setting. Try again."
+    "saveError": "We couldn’t save this setting. Try again.",
+    "theta": {
+      "who": "Who may add files to any task",
+      "everyone": "Everyone on the task"
+    }
   },
   "comingSoon": {
     "title": "{{section}} coming soon",
@@ -1184,6 +1188,12 @@
       "cors_download": "Browsers can't download from your workspace. Add the CORS rule below.",
       "range_read": "Partial downloads ignore the file type and download name.",
       "cors_headers": "The bucket doesn't expose every header in the CORS rule below."
+    },
+    "theta": {
+      "managed": "Eduba keeps files",
+      "byo": "Our own storage",
+      "byoSub": "S3, MinIO and compatible",
+      "connection": "Connection"
     }
   },
   "dbConnector": {
@@ -1230,6 +1240,11 @@
     "enterpriseOnly": {
       "title": "Your own database is available on Enterprise",
       "body": "Your data is kept on our managed database, within your plan's quota. To run on your own PostgreSQL server, contact us about the Enterprise plan."
+    },
+    "theta": {
+      "managed": "Eduba runs it",
+      "byo": "Our own PostgreSQL",
+      "connection": "Connection"
     }
   },
   "move": {
@@ -1284,6 +1299,10 @@
       "copy_failed": "The copy broke off.",
       "copy_differs": "The copy did not match the original.",
       "interrupted": "The connection settings changed during the move."
+    },
+    "theta": {
+      "back": "Moving back",
+      "return": "Return the data to Eduba"
     }
   },
   "subscription": {
