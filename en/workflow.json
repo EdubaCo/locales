@@ -862,5 +862,104 @@
     "apply": "Apply rules",
     "cancel": "Cancel",
     "error": "Couldn't apply the pack's rules. Please try again."
+  },
+  "theta": {
+    "newWorkflow": "New workflow",
+    "search": "Find a workflow",
+    "none": "Nothing here.",
+    "filter": {
+      "active": "All",
+      "published": "Live",
+      "draft": "Drafts",
+      "archived": "Archived"
+    },
+    "column": {
+      "workflow": "Workflow",
+      "route": "Route",
+      "running": "Running"
+    },
+    "live": "Live v{{number}}",
+    "draft": "v{{number}} draft",
+    "start": "Start {{name}}",
+    "actionsFor": "Actions for {{name}}",
+    "atOnce": "{{n}} at once",
+    "brief": "Tell us how the work moves",
+    "draftWithAi": "Draft it with AI",
+    "blankCanvas": "A blank canvas",
+    "orStartFrom": "Or start from",
+    "savedAt": "Saved {{time}}",
+    "askAi": "Ask AI",
+    "noName": "No name",
+    "settings": "Workflow settings",
+    "menu": "More actions",
+    "check": "Check",
+    "toFix_one": "{{n}} thing to fix",
+    "toFix_other": "{{n}} things to fix",
+    "add": {
+      "task": "Task",
+      "approval": "Approval",
+      "decision": "Decision",
+      "parallel": "In parallel",
+      "join": "Join",
+      "wait": "Wait",
+      "message": "Message",
+      "subflow": "Subflow",
+      "ai": "AI step",
+      "phase": "Phase",
+      "more": "More"
+    },
+    "part": {
+      "step": "Step",
+      "files": "Files",
+      "after": "After",
+      "more": "More"
+    },
+    "views": {
+      "label": "View",
+      "canvas": "Canvas",
+      "steps": "Steps",
+      "try": "Try it"
+    },
+    "next": {
+      "then": "Then",
+      "otherwise": "Otherwise",
+      "join": "When all of them are done",
+      "end": "Finished"
+    },
+    "days_one": "{{n}} day",
+    "days_other": "{{n}} days",
+    "hours_one": "{{n}} hour",
+    "hours_other": "{{n}} hours",
+    "thinking": "Working on it",
+    "change": {
+      "added": "Added",
+      "removed": "Removed",
+      "changed": "Changed"
+    },
+    "ask": {
+      "label": "What to ask for",
+      "change": "Change it",
+      "new": "Draw it anew"
+    },
+    "publish": {
+      "title": "Publish version {{number}}",
+      "running_one": "{{n}} already running stays on version {{number}}",
+      "running_other": "{{n}} already running stay on version {{number}}",
+      "show": "Show"
+    },
+    "listGap": ". ",
+    "groupAtOnce": "{{name}}, all at once",
+    "notConnected": "Not connected",
+    "problem": "Needs fixing",
+    "try": {
+      "as": "Trying it as {{who}}",
+      "trying": "Trying it",
+      "which": "Which way?",
+      "done": "Done",
+      "soFar": "So far",
+      "again": "Start again",
+      "stuck": "This never finishes: work still waits at a join.",
+      "blocked": "This cannot be tried past “{{name}}”."
+    }
   }
 }
