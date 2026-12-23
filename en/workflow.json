@@ -946,6 +946,20 @@
       "running_one": "{{n}} already running stays on version {{number}}",
       "running_other": "{{n}} already running stay on version {{number}}",
       "show": "Show"
+    },
+    "listGap": ". ",
+    "groupAtOnce": "{{name}}, all at once",
+    "notConnected": "Not connected",
+    "problem": "Needs fixing",
+    "try": {
+      "as": "Trying it as {{who}}",
+      "trying": "Trying it",
+      "which": "Which way?",
+      "done": "Done",
+      "soFar": "So far",
+      "again": "Start again",
+      "stuck": "This never finishes: work still waits at a join.",
+      "blocked": "This cannot be tried past “{{name}}”."
     }
   }
 }
