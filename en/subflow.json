@@ -209,6 +209,7 @@
     "edit": "Edit",
     "copy": "Make a copy",
     "menu": "Actions for {{name}}",
-    "find": "Find a subflow"
+    "find": "Find a subflow",
+    "draftRevision": "rev {{number}} draft"
   }
 }
