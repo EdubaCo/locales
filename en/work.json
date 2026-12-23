@@ -678,6 +678,8 @@
     "thisStep": "This step",
     "record": "Record",
     "parts": "Parts of this task",
-    "yourTurn": "Your turn:"
+    "yourTurn": "Your turn:",
+    "less": "Less: {{field}}",
+    "more": "More: {{field}}"
   }
 }
