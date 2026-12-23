@@ -808,7 +808,12 @@
     "save": "ذخیره فونت",
     "saved": "فونت پیش‌فرض ذخیره شد.",
     "saveError": "فونت ذخیره نشد. لطفاً دوباره تلاش کنید.",
-    "systemFont": "پیش‌فرض سیستم"
+    "systemFont": "پیش‌فرض سیستم",
+    "theta": {
+      "title": "فونت",
+      "ltr": "چپ‌به‌راست",
+      "rtl": "راست‌به‌چپ"
+    }
   },
   "language": {
     "title": "زبان و منطقه",
@@ -1749,7 +1754,26 @@
       "leaving": "خروج",
       "account": "حساب",
       "eraseData": "پاک کردن داده‌های شخصی",
-      "erase": "پاک کردن…"
+      "erase": "پاک کردن…",
+      "close": "بستن",
+      "importTitle": "افزودن افراد از فایل",
+      "pasted": "متن جای‌گذاری‌شده",
+      "replace": "جایگزینی",
+      "rows_one": "{{n}} ردیف",
+      "rows_other": "{{n}} ردیف",
+      "ready_one": "{{n}} آماده",
+      "ready_other": "{{n}} آماده",
+      "toFix_one": "{{n}} نیازمند اصلاح",
+      "toFix_other": "{{n}} نیازمند اصلاح",
+      "alreadyHere_one": "{{n}} از قبل عضو",
+      "alreadyHere_other": "{{n}} از قبل عضو",
+      "here": "از قبل عضو",
+      "line": "سطر {{n}}",
+      "importAdd_one": "افزودن {{n}} نفر",
+      "importAdd_other": "افزودن {{n}} نفر",
+      "importUpdate_one": "به‌روزرسانی {{n}} نفر",
+      "importUpdate_other": "به‌روزرسانی {{n}} نفر",
+      "importBoth": "افزودن {{added}} و به‌روزرسانی {{updated}}"
     }
   },
   "secrets": {

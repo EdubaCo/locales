@@ -453,7 +453,26 @@
       "leaving": "Leaving",
       "account": "Account",
       "eraseData": "Erase personal data",
-      "erase": "Erase..."
+      "erase": "Erase...",
+      "close": "Close",
+      "importTitle": "Add people from a file",
+      "pasted": "Pasted text",
+      "replace": "Replace",
+      "rows_one": "{{n}} row",
+      "rows_other": "{{n}} rows",
+      "ready_one": "{{n}} ready",
+      "ready_other": "{{n}} ready",
+      "toFix_one": "{{n}} to fix",
+      "toFix_other": "{{n}} to fix",
+      "alreadyHere_one": "{{n}} already here",
+      "alreadyHere_other": "{{n}} already here",
+      "here": "Already here",
+      "line": "Line {{n}}",
+      "importAdd_one": "Add {{n}} person",
+      "importAdd_other": "Add {{n}} people",
+      "importUpdate_one": "Update {{n}} person",
+      "importUpdate_other": "Update {{n}} people",
+      "importBoth": "Add {{added}}, update {{updated}}"
     }
   },
   "groups": {
@@ -1736,7 +1755,12 @@
     "save": "Save typography",
     "saved": "Default typography saved.",
     "saveError": "Couldn't save typography. Please try again.",
-    "systemFont": "System default"
+    "systemFont": "System default",
+    "theta": {
+      "title": "Type",
+      "ltr": "Left to right",
+      "rtl": "Right to left"
+    }
   },
   "language": {
     "title": "Language & region",
