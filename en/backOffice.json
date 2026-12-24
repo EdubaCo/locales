@@ -31,7 +31,8 @@
     "groupCustomers": "Customers",
     "groupMoney": "Money",
     "menu": "Open menu",
-    "blockUsage": "Block usage"
+    "blockUsage": "Block usage",
+    "platformAdmins": "Platform admins"
   },
   "plans": {
     "title": "Plan catalog",
@@ -1338,5 +1339,24 @@
     "done": "Commissions marked paid.",
     "selectAll": "Select all confirmed",
     "select": "Select {{amount}}, {{date}}"
+  },
+  "platformAdmins": {
+    "title": "Platform admins",
+    "add": "Add admin",
+    "loadError": "Could not load the platform admins.",
+    "loading": "Loading platform admins",
+    "name": "Name",
+    "nameOptional": "Name (optional)",
+    "email": "Email",
+    "twoStep": "Two-step sign-in",
+    "twoStepOn": "On",
+    "twoStepPending": "Set up at first sign-in",
+    "added": "Added",
+    "password": "First password",
+    "passwordHint": "At least 12 characters. Give it to them privately; they set up two-step sign-in the first time they sign in.",
+    "submit": "Add",
+    "cancel": "Cancel",
+    "emailTaken": "A platform admin with this email already exists.",
+    "addError": "Could not add the admin."
   }
 }
