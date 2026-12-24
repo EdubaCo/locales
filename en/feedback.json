@@ -32,5 +32,21 @@
     "signIn": "Sign in to send feedback.",
     "off": "Feedback is turned off on this server.",
     "invalid": "Your feedback was not accepted. Check the message and try again."
+  },
+  "status": {
+    "new": "New",
+    "in_progress": "In progress",
+    "answered": "Answered",
+    "closed": "Closed"
+  },
+  "mine": {
+    "title": "My requests",
+    "back": "Back to my requests",
+    "you": "You",
+    "eduba": "Eduba",
+    "reply": "Your reply",
+    "loadError": "This request could not be loaded.",
+    "replyError": "Your reply was not sent. Try again.",
+    "rateLimited": "Too many replies in a short time. Try again in a few minutes."
   }
 }
