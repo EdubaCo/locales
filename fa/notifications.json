@@ -23,6 +23,8 @@
     "token_assigned": "وظیفه‌ای به شما واگذار شد",
     "token_takenBack": "مرحله‌ای که به شما رسیده بود پس گرفته شد",
     "task_fileAdded": "فایلی به وظیفهٔ شما اضافه شد",
+    "task_commentMention": "در یک وظیفه از شما نام برده شد",
+    "task_commentReply": "به نظر شما پاسخ داده شد",
     "token_slaWarning": "سررسید وظیفه نزدیک است",
     "check_requested": "درخواست بازبینی",
     "run_failed": "اجرای گردش‌کار ناموفق بود",
