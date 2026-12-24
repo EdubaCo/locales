@@ -131,6 +131,7 @@
     "sameDay": "The same day"
   },
   "addresses": {
+    "removeTitle": "Remove <b>{{name}}</b>?",
     "title": "Addresses",
     "add": "Add address",
     "addTitle": "New address",
@@ -148,10 +149,10 @@
   },
   "merge": {
     "action": "Merge into another customer",
-    "title": "Merge {{name}} into another customer",
+    "title": "Merge <b>{{name}}</b> into another customer",
     "into": "Customer to keep",
     "choose": "Choose a customer",
-    "body": "The customer you keep gets the projects, contacts, addresses and documents of {{name}}, and any details it doesn't have yet. {{name}} then disappears from your customers. You can't undo this.",
+    "body": "The customer you keep gets the projects, contacts, addresses and documents of <b>{{name}}</b>, and any details it doesn't have yet. <b>{{name}}</b> then disappears from your customers. You can't undo this.",
     "none": "There is no other customer to merge into.",
     "loadError": "Couldn't load customers.",
     "confirm": "Merge",
