@@ -233,6 +233,10 @@
     "customize": "Customize home",
     "add": "Add",
     "find": "Find a panel",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "nextTwoWeeks": "Your next two weeks",
+    "dayDue_one": "{{day}}: {{count, number}} step",
+    "dayDue_other": "{{day}}: {{count, number}} steps",
+    "late": "Late"
   }
 }

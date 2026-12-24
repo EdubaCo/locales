@@ -199,7 +199,7 @@
   },
   "theta": {
     "all": "همه",
-    "yours": "متعلق به سازمان",
+    "yours": "متعلق به شما",
     "packs": "از بسته‌ها",
     "subflow": "زیرگردش",
     "route": "مسیر",
@@ -208,8 +208,19 @@
     "live": "فعال",
     "edit": "ویرایش",
     "copy": "ایجاد کپی",
-    "menu": "کارهای {{name}}",
-    "find": "جستجوی زیرگردش",
-    "draftRevision": "پیش‌نویس بازنگری {{number}}"
+    "menu": "عملیات برای {{name}}",
+    "find": "جست‌وجوی زیرگردش",
+    "draftRevision": "پیش‌نویس بازنگری {{number}}",
+    "comesIn": "ورودی‌ها",
+    "goesOut": "خروجی‌ها",
+    "publishTitle": "انتشار بازنگری {{number}}",
+    "type": {
+      "text": "متن",
+      "number": "عدد",
+      "file": "فایل",
+      "role": "نقش",
+      "form": "فرم"
+    },
+    "typeAnd": "{{type}}، {{cardinality}}"
   }
 }

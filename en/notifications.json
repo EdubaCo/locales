@@ -22,6 +22,7 @@
   "types": {
     "token_assigned": "Task assigned",
     "token_takenBack": "A step offered to you was taken back",
+    "token_reminded": "Reminder: a step is waiting for you",
     "task_fileAdded": "A file was added to your task",
     "task_commentMention": "You were mentioned in a task",
     "task_commentReply": "Someone replied to your comment",
@@ -34,7 +35,8 @@
     "node_failed": "Step could not run",
     "node_escalated": "Someone escalated a failed step",
     "project_customerRevisionApplied": "Customer revision applied",
-    "ai_creditExhausted": "AI credit has run out"
+    "ai_creditExhausted": "AI credit has run out",
+    "feedback_answered": "Eduba answered your request"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",
@@ -53,7 +55,9 @@
     "saveError": "Couldn't save preference",
     "loading": "Loading preferences…",
     "error": "Couldn't load preferences",
-    "columnPush": "Push"
+    "columnPush": "Push",
+    "columnInApp": "In app",
+    "columnEmail": "Email"
   },
   "channels": {
     "in_app_only": "In-app only",

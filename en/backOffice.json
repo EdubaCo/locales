@@ -11,8 +11,8 @@
     "affiliates": "Affiliates",
     "referralProgram": "Referral program",
     "feedback": "Docs feedback",
-    "feedbackNewCount": "{{count}} new submission",
-    "feedbackNewCount_other": "{{count}} new submissions",
+    "feedbackWaitingCount": "{{count}} report waiting",
+    "feedbackWaitingCount_other": "{{count}} reports waiting",
     "emailLog": "Outgoing email",
     "packModeration": "Pack moderation",
     "packModerationPendingCount": "{{count}} pending submission",
@@ -339,10 +339,11 @@
     "pending": "Waiting",
     "adjust": "Change balance",
     "table": {
+      "status": "Status",
       "date": "When",
       "reason": "What",
-      "status": "Status",
-      "amount": "Amount"
+      "amount": "Amount",
+      "balance": "Balance"
     },
     "kind": {
       "grant": "Grant",
@@ -368,7 +369,8 @@
     "search": "Find a workspace",
     "workspaces": "Workspaces",
     "noWorkspaces": "No workspaces yet.",
-    "ledgerError": "Could not load the history."
+    "ledgerError": "Could not load the history.",
+    "reserved": "Reserved"
   },
   "adjustForm": {
     "title": "Change balance",
@@ -638,7 +640,17 @@
       "rateLimited": "Too many attempts. Try again shortly.",
       "generic": "Could not create the account. Check the fields and try again."
     },
-    "passwordRule": "{{min}} characters or more"
+    "passwordRule": "{{min}} characters or more",
+    "server": {
+      "title": "This server",
+      "database": "Database",
+      "files": "Files",
+      "engine": "Workflow engine",
+      "email": "Email",
+      "ready": "Ready",
+      "notReady": "Not ready",
+      "notSet": "Not set"
+    }
   },
   "feedback": {
     "title": "Feedback",
@@ -652,27 +664,29 @@
     "tab": {
       "all": "All",
       "new": "New",
-      "triaged": "Triaged",
-      "resolved": "Resolved",
-      "dismissed": "Dismissed"
+      "in_progress": "In progress",
+      "answered": "Answered",
+      "closed": "Closed"
     },
     "status": {
       "new": "New",
-      "triaged": "Triaged",
-      "resolved": "Resolved",
-      "dismissed": "Dismissed"
+      "in_progress": "In progress",
+      "answered": "Answered",
+      "closed": "Closed"
     },
     "action": {
-      "triage": "Triage",
-      "resolve": "Resolve",
-      "dismiss": "Dismiss",
+      "takeUp": "Take up",
+      "answer": "Send answer",
+      "close": "Close",
+      "closeWithoutAnswer": "Close without answer",
       "reopen": "Re-open"
     },
     "toast": {
-      "triaged": "Marked as triaged.",
-      "resolved": "Marked as resolved.",
-      "dismissed": "Dismissed.",
-      "error": "Could not update the submission."
+      "takeUp": "Marked as in progress.",
+      "answer": "Answer sent.",
+      "close": "Closed.",
+      "changed": "Someone wrote on this report after you opened it. Read it, then try again.",
+      "error": "Could not update the report."
     },
     "filterBySource": "Source",
     "filterByType": "Type",
@@ -685,10 +699,12 @@
     },
     "type": {
       "problem": "Problem",
+      "question": "Question",
       "idea": "Idea",
       "praise": "Praise"
     },
     "open": "Open",
+    "answer": "Answer",
     "hasScreenshot": "Screenshot attached",
     "hasRecording": "Recording attached",
     "col": {
@@ -1097,7 +1113,8 @@
     "events": {
       "accessRequest": "A new access request",
       "fxRatePaused": "Online payments are paused because there is no usable exchange rate",
-      "aiUnpriced": "AI is off because the model has no prices"
+      "aiUnpriced": "AI is off because the model has no prices",
+      "question": "A new question"
     },
     "locale": "Language",
     "locales": {
@@ -1129,6 +1146,21 @@
         "past_end_date": "Period is over"
       },
       "daysSince": "Days since"
+    },
+    "stages": {
+      "label": "Plan end stages",
+      "reminder": "Reminder",
+      "beforeEnd": "14, 7 and 1 days before",
+      "ends": "Plan ends",
+      "endDay": "Day 0",
+      "readOnly": "Read only",
+      "readOnlyDays": "30 days",
+      "beforeDeletion": "14, 7 and 1 days before deletion",
+      "deletion": "Deletion list",
+      "deletionDay": "After 30 days",
+      "notRunning": "Not running yet",
+      "workspaces_one": "{{n}} workspace",
+      "workspaces_other": "{{n}} workspaces"
     }
   },
   "feedbackDetail": {
@@ -1151,7 +1183,11 @@
     "effectiveType": "Connection type",
     "rtt": "Round trip",
     "downlink": "Download speed",
-    "openPage": "Open the page"
+    "openPage": "Open the page",
+    "author": {
+      "admin": "Our answer",
+      "sender": "Reply from the sender"
+    }
   },
   "replay": {
     "title": "Recording",
@@ -1292,6 +1328,17 @@
       "safe": "Safe to remove",
       "unregistered": "Not registered"
     }
+  },
+  "pay": {
+    "button": "Pay {{amount}}",
+    "title": "Mark as paid",
+    "confirm": "Mark paid",
+    "cancel": "Cancel",
+    "to": "To",
+    "commissions": "Commissions",
+    "done": "Commissions marked paid.",
+    "selectAll": "Select all confirmed",
+    "select": "Select {{amount}}, {{date}}"
   },
   "platformAdmins": {
     "title": "Platform admins",

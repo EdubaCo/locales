@@ -210,6 +210,17 @@
     "copy": "Make a copy",
     "menu": "Actions for {{name}}",
     "find": "Find a subflow",
-    "draftRevision": "rev {{number}} draft"
+    "draftRevision": "rev {{number}} draft",
+    "comesIn": "Comes in",
+    "goesOut": "Goes out",
+    "publishTitle": "Publish rev {{number}}",
+    "type": {
+      "text": "Text",
+      "number": "Number",
+      "file": "File",
+      "role": "Role",
+      "form": "Form"
+    },
+    "typeAnd": "{{type}}, {{cardinality}}"
   }
 }

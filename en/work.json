@@ -424,6 +424,8 @@
         "reassignedNoActor": "This step was reassigned",
         "takenBack": "{{actor}} took back the previous step",
         "takenBackNoActor": "The previous step was taken back",
+        "reminded": "{{actor}} sent a reminder",
+        "remindedNoActor": "A reminder was sent",
         "sentBack": "{{actor}} sent this step back",
         "sentBackNoActor": "This step was sent back",
         "reason": "Reason: {{reason}}"
@@ -694,6 +696,17 @@
     "handOver": "Hand over",
     "handOverFrom": "Hand over from {{name}}",
     "giveTo": "Give to",
-    "handOverTo": "Hand over to {{name}}"
+    "handOverTo": "Hand over to {{name}}",
+    "requestedBy": "Requested by",
+    "handOverCount_one": "Hand over {{count, number}} to {{name}}",
+    "handOverCount_other": "Hand over {{count, number}} to {{name}}",
+    "handedOver": "Handed over",
+    "handOverFailed": "Not handed over"
+  },
+  "remind": {
+    "button": "Remind",
+    "person": "Remind {{name}}",
+    "sent": "Reminded",
+    "error": "The reminder was not sent. Try again."
   }
 }

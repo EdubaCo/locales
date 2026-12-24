@@ -157,13 +157,13 @@
   "theta": {
     "assignedToMe": "واگذارشده به من",
     "withRequests": "با درخواست‌های من",
-    "scope": "وظیفه‌های چه کسی",
+    "scope": "وظیفه‌های مربوط به چه کسی",
     "late": "دیرشده",
     "done": "انجام‌شده",
     "toTable": "نمایش جدولی",
     "toPane": "نمایش کنار پیش‌نمایش",
-    "lateBy": "{{time}} دیرشده",
-    "openPage": "باز کردن کامل",
+    "lateBy": "با {{time}} تأخیر",
+    "openPage": "باز کردن صفحهٔ کامل",
     "openTask": "باز کردن وظیفه",
     "keysMove": "جابه‌جایی",
     "keysOpen": "باز کردن",
@@ -184,6 +184,15 @@
     "files": "فایل‌ها",
     "openFile": "باز کردن {{name}}",
     "noDone": "هنوز وظیفهٔ انجام‌شده‌ای نیست.",
-    "chooseTask": "وظیفه‌ای در این‌جا باز نیست."
+    "chooseTask": "وظیفه‌ای در این‌جا باز نیست.",
+    "approveSeveral": "تأیید چند مورد",
+    "approveAll_one": "می‌توان {{count, number}} مورد را اینجا تأیید کرد",
+    "approveAll_other": "همهٔ {{count, number}} موردی که می‌توان اینجا تأیید کرد",
+    "approveCount_one": "تأیید {{count, number}} مورد",
+    "approveCount_other": "تأیید {{count, number}} مورد",
+    "approveCancel": "انصراف",
+    "approveClose": "بستن",
+    "decideThere": "در صفحهٔ خودش تصمیم‌گیری می‌شود",
+    "approve": "تأیید"
   }
 }

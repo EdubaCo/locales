@@ -994,9 +994,17 @@
     },
     "publish": {
       "title": "Publish version {{number}}",
-      "running_one": "{{n}} already running stays on version {{number}}",
-      "running_other": "{{n}} already running stay on version {{number}}",
-      "show": "Show"
+      "running_one": "{{n}} already running stays on the version it started on",
+      "running_other": "{{n}} already running stay on the version they started on",
+      "show": "Show",
+      "since": "Changed since version {{number}}",
+      "added": "{{name}} added",
+      "removed": "{{name}} removed",
+      "changed": "{{name}} changed",
+      "renamed": "{{was}} is now {{name}}",
+      "who": "{{name}}: {{who}}, was {{was}}",
+      "time": "{{name}} has {{time}}, was {{was}}",
+      "noLimit": "no time limit"
     },
     "listGap": ". ",
     "groupAtOnce": "{{name}}, all at once",
