@@ -340,8 +340,8 @@
     "table": {
       "date": "تاریخ",
       "reason": "شرح",
-      "status": "وضعیت",
-      "amount": "مبلغ"
+      "amount": "مبلغ",
+      "balance": "مانده"
     },
     "kind": {
       "grant": "اعطا",
@@ -367,7 +367,8 @@
     "search": "جست‌وجوی فضای کاری",
     "workspaces": "فضاهای کاری",
     "noWorkspaces": "هنوز فضای کاری‌ای نیست.",
-    "ledgerError": "تاریخچه بارگذاری نشد."
+    "ledgerError": "تاریخچه بارگذاری نشد.",
+    "reserved": "رزروشده"
   },
   "adjustForm": {
     "title": "تغییر موجودی",

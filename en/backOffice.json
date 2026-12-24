@@ -340,8 +340,8 @@
     "table": {
       "date": "When",
       "reason": "What",
-      "status": "Status",
-      "amount": "Amount"
+      "amount": "Amount",
+      "balance": "Balance"
     },
     "kind": {
       "grant": "Grant",
@@ -367,7 +367,8 @@
     "search": "Find a workspace",
     "workspaces": "Workspaces",
     "noWorkspaces": "No workspaces yet.",
-    "ledgerError": "Could not load the history."
+    "ledgerError": "Could not load the history.",
+    "reserved": "Reserved"
   },
   "adjustForm": {
     "title": "Change balance",
