@@ -54,5 +54,13 @@
       "packCertified": "گواهی‌شده",
       "packDraft": "پیش‌نویس"
     }
+  },
+  "theta": {
+    "step": {
+      "branding": "نشان شما",
+      "people": "همکاران",
+      "workflow": "نخستین گردش‌کار"
+    },
+    "later": "بعداً"
   }
 }

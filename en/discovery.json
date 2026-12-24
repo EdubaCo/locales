@@ -53,5 +53,12 @@
     "status": "Status",
     "contactSales": "Contact us"
   },
-  "pageLabel": "Tenant discovery"
+  "pageLabel": "Tenant discovery",
+  "theta": {
+    "title": "Where do you work?",
+    "inputLabel": "Work email or workspace name",
+    "askNew": "Ask for a new workspace",
+    "chooseTitle": "Choose a workspace",
+    "another": "Use another email"
+  }
 }

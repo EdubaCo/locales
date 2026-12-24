@@ -107,5 +107,17 @@
       "denied": "You do not have permission to adopt a new version.",
       "generic": "Failed to adopt the new version. Try again."
     }
+  },
+  "theta": {
+    "all": "All",
+    "behind": "Behind",
+    "company": "Company",
+    "standard": "Standard",
+    "workTo": "We work to",
+    "newest": "Newest",
+    "find": "Find a standard",
+    "adopt": "Adopt {{version}}",
+    "adoptTitle": "Adopt {{name}}",
+    "close": "Close"
   }
 }

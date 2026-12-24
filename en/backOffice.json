@@ -4,14 +4,13 @@
     "paymentsAttention": "The exchange rate needs your attention",
     "title": "Back office",
     "back": "Back to app",
-    "groupBilling": "Billing",
     "groupSupport": "Support",
-    "plans": "Plans",
-    "tenants": "Subscriptions",
+    "plans": "Plan catalog",
+    "tenants": "Workspaces",
     "wallets": "Wallets",
     "affiliates": "Affiliates",
     "referralProgram": "Referral program",
-    "feedback": "Feedback inbox",
+    "feedback": "Docs feedback",
     "feedbackNewCount": "{{count}} new submission",
     "feedbackNewCount_other": "{{count}} new submissions",
     "emailLog": "Outgoing email",
@@ -28,35 +27,23 @@
     "accessRequestsPendingCount_other": "{{count}} pending requests",
     "notifications": "Notifications",
     "planEnd": "Plan end",
-    "feedbackSettings": "Feedback",
+    "feedbackSettings": "Feedback settings",
+    "groupCustomers": "Customers",
+    "groupMoney": "Money",
+    "menu": "Open menu",
     "blockUsage": "Block usage"
   },
   "plans": {
     "title": "Plan catalog",
-    "subtitle": "Manage the plans tenants can subscribe to.",
     "newPlan": "New plan",
-    "empty": "No plans yet. Create the first plan to get started.",
+    "empty": "No plans yet.",
     "error": "Could not load plans.",
     "free": "Free",
-    "table": {
-      "plan": "Plan",
-      "tier": "Tier",
-      "price": "Price",
-      "interval": "Interval",
-      "visibility": "Visibility",
-      "status": "Status",
-      "actions": "Actions"
-    },
     "tier": {
       "trial": "Trial",
       "starter": "Starter",
       "professional": "Professional",
       "enterprise": "Enterprise"
-    },
-    "interval": {
-      "monthly": "Monthly",
-      "annual": "Annual",
-      "custom": "Custom"
     },
     "visibility": {
       "public": "Public",
@@ -73,14 +60,16 @@
       "retire": "Retire"
     },
     "caps": {
-      "unlimited": "Unlimited",
-      "publishedWorkflows": "Published workflows",
-      "runsPerMonth": "Runs / month",
-      "storageGb": "Storage (GB)",
+      "unlimited": "No limit",
+      "publishedWorkflows": "Workflows",
+      "runsPerMonth": "Runs a month",
+      "storageGb": "Files",
       "seats": "Seats",
-      "databaseGb": "Database (GB)",
-      "aiAllowance": "AI allowance (US$ / month)",
-      "tierDefault": "Tier default"
+      "databaseGb": "Database",
+      "aiAllowance": "AI credit a month",
+      "tierDefault": "Tier default",
+      "byDefault": "{{value}} by default",
+      "gb": "{{value}} GB"
     },
     "retire": {
       "title": "Retire plan",
@@ -94,66 +83,75 @@
       "retired": "Plan “{{name}}” retired.",
       "error": "Something went wrong. Please try again.",
       "codeExists": "A plan with that code already exists."
-    }
+    },
+    "notFound": "This plan does not exist.",
+    "agreed": "Agreed",
+    "yes": "Yes",
+    "no": "No",
+    "per": {
+      "monthly": "a month",
+      "annual": "a year",
+      "custom": "by contract"
+    },
+    "facts": {
+      "code": "Code",
+      "plan": "Plan",
+      "price": "Price",
+      "tier": "Tier",
+      "visibility": "Visibility",
+      "status": "Status",
+      "referral": "Earns referral rewards",
+      "credit": "Payable with account credit"
+    },
+    "retiredList": "Retired:"
   },
   "planForm": {
     "createTitle": "New plan",
-    "editTitle": "Edit plan",
     "code": "Code",
-    "codeHint": "Stable identifier — lowercase letters, digits, hyphens. Immutable once created.",
+    "codeHint": "Lowercase letters, digits and hyphens. It cannot change later.",
     "codeInvalid": "Use lowercase letters, digits, hyphens or underscores.",
     "name": "Name",
     "description": "Description",
-    "optional": "Optional",
     "tier": "Tier",
-    "interval": "Interval",
     "price": "Price",
-    "priceHint": "Amount in the major currency unit (e.g. 49.00). 0 for a free / trial plan.",
     "priceInvalid": "Enter a valid, non-negative amount.",
     "currency": "Currency",
     "visibility": "Visibility",
     "status": "Status",
-    "sortOrder": "Sort order",
-    "limits": "Limits",
-    "limitsHint": "Leave a field blank for unlimited. On Starter and Professional, a blank storage or database cap uses the tier default. A blank AI allowance always uses the tier default.",
-    "aiFeatures": "AI features",
+    "sortOrder": "Order",
+    "limits": "How much",
     "aiFeaturesHint": "A workspace gets these when the plan is next assigned to it.",
     "referralEligible": "Earns referral rewards",
     "creditEligible": "Payable with account credit",
-    "cancel": "Cancel",
     "create": "Create plan",
-    "save": "Save changes"
+    "save": "Save changes",
+    "tierHint": "It cannot change later.",
+    "per": "Per",
+    "features": "What is in it",
+    "selling": "Selling",
+    "gb": "GB"
   },
   "tenants": {
-    "title": "Tenant subscriptions",
-    "subtitle": "Assign a plan and record manual payments for a tenant.",
-    "newTenant": "New tenant",
-    "selectTenant": "Tenant",
+    "title": "Workspaces",
+    "newTenant": "New workspace",
     "selectPlaceholder": "Select…",
-    "error": "Could not load tenants.",
-    "currentPlan": "Current subscription",
-    "noSubscription": "This tenant has no active subscription.",
+    "error": "Could not load the workspaces.",
+    "noSubscription": "No active subscription.",
     "plan": "Plan",
-    "snapshotPrice": "Snapshot price",
-    "period": "Period",
     "status": "Status",
-    "assign": "Assign / change plan",
-    "assignPlan": "Plan",
     "assignStatus": "Initial status",
     "assignSubmit": "Assign plan",
     "noActivePlans": "No active plans to assign. Create or activate a plan first.",
-    "changeStatus": "Change status",
     "statusSubmit": "Update status",
-    "recordPayment": "Record payment",
-    "details": "Tenant details",
+    "recordPayment": "Record a payment",
     "edit": "Edit",
     "reprovision": "Re-run provisioning",
-    "suspend": "Suspend",
+    "suspend": "Suspend…",
     "unsuspend": "Unsuspend",
     "subStatus": {
       "trial": "Trial",
       "active": "Active",
-      "past_due": "Past due",
+      "past_due": "Payment late",
       "suspended": "Suspended",
       "canceled": "Canceled"
     },
@@ -162,14 +160,13 @@
       "trial": "Trial"
     },
     "tenantStatus": {
-      "pending": "Pending",
-      "active": "Active",
+      "pending": "Not set up",
+      "active": "Working",
       "suspended": "Suspended",
       "offboarding": "Offboarding"
     },
     "connector": {
-      "title": "Database connector",
-      "byoHint": "Point this tenant at your own Postgres instance instead of the managed database.",
+      "title": "Database",
       "mode": "Mode",
       "modeValue": {
         "managed": "Managed",
@@ -186,7 +183,6 @@
       "provider": "Provider",
       "validatedAt": "Last validated",
       "never": "Never",
-      "none": "No connector configured yet.",
       "form": {
         "host": "Host",
         "port": "Port",
@@ -195,51 +191,50 @@
         "password": "Password",
         "sslmode": "SSL mode",
         "sslmodeValue": {
-          "disable": "Disable",
           "require": "Require",
           "verify-ca": "Verify CA",
           "verify-full": "Verify full"
         },
         "submit": "Save connector",
         "invalid": "Fill in host, port, database, user and password."
-      }
+      },
+      "ownTitle": "Connect their own database"
     },
     "suspendConfirm": {
-      "title": "Suspend tenant",
-      "body": "Suspend “{{name}}”? Its users will immediately lose access until it's unsuspended.",
-      "confirm": "Suspend tenant",
+      "title": "Suspend workspace",
+      "body": "Suspend “{{name}}”? Its people lose access at once, until you unsuspend it.",
+      "confirm": "Suspend workspace",
       "cancel": "Cancel"
     },
     "reprovisionConfirm": {
       "title": "Re-run provisioning",
-      "body": "Re-run managed provisioning for “{{name}}”? If any step fails partway through, its database is rolled back and dropped — this can affect a tenant that's already in use. Only do this to finish setting up a tenant that failed provisioning.",
+      "body": "Run setup again for “{{name}}”? If a step fails, its database is dropped, even when the workspace is in use. Do this only to finish a workspace whose setup failed.",
       "confirm": "Re-run provisioning",
       "cancel": "Cancel"
     },
     "toast": {
       "assigned": "Plan assigned.",
-      "statusChanged": "Subscription status updated.",
+      "statusChanged": "Subscription updated.",
       "paymentRecorded": "Payment recorded.",
       "paymentReversed": "Payment reversed.",
       "error": "Something went wrong. Please try again.",
       "notPurchasable": "That plan is not purchasable (it must be active).",
       "illegalTransition": "That status change is not allowed.",
-      "created": "Tenant “{{name}}” created.",
-      "provisionFailed": "Tenant “{{name}}” was created but provisioning failed. It won't be usable until provisioning is retried.",
-      "slugExists": "That slug is already in use.",
-      "slugReserved": "That slug is reserved.",
-      "updated": "Tenant “{{name}}” updated.",
-      "suspended": "Tenant “{{name}}” suspended.",
-      "unsuspended": "Tenant “{{name}}” unsuspended.",
-      "provisioned": "Provisioning re-run for “{{name}}”.",
-      "connectorConfigured": "Database connector updated.",
-      "connectorFailed": "Connector validation failed — see the status above for details.",
+      "created": "Workspace “{{name}}” created.",
+      "provisionFailed": "Workspace “{{name}}” was created, but its setup failed. Run the setup again before anyone uses it.",
+      "slugExists": "That address is already in use.",
+      "slugReserved": "That address is reserved.",
+      "updated": "Workspace “{{name}}” updated.",
+      "suspended": "Workspace “{{name}}” suspended.",
+      "unsuspended": "Workspace “{{name}}” unsuspended.",
+      "provisioned": "Setup of “{{name}}” ran again.",
+      "connectorConfigured": "Database connected.",
+      "connectorFailed": "Could not connect to that database. The reason is under Database.",
       "userCreated": "User {{email}} created."
     },
     "addUser": "Add user",
     "userForm": {
       "title": "Add user",
-      "sub": "Create a user in this tenant's database.",
       "name": "Display name",
       "namePlaceholder": "Full name",
       "email": "Email",
@@ -253,13 +248,11 @@
     },
     "admins": {
       "title": "Administrators",
-      "hint": "Use these when an administrator of this workspace is locked out. Each action signs them out everywhere, is recorded in the security log, and they are told by e-mail.",
+      "hint": "For an admin who is locked out. Each action signs them out everywhere, is recorded in the security log, and they are told by e-mail.",
       "empty": "This workspace has no active administrator.",
       "loadError": "Could not load the administrators.",
       "table": {
-        "name": "Administrator",
-        "mfa": "Two-step verification",
-        "actions": "Actions"
+        "mfa": "Two-step verification"
       },
       "mfaOn": "On",
       "mfaOff": "Off",
@@ -273,26 +266,46 @@
         "mfaReset": "Two-step verification reset for {{name}}. They were signed out and told by e-mail.",
         "mfaNotOn": "{{name}} no longer has two-step verification on.",
         "error": "Something went wrong. Nothing was changed."
-      }
-    }
+      },
+      "menu": "Actions for {{name}}"
+    },
+    "find": "Find a workspace",
+    "filter": "Show",
+    "filterAll": "All",
+    "empty": "No workspaces yet.",
+    "noMatch": "No workspace matches.",
+    "loadError": "Could not load this workspace.",
+    "notFound": "This workspace does not exist.",
+    "name": "Workspace",
+    "address": "Address",
+    "tier": "Tier",
+    "opened": "Opened",
+    "openRow": "Open {{name}}",
+    "openWorkspace": "Open their workspace",
+    "subscription": "Subscription",
+    "paidUntil": "Paid until",
+    "since": "since {{date}}",
+    "assignAgain": "{{name}}, assign again",
+    "ownDatabase": "Own database and storage",
+    "ownDatabaseHint": "Enterprise workspaces always can. Turn this on to let a smaller plan connect its own servers.",
+    "limits": "Limits",
+    "stopping": "Stopping"
   },
   "tenantForm": {
-    "createTitle": "New tenant",
-    "editTitle": "Edit tenant",
+    "createTitle": "New workspace",
+    "editTitle": "Edit workspace",
     "slug": "Slug",
-    "slugHint": "Subdomain identifier — lowercase letters, digits, hyphens.",
+    "slugHint": "The first part of the workspace's web address. Lowercase letters, digits and hyphens.",
     "slugInvalid": "Use lowercase letters, digits or hyphens; don't start or end with a hyphen.",
     "name": "Name",
     "tier": "Tier",
     "cancel": "Cancel",
-    "create": "Create tenant",
-    "save": "Save changes",
-    "byoAllowed": "Allow own database and storage (BYO)",
-    "byoAllowedHint": "Enterprise tenants always can. Turn this on to let a tenant on a smaller plan connect its own servers."
+    "create": "Create workspace",
+    "save": "Save changes"
   },
   "payments": {
     "title": "Payments",
-    "empty": "No payments recorded for this tenant.",
+    "empty": "No payments recorded for this workspace.",
     "table": {
       "date": "Date",
       "amount": "Amount",
@@ -307,8 +320,7 @@
     "reverse": "Reverse"
   },
   "paymentForm": {
-    "title": "Record manual payment",
-    "subtitle": "Records an offline payment and emits a payment.recorded event.",
+    "title": "Record a payment",
     "amount": "Amount",
     "amountInvalid": "Enter an amount greater than zero.",
     "currency": "Currency",
@@ -319,25 +331,17 @@
     "submit": "Record payment"
   },
   "wallet": {
-    "title": "Account credit wallets",
-    "subtitle": "View a tenant's credit balance and grant or deduct credit with a reason.",
-    "selectTenant": "Tenant",
-    "selectPlaceholder": "Select…",
-    "tenantsError": "Could not load tenants.",
-    "balance": "Wallet balance",
+    "title": "Wallets",
+    "tenantsError": "Could not load workspaces.",
     "balanceError": "Could not load the wallet balance.",
-    "spendable": "Spendable",
-    "pending": "Pending",
-    "adjust": "Adjust credit",
-    "history": "Ledger history",
-    "historyEmpty": "No ledger entries for this tenant yet.",
+    "spendable": "To spend",
+    "pending": "Waiting",
+    "adjust": "Change balance",
     "table": {
-      "date": "Date",
-      "type": "Type",
-      "source": "Source",
-      "amount": "Amount",
+      "date": "When",
+      "reason": "What",
       "status": "Status",
-      "reason": "Reason"
+      "amount": "Amount"
     },
     "kind": {
       "grant": "Grant",
@@ -359,11 +363,14 @@
     "toast": {
       "adjusted": "Credit adjusted.",
       "error": "Something went wrong. Please try again."
-    }
+    },
+    "search": "Find a workspace",
+    "workspaces": "Workspaces",
+    "noWorkspaces": "No workspaces yet.",
+    "ledgerError": "Could not load the history."
   },
   "adjustForm": {
-    "title": "Adjust account credit",
-    "subtitle": "Grant or deduct credit. Every adjustment requires a reason and is audited.",
+    "title": "Change balance",
     "direction": "Direction",
     "grant": "Grant",
     "deduct": "Deduct",
@@ -375,30 +382,21 @@
       "goodwill": "Goodwill"
     },
     "reason": "Reason",
-    "required": "Required",
-    "reasonPlaceholder": "Why is this adjustment being made?",
     "reasonRequired": "A reason is required for every adjustment.",
     "cancel": "Cancel",
-    "submit": "Post adjustment"
+    "submit": "Post adjustment",
+    "close": "Close"
   },
   "affiliates": {
     "title": "Affiliates",
-    "subtitle": "Manage affiliates, their codes and commission rules, statements, attributions and fraud holds.",
     "tabs": {
       "affiliates": "Affiliates",
       "attributions": "Attributions",
       "fraud": "Fraud review"
     },
-    "listTitle": "Affiliates",
     "new": "New affiliate",
     "empty": "No affiliates yet. Create the first affiliate to get started.",
     "error": "Could not load affiliates.",
-    "table": {
-      "name": "Name",
-      "email": "Contact email",
-      "status": "Status",
-      "actions": "Actions"
-    },
     "status": {
       "active": "Active",
       "paused": "Paused",
@@ -415,7 +413,6 @@
     "form": {
       "createTitle": "New affiliate",
       "editTitle": "Edit affiliate",
-      "subtitle": "A marketer profile. Payout coordinates are a v1 placeholder (no rails).",
       "name": "Name",
       "nameRequired": "A name is required.",
       "email": "Contact email",
@@ -423,19 +420,25 @@
       "status": "Status",
       "cancel": "Cancel",
       "save": "Save"
-    }
+    },
+    "toPay": "{{amount}} to pay"
   },
   "statement": {
-    "title": "Statement",
-    "owed": "Owed",
-    "pending": "Pending",
-    "paid": "Paid",
-    "reversed": "Reversed"
+    "owed": "To pay",
+    "pending": "Waiting",
+    "paid": "Paid so far",
+    "reversed": "Reversed",
+    "held": "Held",
+    "workspaces": "Workspaces they brought",
+    "earned": "Earned",
+    "heldNotice_one": "{{n}} commission is held for review: {{amount}}.",
+    "heldNotice_other": "{{n}} commissions are held for review: {{amount}}.",
+    "look": "Look",
+    "showAll": "Show all"
   },
   "codes": {
-    "title": "Referral codes",
+    "title": "Codes and rates",
     "issue": "Issue code",
-    "empty": "No codes issued yet.",
     "status": {
       "active": "Active",
       "disabled": "Disabled"
@@ -445,13 +448,9 @@
     }
   },
   "rules": {
-    "cardTitle": "Commission rules",
     "add": "Add rule",
-    "empty": "No commission rules yet.",
-    "default": "Default",
     "override": "Override",
     "title": "New commission rule",
-    "subtitle": "How this affiliate earns on a referred tenant's qualifying payments.",
     "type": "Type",
     "types": {
       "oneTime": "One-time",
@@ -477,6 +476,14 @@
     "toast": {
       "created": "Commission rule created.",
       "error": "Could not create the rule."
+    },
+    "summary": {
+      "oneTime": "{{value}} once",
+      "recurring_one": "{{rate}} for {{n}} payment",
+      "recurring_other": "{{rate}} for {{n}} payments",
+      "lifetime": "{{rate}} for life",
+      "stepwise": "Stepwise",
+      "stepwiseUpTo": "Up to {{rate}}"
     }
   },
   "ledger": {
@@ -504,11 +511,11 @@
   "attributions": {
     "title": "Attributions",
     "subtitle": "First-touch referral attributions, newest first.",
-    "empty": "No attributions yet.",
+    "empty": "No sign-ups yet.",
     "table": {
-      "tenant": "Referred tenant",
+      "tenant": "Workspace",
       "referrer": "Referrer",
-      "date": "Attributed"
+      "date": "Joined"
     },
     "referrerType": {
       "affiliate": "Affiliate",
@@ -517,7 +524,6 @@
   },
   "fraud": {
     "title": "Fraud review",
-    "subtitle": "Commission entries held for review — release after checking.",
     "empty": "Nothing held for review.",
     "table": {
       "date": "Held",
@@ -527,7 +533,6 @@
     },
     "release": "Release",
     "holdTitle": "Hold for review",
-    "holdSubtitle": "Freeze this pending commission for fraud review. A reason is required and audited.",
     "reason": "Reason",
     "reasonPlaceholder": "Why is this being held?",
     "reasonRequired": "A reason is required.",
@@ -539,17 +544,16 @@
   },
   "program": {
     "title": "Referral program",
-    "subtitle": "Configure the customer reward model, default commission rule, controls and step schedules.",
     "save": "Save",
     "toast": {
       "saved": "Program configuration saved.",
       "error": "Something went wrong. Please try again."
     },
     "rewardModel": {
-      "title": "Customer reward model",
-      "sub": "How an existing tenant is rewarded for a successful referral.",
-      "flatCredit": "Flat credit",
-      "tieredDiscount": "Tiered discount"
+      "title": "What the workspace gets",
+      "flatCredit": "Same each time",
+      "tieredDiscount": "More for more",
+      "kind": "Kind"
     },
     "flatCredit": {
       "amount": "Credit amount"
@@ -561,36 +565,32 @@
       "window": "Validity window",
       "windowNone": "No window",
       "windowRolling": "Rolling duration",
-      "windowCampaign": "Campaign end date"
+      "windowCampaign": "Campaign end date",
+      "atLeast": "{{n}} or more"
     },
     "defaultRule": {
       "title": "Default commission rule",
-      "sub": "Applied to a new affiliate that has no rule of its own.",
       "type": "Type",
       "none": "None"
     },
     "controls": {
-      "title": "Controls",
-      "holdWindow": "Hold window (days)",
+      "title": "When it counts",
+      "holdWindow": "New workspace must stay paid for",
       "velocityWindow": "Velocity window (hours)",
       "velocityAffiliate": "Max affiliate rewards / window",
-      "velocityTenant": "Max tenant rewards / window"
+      "velocityTenant": "Max tenant rewards / window",
+      "days": "days"
     },
     "eligiblePlans": {
-      "title": "Referral-eligible plans",
-      "sub": "Only payments on these plans trigger a reward.",
+      "title": "Who can take part",
       "empty": "No plans yet.",
-      "eligible": "Eligible",
       "toast": "Plan updated."
     },
     "steps": {
       "title": "Step schedules",
-      "sub": "Shared N → value tiers used by stepwise commission and tiered discount.",
       "name": "Name",
       "cap": "Cap (%)",
       "tiers": "Tiers",
-      "tiersLabel": "tiers",
-      "capLabel": "Cap {{pct}}%",
       "minReferrals": "Min referrals",
       "percent": "Percent (%)",
       "addTier": "Add tier",
@@ -601,19 +601,17 @@
     }
   },
   "adminAuth": {
-    "title": "Back office sign-in",
-    "subtitle": "Platform administrators only",
+    "title": "Back office",
     "email": "Email",
     "password": "Password",
     "signIn": "Sign in",
     "signingIn": "Signing in…",
-    "mfaPrompt": "Enter the 6-digit code from your authenticator app.",
     "enrollTitle": "Set up two-factor authentication",
     "enrollBody": "Scan the QR code with your authenticator app, or type the secret below into it, then enter the generated code.",
     "qrLabel": "QR code to scan with your authenticator app",
     "copySecret": "Copy secret",
     "secretCopied": "Secret copied.",
-    "code": "Authentication code",
+    "code": "Authenticator code",
     "verify": "Verify",
     "verifying": "Verifying…",
     "error": {
@@ -621,28 +619,28 @@
       "rateLimited": "Too many attempts. Try again shortly.",
       "invalidCode": "Invalid or expired code.",
       "generic": "Could not sign in. Try again in a moment."
-    }
+    },
+    "language": "Language",
+    "version": "Version"
   },
   "adminSetup": {
-    "title": "Set up the operator account",
-    "subtitle": "One-time setup. This page disappears once an operator exists.",
+    "title": "Set up this server",
     "token": "Setup token",
     "tokenHint": "The APP_ADMIN_SETUP_TOKEN value, or the token printed once in the api log at startup.",
     "name": "Name",
-    "email": "Email",
+    "email": "Your email",
     "password": "Password",
-    "passwordHint": "At least 12 characters.",
-    "submit": "Create operator account",
+    "submit": "Create the first operator",
     "submitting": "Creating…",
     "error": {
       "invalidToken": "That setup token is not correct.",
       "rateLimited": "Too many attempts. Try again shortly.",
       "generic": "Could not create the account. Check the fields and try again."
-    }
+    },
+    "passwordRule": "{{min}} characters or more"
   },
   "feedback": {
     "title": "Feedback",
-    "subtitle": "Triage the change requests and corrections readers submit from the documentation.",
     "filterByArticle": "Filter by article",
     "articlePlaceholder": "Filter by article slug…",
     "apply": "Apply",
@@ -691,11 +689,18 @@
     },
     "open": "Open",
     "hasScreenshot": "Screenshot attached",
-    "hasRecording": "Recording attached"
+    "hasRecording": "Recording attached",
+    "col": {
+      "page": "Page",
+      "message": "What they said",
+      "type": "Type",
+      "status": "Status",
+      "when": "When",
+      "actions": "Actions"
+    }
   },
   "emailLog": {
     "title": "Outgoing email",
-    "subtitle": "Every message the app handed to the mail server, with its status and any error.",
     "note": "“Sent” means the mail server accepted the message, not that it reached the inbox. “Bounced” means a permanent delivery failure was reported afterwards.",
     "empty": "No email matches these filters.",
     "error": "Could not load the email log.",
@@ -733,28 +738,23 @@
       "status": "Status",
       "recipient": "Recipient",
       "kind": "Kind",
-      "tenant": "Workspace",
-      "detail": "Detail"
+      "tenant": "Workspace"
     }
   },
   "packModeration": {
     "title": "Pack moderation",
-    "subtitle": "Review public marketplace submissions before they go live.",
-    "empty": "No submissions match this filter.",
+    "empty": "No submissions here.",
     "error": "Could not load the moderation queue.",
     "tab": {
-      "pending": "Pending",
+      "pending": "Waiting",
       "certified": "Certified",
-      "rejected": "Rejected",
+      "rejected": "Refused",
       "none": "Unsubmitted"
     },
     "table": {
-      "pack": "Pack",
       "publisher": "Publisher",
       "visibility": "Visibility",
-      "submitted": "Submitted",
-      "status": "Status",
-      "actions": "Actions"
+      "submitted": "Sent"
     },
     "visibility": {
       "private": "Private",
@@ -763,48 +763,44 @@
     },
     "status": {
       "none": "Unsubmitted",
-      "pending": "Pending",
+      "pending": "Waiting",
       "certified": "Certified",
-      "rejected": "Rejected"
+      "rejected": "Refused"
     },
-    "rejectionReasonLabel": "Rejection reason",
+    "rejectionReasonLabel": "Note to the author",
     "certify": "Certify",
-    "reject": "Reject",
-    "rejectTitle": "Reject submission",
-    "rejectSubtitle": "The publisher will see this reason on their publish history.",
-    "reason": "Reason",
-    "reasonPlaceholder": "Explain why this submission was rejected…",
+    "reject": "Refuse",
+    "rejectTitle": "Refuse submission",
+    "reason": "Note to the author",
+    "reasonPlaceholder": "Why is it refused?",
     "reasonRequired": "A reason is required.",
     "cancel": "Cancel",
-    "confirmReject": "Reject submission",
+    "confirmReject": "Refuse submission",
     "toast": {
       "certified": "Pack certified.",
-      "rejected": "Pack rejected.",
+      "rejected": "Pack refused.",
       "error": "Could not update the submission."
     }
   },
   "invoices": {
     "title": "Invoices",
-    "subtitle": "Record and track manual invoices for tenants or the platform.",
     "newInvoice": "New invoice",
-    "filterByTenant": "Filter by tenant",
-    "allTenants": "All tenants",
     "platformWide": "Platform-wide",
     "empty": "No invoices recorded yet.",
     "error": "Could not load invoices.",
     "table": {
-      "id": "ID",
-      "tenant": "Tenant",
+      "id": "Number",
+      "tenant": "Workspace",
       "amount": "Amount",
-      "dueDate": "Due date",
+      "dueDate": "Due",
       "status": "Status",
-      "notes": "Notes",
-      "actions": "Actions"
+      "notes": "For"
     },
     "status": {
       "paid": "Paid",
-      "overdue": "Overdue",
-      "unpaid": "Unpaid"
+      "unpaid": "Not paid",
+      "overdue_one": "{{count}} day late",
+      "overdue_other": "{{count}} days late"
     },
     "actions": {
       "edit": "Edit"
@@ -818,31 +814,40 @@
       "net": "Net {{amount}}",
       "credit": "Wallet credit {{amount}}",
       "vat": "VAT ({{percent}}%) {{amount}}"
-    }
+    },
+    "filter": {
+      "all": "All",
+      "overdue": "Late",
+      "unpaid": "Not paid",
+      "paid": "Paid"
+    },
+    "search": "Find an invoice",
+    "noMatch": "No matching invoices.",
+    "unpaidTotal": "Not paid yet"
   },
   "invoiceForm": {
     "createTitle": "New invoice",
     "editTitle": "Edit invoice",
-    "tenant": "Tenant",
+    "tenant": "Workspace",
     "amount": "Amount",
     "amountInvalid": "Enter an amount greater than zero.",
     "currency": "Currency",
     "markPaid": "Mark as paid",
-    "dueDate": "Due date",
-    "optional": "Optional",
-    "notes": "Notes",
+    "dueDate": "Due",
+    "notes": "For",
     "cancel": "Cancel",
     "create": "Record invoice",
     "save": "Save changes",
     "credit": "Covered by wallet credit",
     "creditInvalid": "Enter an amount between zero and the invoice amount.",
-    "vatHint": "VAT is added on the rest, at the rate set on the Payments page. This does not take credit out of the wallet."
+    "creditTip": "VAT is charged on the rest. This does not take credit out of the wallet.",
+    "vat": "VAT, {{percent}}%",
+    "toPay": "To pay",
+    "close": "Close"
   },
   "ai": {
     "title": "AI and credit",
-    "sub": "The model, endpoint and key that every workspace without its own AI configuration falls back to.",
-    "section": "Platform default",
-    "sectionSub": "Used only by workspaces whose plan includes AI and that have not set a model of their own.",
+    "section": "Eduba AI",
     "tenantsOptIn": "Each workspace still turns AI on from its own Settings → AI page.",
     "save": "Save changes",
     "saved": "AI default saved.",
@@ -850,23 +855,24 @@
     "credit": {
       "loadError": "Could not load AI credit.",
       "prices": {
-        "title": "Prices",
-        "sub": "What the supplier charges for the model, in US dollars per million tokens, and what you add on top.",
+        "title": "Price per million tokens (USD)",
         "needsModel": "Choose a platform model above and save it first.",
         "needsPrices": "AI on the platform key is off until you save prices for {{model}}.",
-        "input": "Input price",
-        "output": "Output price",
-        "markup": "Markup (%)",
+        "input": "Input",
+        "output": "Output",
+        "markup": "We add (%)",
         "reported": "Use the cost the supplier reports",
         "reportedHint": "Some suppliers, such as OpenRouter, send the exact cost with each reply. When they don't, the prices above are used.",
         "invalid": "Enter a number from 0 to 1,000.",
         "save": "Save prices",
         "saved": "Prices saved.",
-        "saveError": "Couldn't save the prices. Please try again."
+        "saveError": "Couldn't save the prices. Please try again.",
+        "token": "Tokens",
+        "pay": "We pay",
+        "customer": "Customer pays"
       },
       "month": {
-        "title": "AI on the platform key",
-        "sub": "{{month}}, all workspaces",
+        "title": "This month",
         "cost": "Supplier cost",
         "charged": "Charged to workspaces",
         "unspent": "Unused purchased credit"
@@ -891,119 +897,120 @@
         "insufficient": "This workspace has less purchased credit than that.",
         "error": "Couldn't change the credit. Please try again."
       }
-    }
+    },
+    "loadError": "Could not load the AI settings."
   },
   "connectorEgress": {
     "title": "Connector network",
-    "sub": "Which servers on private networks connectors and tenants' own storage may reach.",
-    "section": "Private hosts",
-    "sectionSub": "Connectors and a tenant's own storage never reach a private, loopback or link-local address, such as a server on an office network, unless the server is listed here.",
-    "hostsLabel": "Allowed private hosts",
-    "hostsHint": "One per line: a name such as mail.lan.example.com, an address such as 10.0.0.25, host:port, or *.lan.example.com for every subdomain. The host must also be in the allowed hosts of the connector’s secret.",
+    "section": "Private addresses connectors may reach",
+    "hostsLabel": "Host name",
+    "hostsHint": "A name such as mail.lan.example.com, an address such as 10.0.0.25, host:port, or *.lan.example.com for every subdomain. The host must also be in the allowed hosts of the connector’s secret.",
     "invalid": "Not a valid host: {{hosts}}",
-    "applies": "Changes reach every connector within 5 minutes.",
-    "save": "Save changes",
-    "saved": "Connector network saved.",
-    "saveError": "Couldn't save your changes. Please try again."
+    "saved": "Saved. It reaches every connector within 5 minutes.",
+    "saveError": "Couldn't save your changes. Please try again.",
+    "allow": "Allow",
+    "remove": "Remove {{host}}",
+    "empty": "No private address is allowed.",
+    "loadError": "Could not load the connector network."
   },
   "onlinePayments": {
     "title": "Payments",
-    "sub": "The exchange rate online payments use, and what is added on top.",
     "loading": "Loading payments",
     "loadError": "Could not load the payment settings. Refresh the page to try again.",
     "rate": {
-      "title": "US dollar rate",
-      "sub": "Measured every minute from the USDT market on Nobitex.",
       "state": {
         "live": "Live",
         "last_live": "Last live rate",
         "paused": "Paused"
       },
-      "market": "Market rate per dollar",
-      "withMarkup": "With the markup",
-      "toman": "{{value}} Toman",
       "measuredAt": "Last measured with active trading: {{time}}",
       "noRate": "No rate has been measured yet. Rates are collected while FX_RATE_ENABLED is on in the worker.",
       "stale": "No rate with active trading since {{time}}. No online price is offered until trading is measured again.",
-      "held": "A rate of {{value}} Toman was measured at {{time}}, far from the last rate. It is not used until you accept it.",
+      "held": "A new rate of {{value}} Toman is held back, measured {{time}}.",
       "accept": "Use this rate",
-      "acceptError": "That rate is no longer waiting. Check the current rate and try again."
+      "acceptError": "That rate is no longer waiting. Check the current rate and try again.",
+      "soldAt": "1 US dollar, sold at",
+      "marketLine": "Toman. Market {{market}} plus {{markup}}%"
     },
     "settings": {
-      "title": "Settings",
-      "sub": "Changes apply to new prices. Payments already made keep the rate they used.",
-      "save": "Save",
+      "save": "Save changes",
       "saved": "Saved.",
       "saveError": "Could not save. Try again.",
       "invalid": "Fill in every field with a number inside its range.",
       "markupBps": {
-        "label": "Markup on the rate (%)",
-        "hint": "Added to the market rate. 0 to 50."
+        "label": "Added to the market rate"
       },
       "vatBps": {
-        "label": "VAT (%)",
-        "hint": "Added on top of the price, as its own line. 0 to 50."
+        "label": "VAT"
       },
       "quoteTtlMinutes": {
-        "label": "Price lock (minutes)",
-        "hint": "How long a buyer has to pay at the price they were shown."
+        "label": "Hold a price for"
       },
       "maxRateAgeHours": {
-        "label": "Oldest usable rate (hours)",
-        "hint": "When the market is quiet the last live rate is used, up to this age."
+        "label": "Oldest usable rate",
+        "tip": "When the market is quiet, the last live rate is used up to this age."
       },
       "liveMaxSpreadBps": {
-        "label": "Largest spread for a live rate (%)",
-        "hint": "A wider gap between buyers and sellers counts as a quiet market."
+        "label": "Largest spread for a live rate",
+        "tip": "A wider gap between buyers and sellers counts as a quiet market."
       },
       "liveMinVolumeUsdt": {
-        "label": "Least trading for a live rate (USDT)",
-        "hint": "Less than this traded in the last 30 minutes counts as a quiet market."
+        "label": "Least trading for a live rate",
+        "tip": "Less than this in the last 30 minutes counts as a quiet market."
       },
       "topUpFeeBps": {
-        "label": "Fee on AI credit top-ups (%)",
-        "hint": "Kept from the amount paid. It is not returned when the credit is refunded."
+        "label": "Top-up fee",
+        "tip": "Kept from the amount paid. It is not returned when the credit is refunded."
       },
       "minTopUpUsdCents": {
-        "label": "Smallest AI credit top-up (US$)",
-        "hint": "The smallest purchase, worth this much at the selling rate, rounded up to the next 100,000 Toman."
+        "label": "Smallest top-up",
+        "tip": "Worth this much at the selling rate, rounded up to the next 100,000 Toman."
+      },
+      "group": {
+        "price": "Price",
+        "market": "Market rate",
+        "topUp": "AI credit top-up"
+      },
+      "unit": {
+        "percent": "%",
+        "minutes": "minutes",
+        "hours": "hours",
+        "usdt": "USDT",
+        "usd": "US$"
       }
     },
     "history": {
-      "title": "Rate over the last 14 days",
-      "sub": "Toman per dollar, from hours with active trading.",
+      "title": "Rate by day",
       "empty": "No rates with active trading yet.",
       "day": "Day",
       "low": "Lowest",
       "high": "Highest",
-      "last": "Last"
+      "last": "Last",
+      "chart": "Market rate over the last 14 days, from {{low}} to {{high}} Toman"
     }
   },
   "dependencies": {
     "title": "Dependencies",
-    "sub": "The libraries, images and tools this build uses, and how far behind they are. For information only.",
-    "liveOff": "The live check is off, so only the versions in use are listed. Set DEPENDENCY_STATUS_ENABLED=true on the worker to compare them with npm, Maven Central and OSV.dev.",
+    "liveOff": "The live check is off (DEPENDENCY_STATUS_ENABLED).",
     "loadError": "The dependency status could not be loaded.",
     "search": "Search by name",
-    "checkedAt": "Last checked {{time}}",
-    "notChecked": "Not checked yet. The worker checks once when it starts, then daily.",
+    "checkedAt": "Checked {{time}}",
+    "notChecked": "Not checked yet",
     "loading": "Loading",
     "empty": "Nothing to show.",
-    "dev": "build only",
+    "dev": "Build only",
     "fixedIn": "fixed in {{version}}",
     "col": {
-      "name": "Name",
-      "inUse": "In use",
-      "latest": "Latest",
-      "status": "Upgrade",
-      "usedBy": "Used by",
-      "fixes": "Advisories"
+      "name": "Part",
+      "inUse": "We run",
+      "latest": "Newest",
+      "status": "Why it matters"
     },
     "status": {
       "all": "All",
       "critical": "Upgrade now",
-      "recommended": "Recommended",
-      "current": "Up to date",
+      "recommended": "Behind",
+      "current": "Fine",
       "unknown": "Not checked"
     },
     "ecosystem": {
@@ -1011,7 +1018,8 @@
       "maven": "Maven",
       "image": "image",
       "tool": "tool"
-    }
+    },
+    "newMajor": "New major version"
   },
   "roles": {
     "tenant_admin": "Workspace admin (tenant_admin)",
@@ -1021,17 +1029,16 @@
   },
   "accessRequests": {
     "title": "Access requests",
-    "subtitle": "Requests from the public request-access page. Approving one creates the workspace and e-mails the requester an invite to become its first admin. A request nobody answers expires after 30 days.",
     "status": {
-      "pending": "Pending",
+      "pending": "Waiting",
       "approved": "Approved",
-      "rejected": "Rejected",
+      "rejected": "Refused",
       "expired": "Expired"
     },
     "empty": {
       "pending": "No requests are waiting.",
       "approved": "No requests have been approved yet.",
-      "rejected": "No requests have been rejected.",
+      "rejected": "No requests have been refused.",
       "expired": "No requests have expired."
     },
     "error": "Could not load access requests.",
@@ -1039,11 +1046,10 @@
     "erased": "Visitor details erased",
     "approve": "Approve",
     "resume": "Finish approval",
-    "reject": "Reject",
+    "reject": "Refuse",
     "cancel": "Cancel",
-    "approveTitle": "Approve and create the workspace",
-    "approveHint": "{{name}} ({{email}}) becomes the first workspace admin and gets an e-mail with a link to set a password.",
-    "approveSubmit": "Approve and create",
+    "approveTitle": "Open {{name}}",
+    "approveSubmit": "Open and invite {{name}}",
     "approving": "Creating the workspace…",
     "approveError": {
       "slugExists": "That slug is already in use. Choose another.",
@@ -1060,13 +1066,21 @@
       "close": "Done"
     },
     "rejectConfirm": {
-      "title": "Reject request",
-      "body": "Reject the request from {{name}}? Nothing is created, and they get an e-mail saying the request was not approved."
+      "title": "Refuse request",
+      "body": "Refuse the request from {{name}}? Nothing is created, and they get an e-mail saying the request was not approved."
     },
     "toast": {
-      "rejected": "Request rejected.",
+      "rejected": "Request refused.",
       "error": "Something went wrong. Please try again."
-    }
+    },
+    "waiting": "{{time}} waiting",
+    "peopleRange": "{{from}} to {{to}} people",
+    "peopleOver": "Over {{count}} people",
+    "address": "Address",
+    "plan": "Plan",
+    "language": "Language",
+    "firstAdmin": "First admin",
+    "closeDialog": "Close"
   },
   "pager": {
     "range": "{{first}}–{{last}} of {{total}}",
@@ -1077,46 +1091,43 @@
     "title": "Notifications",
     "loading": "Loading…",
     "loadError": "Your notification settings could not be loaded.",
-    "card": "Email notices",
+    "card": "Tell me about",
     "email": "Email me about events that need a platform admin",
     "events": {
       "accessRequest": "A new access request",
       "fxRatePaused": "Online payments are paused because there is no usable exchange rate",
       "aiUnpriced": "AI is off because the model has no prices"
     },
-    "locale": "Language of the emails",
+    "locale": "Language",
     "locales": {
       "en": "English",
       "fa": "Persian"
     },
     "saved": "Saved",
-    "saveError": "Your change was not saved. Try again."
+    "saveError": "Your change was not saved. Try again.",
+    "where": "Where",
+    "channel": "Email"
   },
   "planEnd": {
     "title": "Plan end",
-    "sub": "A daily job can end plans whose period is over. Each of those workspaces becomes read-only for 30 days, and paying restores it at once.",
     "job": {
-      "title": "Daily job",
       "label": "End plans automatically",
-      "help": "Off until you turn it on. The job reads this switch every time it runs, once a day.",
-      "on": "On",
-      "off": "Off",
+      "tip": "Once a day, workspaces whose period is over become read-only for 30 days. Paying restores them at once.",
       "saveError": "Your change was not saved. Try again."
     },
     "review": {
-      "title": "Check these first",
-      "sub": "Workspaces without a subscription, and subscriptions whose end date is missing or past. A subscription without an end date never ends by itself.",
       "empty": "Every active workspace has a subscription that ends in the future.",
       "workspace": "Workspace",
       "problem": "Problem",
-      "periodEnd": "Period ends",
+      "periodEnd": "Ended",
       "noDate": "No date",
       "loadError": "The list could not be loaded. Try again.",
       "kind": {
         "no_subscription": "No subscription",
         "no_end_date": "No end date",
         "past_end_date": "Period is over"
-      }
+      },
+      "daysSince": "Days since"
     }
   },
   "feedbackDetail": {
@@ -1138,7 +1149,8 @@
     "online": "Connection",
     "effectiveType": "Connection type",
     "rtt": "Round trip",
-    "downlink": "Download speed"
+    "downlink": "Download speed",
+    "openPage": "Open the page"
   },
   "replay": {
     "title": "Recording",
@@ -1187,7 +1199,7 @@
     }
   },
   "feedbackSettings": {
-    "title": "Feedback",
+    "title": "Feedback settings",
     "save": "Save",
     "saved": "Saved.",
     "saveError": "Your changes were not saved. Try again.",
@@ -1257,10 +1269,10 @@
   },
   "blockUsage": {
     "title": "Block usage",
+    "all": "All",
     "loadError": "The block usage report couldn't be loaded.",
     "loading": "Loading",
     "empty": "No blocks to show.",
-    "deprecatedOnly": "Deprecated only",
     "incomplete": "This report is incomplete because some tenants couldn't be read. Don't remove any block until it is complete.",
     "releaseNote": "Before removing a block, also check that a numbered release has shipped since it was deprecated.",
     "inPack": "Declared by a pack",

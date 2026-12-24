@@ -186,5 +186,20 @@
     "close": "Close calendar",
     "echoGregorian": "Gregorian: {{date}}",
     "echoPersian": "Persian calendar: {{date}}"
+  },
+  "theta": {
+    "areas": "Areas",
+    "pages": "Pages of this area",
+    "waiting_one": "{{count}} task waiting for you",
+    "waiting_other": "{{count}} tasks waiting for you",
+    "theme": "Theme",
+    "mode": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "Follow the device"
+    },
+    "close": "Close",
+    "language": "Language",
+    "new": "New"
   }
 }

@@ -338,5 +338,19 @@
     },
     "sentBack_one": "Sent back once",
     "sentBack_other": "Sent back {{count}} times"
+  },
+  "theta": {
+    "workflow": "Workflow",
+    "started": "Started",
+    "runningFor": "Running for",
+    "took": "Took",
+    "step": "Step",
+    "stepOf": "{{current}} of {{total}}",
+    "soFar": "{{duration}} so far",
+    "timeSpent": "Where the time went",
+    "record": "Record",
+    "parts": "Parts of this run",
+    "collected": "Collected so far",
+    "path": "The run's steps"
   }
 }

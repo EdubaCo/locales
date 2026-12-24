@@ -35,5 +35,15 @@
     "noDeadline": "No deadline",
     "nothingOpen": "No step is open.",
     "unnamedRun": "Run of {{date}}"
+  },
+  "theta": {
+    "whoHolds": "Who holds what",
+    "openByProject": "Open by project",
+    "late": "Late",
+    "open": "Open",
+    "longest": "{{step}} takes the longest.",
+    "perStep": "Median time per step",
+    "days": "{{n}} days",
+    "year": "Year"
   }
 }
