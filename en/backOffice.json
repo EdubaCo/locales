@@ -892,7 +892,8 @@
         "title": "This month",
         "cost": "Supplier cost",
         "charged": "Charged to workspaces",
-        "unspent": "Unused purchased credit"
+        "unspent": "Unused purchased credit",
+        "own": "Support drafts, paid by Eduba"
       },
       "table": {
         "workspace": "Workspace",
@@ -1186,6 +1187,13 @@
     "downlink": "Download speed",
     "failedAttempts": "Failed attempts",
     "openPage": "Open the page",
+    "draft": "Draft an answer",
+    "draftError": "The draft could not be written. Try again.",
+    "draftLimit": "Too many drafts in a short time. Try again in a few minutes.",
+    "draftReplace": "Replace your text?",
+    "draftReplaceBody": "The draft will replace what you wrote in the answer box.",
+    "draftReplaceConfirm": "Replace",
+    "draftReplaceCancel": "Keep my text",
     "author": {
       "admin": "Our answer",
       "sender": "Reply from the sender"
@@ -1266,6 +1274,7 @@
       "productionScreenshotsAllowed": "Screenshots allowed",
       "productionTrailLength": "Actions kept in the trail",
       "productionEdgeCheck": "Connection check",
+      "productionDraftAnswers": "AI-drafted answers",
       "agentMaxTokenLifetimeDays": "Longest token lifetime"
     },
     "unit": {
@@ -1276,6 +1285,12 @@
       "productionReportRetentionDays": "days",
       "productionTrailLength": "actions",
       "agentMaxTokenLifetimeDays": "days"
+    },
+    "draftConfirm": {
+      "title": "Turn on AI-drafted answers?",
+      "body": "The privacy policy has to name this use first.",
+      "confirm": "Turn on",
+      "cancel": "Cancel"
     }
   },
   "agentTokens": {
