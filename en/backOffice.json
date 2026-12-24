@@ -11,8 +11,8 @@
     "affiliates": "Affiliates",
     "referralProgram": "Referral program",
     "feedback": "Docs feedback",
-    "feedbackNewCount": "{{count}} new submission",
-    "feedbackNewCount_other": "{{count}} new submissions",
+    "feedbackWaitingCount": "{{count}} report waiting",
+    "feedbackWaitingCount_other": "{{count}} reports waiting",
     "emailLog": "Outgoing email",
     "packModeration": "Pack moderation",
     "packModerationPendingCount": "{{count}} pending submission",
@@ -651,27 +651,29 @@
     "tab": {
       "all": "All",
       "new": "New",
-      "triaged": "Triaged",
-      "resolved": "Resolved",
-      "dismissed": "Dismissed"
+      "in_progress": "In progress",
+      "answered": "Answered",
+      "closed": "Closed"
     },
     "status": {
       "new": "New",
-      "triaged": "Triaged",
-      "resolved": "Resolved",
-      "dismissed": "Dismissed"
+      "in_progress": "In progress",
+      "answered": "Answered",
+      "closed": "Closed"
     },
     "action": {
-      "triage": "Triage",
-      "resolve": "Resolve",
-      "dismiss": "Dismiss",
+      "takeUp": "Take up",
+      "answer": "Send answer",
+      "close": "Close",
+      "closeWithoutAnswer": "Close without answer",
       "reopen": "Re-open"
     },
     "toast": {
-      "triaged": "Marked as triaged.",
-      "resolved": "Marked as resolved.",
-      "dismissed": "Dismissed.",
-      "error": "Could not update the submission."
+      "takeUp": "Marked as in progress.",
+      "answer": "Answer sent.",
+      "close": "Closed.",
+      "changed": "Someone wrote on this report after you opened it. Read it, then try again.",
+      "error": "Could not update the report."
     },
     "filterBySource": "Source",
     "filterByType": "Type",
@@ -689,6 +691,7 @@
       "praise": "Praise"
     },
     "open": "Open",
+    "answer": "Answer",
     "hasScreenshot": "Screenshot attached",
     "hasRecording": "Recording attached",
     "col": {
@@ -1097,7 +1100,8 @@
     "events": {
       "accessRequest": "A new access request",
       "fxRatePaused": "Online payments are paused because there is no usable exchange rate",
-      "aiUnpriced": "AI is off because the model has no prices"
+      "aiUnpriced": "AI is off because the model has no prices",
+      "question": "A new question"
     },
     "locale": "Language",
     "locales": {
@@ -1151,7 +1155,11 @@
     "effectiveType": "Connection type",
     "rtt": "Round trip",
     "downlink": "Download speed",
-    "openPage": "Open the page"
+    "openPage": "Open the page",
+    "author": {
+      "admin": "Our answer",
+      "sender": "Reply from the sender"
+    }
   },
   "replay": {
     "title": "Recording",
