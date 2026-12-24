@@ -451,7 +451,9 @@
       "cancel": "Cancel",
       "confirm": "Send back",
       "close": "Close",
-      "error": "The step could not be sent back. It may already have been completed."
+      "error": "The step could not be sent back. It may already have been completed.",
+      "repeated_one": "{{steps}} is done again after it.",
+      "repeated_other": "{{steps}} are done again after it."
     },
     "takeBack": {
       "open": "Take back",
