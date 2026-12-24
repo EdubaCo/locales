@@ -16,6 +16,41 @@
     "fullDocs": "Full documentation",
     "replayTour": "Replay product tour"
   },
+  "lessons": {
+    "title": "Lessons",
+    "names": {
+      "finish-step": "Finish a step",
+      "send-back": "Send work back with a comment",
+      "decide": "Make a decision and follow the task",
+      "start-task": "Start a task",
+      "first-workflow": "Build a first workflow"
+    },
+    "steps": {
+      "fill": "Fill in the request, add a file and press “{{submit}}”.",
+      "send-back": "Press “{{sendBack}}” and write the reason.",
+      "check": "Check the request and press “{{submit}}”.",
+      "decide": "Make your decision.",
+      "start": "Name the task and press “{{create}}”.",
+      "assign": "Select the step marked “{{noAssignee}}” and choose who does it."
+    },
+    "passed": "Passed",
+    "locked": "Opens after the lesson before it",
+    "again": "Do it again",
+    "next": "Next lesson",
+    "restart": "Start again",
+    "leave": "Stop the lesson",
+    "offer": {
+      "title": "Start the lessons?",
+      "start": "Start",
+      "later": "Not now"
+    },
+    "replace": {
+      "title": "Start with a new practice task?",
+      "body": "Your practice task and its files are deleted.",
+      "keep": "Cancel"
+    },
+    "error": "The lesson did not start. Try again."
+  },
   "fieldHint": {
     "tooltipTrigger": "Help for {{label}}"
   },
