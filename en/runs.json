@@ -351,6 +351,7 @@
     "record": "Record",
     "parts": "Parts of this run",
     "collected": "Collected so far",
-    "path": "The run's steps"
+    "path": "The run's steps",
+    "actions": "Run actions"
   }
 }

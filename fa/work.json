@@ -691,6 +691,7 @@
     "handOver": "واگذاری",
     "handOverFrom": "واگذاری کار {{name}}",
     "giveTo": "واگذاری به",
-    "handOverTo": "واگذاری به {{name}}"
+    "handOverTo": "واگذاری به {{name}}",
+    "requestedBy": "درخواست‌کننده"
   }
 }

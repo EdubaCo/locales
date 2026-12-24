@@ -44,6 +44,8 @@
     "longest": "{{step}} takes the longest.",
     "perStep": "Median time per step",
     "days": "{{n}} days",
-    "year": "Year"
+    "year": "Year",
+    "away": "Away",
+    "awayUntil": "Until {{date}}"
   }
 }

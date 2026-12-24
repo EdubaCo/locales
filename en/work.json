@@ -691,6 +691,7 @@
     "handOver": "Hand over",
     "handOverFrom": "Hand over from {{name}}",
     "giveTo": "Give to",
-    "handOverTo": "Hand over to {{name}}"
+    "handOverTo": "Hand over to {{name}}",
+    "requestedBy": "Requested by"
   }
 }
