@@ -44,7 +44,6 @@
   "archiveError": "Couldn't update the customer. Please try again.",
   "overview": {
     "identity": "Details",
-    "address": "Address",
     "notes": "Notes",
     "projects": "Projects",
     "noProjects": "No projects for this customer yet.",
@@ -130,5 +129,73 @@
     "days_one": "{{count}} day",
     "days_other": "{{count}} days",
     "sameDay": "The same day"
+  },
+  "addresses": {
+    "title": "Addresses",
+    "add": "Add address",
+    "addTitle": "New address",
+    "editTitle": "Edit address",
+    "main": "Main address",
+    "makeMain": "Make main address",
+    "empty": "No addresses yet",
+    "label": "Address name",
+    "labelPlaceholder": "Head office",
+    "missing": "Give the address a name and fill in at least one other field.",
+    "removeBody": "The address is deleted for good.",
+    "removeConfirm": "Remove address",
+    "removeError": "Couldn't remove the address. Please try again.",
+    "error": "Couldn't save the address. Please try again."
+  },
+  "merge": {
+    "action": "Merge into another customer",
+    "title": "Merge {{name}} into another customer",
+    "into": "Customer to keep",
+    "choose": "Choose a customer",
+    "body": "The customer you keep gets the projects, contacts, addresses and documents of {{name}}, and any details it doesn't have yet. {{name}} then disappears from your customers. You can't undo this.",
+    "none": "There is no other customer to merge into.",
+    "loadError": "Couldn't load customers.",
+    "confirm": "Merge",
+    "error": "Couldn't merge the customers. Please try again."
+  },
+  "import": {
+    "button": "Add from a file",
+    "title": "Add customers from a file",
+    "file": "CSV file",
+    "paste": "Or paste CSV text",
+    "placeholder": "Name,Phone,Email,City\nAcme Corp,+49 30 1234,info@acme.example,Berlin",
+    "format": "The first line holds the column titles. Only Name is required. Tax ID, Website, Phone, Email, Address name, Address, City, State or province, Country, Postal code and Notes are read as well.",
+    "preview": "Preview",
+    "replace": "Replace",
+    "pasted": "Pasted text",
+    "rows_one": "{{n}} row",
+    "rows_other": "{{n}} rows",
+    "ready_one": "{{n}} ready",
+    "ready_other": "{{n}} ready",
+    "toFix_one": "{{n}} to fix",
+    "toFix_other": "{{n}} to fix",
+    "existing_one": "{{n}} already here",
+    "existing_other": "{{n}} already here",
+    "confirm_one": "Add {{n}} customer",
+    "confirm_other": "Add {{n}} customers",
+    "line": "Line",
+    "status": "Status",
+    "ok": "Ready",
+    "here": "Already here",
+    "note": "Nothing is saved yet. Rows to fix are left out, and customers you already have stay as they are.",
+    "nothing": "No row can be added.",
+    "error": "Couldn't read the file. Please try again.",
+    "saveError": "Couldn't add the customers. Please try again.",
+    "done_one": "{{n}} customer added.",
+    "done_other": "{{n}} customers added.",
+    "fileErrors": {
+      "empty_file": "The file has no rows.",
+      "missing_name_column": "The file must have a “Name” column.",
+      "too_many_rows": "The file has more than {{max}} rows. Split it into smaller files."
+    },
+    "rowErrors": {
+      "missing_name": "The name is missing.",
+      "duplicate_name": "The same name is on line {{line}}.",
+      "invalid_field": "{{field}} isn't valid."
+    }
   }
 }
