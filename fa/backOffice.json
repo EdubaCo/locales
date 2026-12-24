@@ -1184,6 +1184,7 @@
     "effectiveType": "نوع اتصال",
     "rtt": "زمان رفت و برگشت",
     "downlink": "سرعت دانلود",
+    "failedAttempts": "تلاش‌های ناموفق",
     "openPage": "باز کردن صفحه",
     "author": {
       "admin": "پاسخ ما",
@@ -1264,7 +1265,7 @@
       "productionReportRetentionDays": "مدت نگهداری گزارش‌ها",
       "productionScreenshotsAllowed": "اجازهٔ پیوست تصویر صفحه",
       "productionTrailLength": "تعداد اقدام‌های ثبت‌شده",
-      "productionEdgeCheck": "بررسی لبه",
+      "productionEdgeCheck": "آزمایش اتصال",
       "agentMaxTokenLifetimeDays": "بیشترین عمر توکن"
     },
     "unit": {

@@ -1184,6 +1184,7 @@
     "effectiveType": "Connection type",
     "rtt": "Round trip",
     "downlink": "Download speed",
+    "failedAttempts": "Failed attempts",
     "openPage": "Open the page",
     "author": {
       "admin": "Our answer",
@@ -1264,7 +1265,7 @@
       "productionReportRetentionDays": "Keep reports",
       "productionScreenshotsAllowed": "Screenshots allowed",
       "productionTrailLength": "Actions kept in the trail",
-      "productionEdgeCheck": "Edge check",
+      "productionEdgeCheck": "Connection check",
       "agentMaxTokenLifetimeDays": "Longest token lifetime"
     },
     "unit": {
