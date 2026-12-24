@@ -199,7 +199,7 @@
           "reassigned": "{{actor}} «{{step}}» را به {{target}} واگذار کرد",
           "reassignedNoTarget": "{{actor}} «{{step}}» را واگذار کرد",
           "takenBack": "{{actor}} «{{step}}» را پس گرفت",
-          "reminded": "{{actor}} «{{step}}» را یادآوری کرد",
+          "reminded": "{{actor}} برای مرحلهٔ «{{step}}» یادآوری فرستاد",
           "sentBack": "{{actor}} «{{step}}» را برگرداند",
           "claimed": "{{actor}} «{{step}}» را بر عهده گرفت",
           "released": "{{actor}} «{{step}}» را رها کرد"

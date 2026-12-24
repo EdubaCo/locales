@@ -424,8 +424,8 @@
         "reassignedNoActor": "این مرحله واگذار شد",
         "takenBack": "{{actor}} مرحلهٔ قبل را پس گرفت",
         "takenBackNoActor": "مرحلهٔ قبل پس گرفته شد",
-        "reminded": "{{actor}} این مرحله را یادآوری کرد",
-        "remindedNoActor": "این مرحله یادآوری شد",
+        "reminded": "{{actor}} برای این مرحله یادآوری فرستاد",
+        "remindedNoActor": "برای این مرحله یادآوری فرستاده شد",
         "sentBack": "{{actor}} این مرحله را برگشت داد",
         "sentBackNoActor": "این مرحله برگشت داده شد",
         "reason": "دلیل: {{reason}}"
