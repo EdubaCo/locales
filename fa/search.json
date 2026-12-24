@@ -29,5 +29,13 @@
     "navigate": "پیمایش",
     "select": "باز کردن",
     "dismiss": "بستن"
+  },
+  "theta": {
+    "do": "شروع کار",
+    "newTask": "وظیفهٔ جدید",
+    "newTaskNamed": "وظیفهٔ جدید: {{name}}",
+    "newProject": "پروژهٔ جدید",
+    "startWorkflow": "شروع {{name}}",
+    "open": "جست‌وجو یا انجام هر کاری"
   }
 }

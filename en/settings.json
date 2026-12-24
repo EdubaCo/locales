@@ -473,6 +473,26 @@
       "importUpdate_one": "Update {{n}} person",
       "importUpdate_other": "Update {{n}} people",
       "importBoth": "Add {{added}}, update {{updated}}"
+    },
+    "inviteMany": {
+      "title": "Invite people",
+      "emails": "Email addresses",
+      "invalid": "Not an email address: {{list}}",
+      "submit_one": "Invite {{n}} person",
+      "submit_other": "Invite {{n}} people",
+      "state": {
+        "waiting": "Waiting",
+        "sending": "Sending",
+        "invited": "Invited",
+        "exists": "Already a member",
+        "noSeat": "No free seat",
+        "failed": "Failed",
+        "notSent": "Not sent"
+      },
+      "copy": "Copy link",
+      "copied": "Copied",
+      "retry": "Try again",
+      "done": "Done"
     }
   },
   "groups": {

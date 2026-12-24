@@ -210,6 +210,17 @@
     "copy": "ایجاد کپی",
     "menu": "عملیات برای {{name}}",
     "find": "جست‌وجوی زیرگردش",
-    "draftRevision": "پیش‌نویس بازنگری {{number}}"
+    "draftRevision": "پیش‌نویس بازنگری {{number}}",
+    "comesIn": "ورودی‌ها",
+    "goesOut": "خروجی‌ها",
+    "publishTitle": "انتشار بازنگری {{number}}",
+    "type": {
+      "text": "متن",
+      "number": "عدد",
+      "file": "فایل",
+      "role": "نقش",
+      "form": "فرم"
+    },
+    "typeAnd": "{{type}}، {{cardinality}}"
   }
 }

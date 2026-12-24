@@ -233,6 +233,10 @@
     "customize": "شخصی‌سازی خانه",
     "add": "افزودن",
     "find": "جست‌وجوی ابزارک",
-    "cancel": "انصراف"
+    "cancel": "انصراف",
+    "nextTwoWeeks": "دو هفتهٔ آیندهٔ شما",
+    "dayDue_one": "{{day}}: {{count, number}} مرحله",
+    "dayDue_other": "{{day}}: {{count, number}} مرحله",
+    "late": "دیرشده"
   }
 }
