@@ -51,7 +51,9 @@
     "saveError": "ترجیح ذخیره نشد",
     "loading": "در حال بارگذاری ترجیحات…",
     "error": "ترجیحات بارگذاری نشد",
-    "columnPush": "اعلان فوری"
+    "columnPush": "اعلان فوری",
+    "columnInApp": "داخل برنامه",
+    "columnEmail": "ایمیل"
   },
   "channels": {
     "in_app_only": "فقط داخل برنامه",

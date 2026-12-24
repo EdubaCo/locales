@@ -51,7 +51,9 @@
     "saveError": "Couldn't save preference",
     "loading": "Loading preferences…",
     "error": "Couldn't load preferences",
-    "columnPush": "Push"
+    "columnPush": "Push",
+    "columnInApp": "In app",
+    "columnEmail": "Email"
   },
   "channels": {
     "in_app_only": "In-app only",
