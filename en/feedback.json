@@ -10,8 +10,7 @@
     "label": "Type",
     "problem": "Problem",
     "question": "Question",
-    "idea": "Idea",
-    "praise": "Praise"
+    "idea": "Idea"
   },
   "message": {
     "label": "Message"
