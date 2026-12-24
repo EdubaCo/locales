@@ -344,6 +344,49 @@
       "late_other": "{{count}} روز دیرکرد"
     },
     "sendBack_one": "برگرداندن {{count}} وظیفه",
-    "sendBack_other": "برگرداندن {{count}} وظیفه"
+    "sendBack_other": "برگرداندن {{count}} وظیفه",
+    "tabs": {
+      "plan": "برنامهٔ زمانی",
+      "transmittals": "بسته‌های Transmittal",
+      "team": "تیم"
+    },
+    "plan": {
+      "scale": "مقیاس",
+      "day": "روز",
+      "week": "هفته",
+      "month": "ماه",
+      "round": "دور {{round}}",
+      "noRound": "خارج از دورها",
+      "noDue": "از {{date}}، بدون مهلت",
+      "finish": "پایان، {{date}}",
+      "more_one": "فقط وظیفهٔ اول نشان داده شده است",
+      "more_other": "فقط {{count}} وظیفهٔ اول نشان داده شده است",
+      "empty": "هنوز وظیفه‌ای ندارد"
+    },
+    "transmittals": {
+      "number": "شماره",
+      "sent": "تاریخ ارسال",
+      "answer": "پاسخ",
+      "state": {
+        "packed": "هنوز پاسخی خواسته نشده",
+        "waiting": "نزد مشتری",
+        "answered": "پاسخ داده شد",
+        "ended": "بدون پاسخ تمام شد"
+      },
+      "due": "مهلت پاسخ {{date}}",
+      "wasDue": "مهلت پاسخ {{date}} بود",
+      "empty": "هنوز بستهٔ Transmittal ندارد"
+    },
+    "team": {
+      "person": "فرد",
+      "part": "نقش در این پروژه",
+      "holding": "در دست",
+      "nothing": "هیچ",
+      "steps_one": "{{count}} مرحله",
+      "steps_other": "{{count}} مرحله",
+      "empty": "هنوز کسی روی این پروژه کار نکرده است"
+    },
+    "loadError": "این بخش بارگذاری نشد.",
+    "retry": "تلاش دوباره"
   }
 }

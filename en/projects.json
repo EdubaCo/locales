@@ -344,6 +344,49 @@
       "late_other": "{{count}} days late"
     },
     "sendBack_one": "Send {{count}} task back",
-    "sendBack_other": "Send {{count}} tasks back"
+    "sendBack_other": "Send {{count}} tasks back",
+    "tabs": {
+      "plan": "Plan",
+      "transmittals": "Transmittals",
+      "team": "Team"
+    },
+    "plan": {
+      "scale": "Scale",
+      "day": "Days",
+      "week": "Weeks",
+      "month": "Months",
+      "round": "Round {{round}}",
+      "noRound": "Not in a round",
+      "noDue": "From {{date}}, no due date",
+      "finish": "Finish, {{date}}",
+      "more_one": "Showing the first task",
+      "more_other": "Showing the first {{count}} tasks",
+      "empty": "No tasks yet"
+    },
+    "transmittals": {
+      "number": "Number",
+      "sent": "Sent",
+      "answer": "Answer",
+      "state": {
+        "packed": "Not sent for an answer",
+        "waiting": "With the customer",
+        "answered": "Answered",
+        "ended": "Ended without an answer"
+      },
+      "due": "Answer due {{date}}",
+      "wasDue": "Answer was due {{date}}",
+      "empty": "No transmittals yet"
+    },
+    "team": {
+      "person": "Person",
+      "part": "Part in this project",
+      "holding": "Holding now",
+      "nothing": "Nothing",
+      "steps_one": "{{count}} step",
+      "steps_other": "{{count}} steps",
+      "empty": "Nobody has worked on this project yet"
+    },
+    "loadError": "Could not load this.",
+    "retry": "Try again"
   }
 }

@@ -121,6 +121,14 @@
     "call": "تماس با {{name}}",
     "more": "عملیات بیشتر",
     "moreFor": "عملیات بیشتر برای {{name}}",
-    "edit": "ویرایش"
+    "edit": "ویرایش",
+    "waiting": "منتظر پاسخ مشتری",
+    "documents_one": "{{count}} سند",
+    "documents_other": "{{count}} سند",
+    "nothing": "هیچ",
+    "usually": "زمان معمول پاسخ",
+    "days_one": "{{count}} روز",
+    "days_other": "{{count}} روز",
+    "sameDay": "همان روز"
   }
 }

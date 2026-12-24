@@ -118,6 +118,10 @@
     "find": "Find a standard",
     "adopt": "Adopt {{version}}",
     "adoptTitle": "Adopt {{name}}",
-    "close": "Close"
+    "close": "Close",
+    "citedIn": "Cited in",
+    "runs_one": "{{count}} run",
+    "runs_other": "{{count}} runs",
+    "nowhere": "Nowhere"
   }
 }

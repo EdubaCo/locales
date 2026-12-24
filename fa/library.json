@@ -118,6 +118,10 @@
     "find": "جست‌وجوی استاندارد",
     "adopt": "پذیرش {{version}}",
     "adoptTitle": "پذیرش {{name}}",
-    "close": "بستن"
+    "close": "بستن",
+    "citedIn": "استفاده‌شده در",
+    "runs_one": "{{count}} اجرا",
+    "runs_other": "{{count}} اجرا",
+    "nowhere": "هیچ‌جا"
   }
 }

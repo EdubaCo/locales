@@ -121,6 +121,14 @@
     "call": "Call {{name}}",
     "more": "More actions",
     "moreFor": "More actions for {{name}}",
-    "edit": "Edit"
+    "edit": "Edit",
+    "waiting": "Waiting for their answer",
+    "documents_one": "{{count}} document",
+    "documents_other": "{{count}} documents",
+    "nothing": "Nothing",
+    "usually": "Usually answers in",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "sameDay": "The same day"
   }
 }
