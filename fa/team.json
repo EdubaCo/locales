@@ -44,7 +44,7 @@
     "longest": "«{{step}}» بیشترین زمان را می‌برد.",
     "perStep": "میانهٔ زمان هر مرحله",
     "days": "{{n}} روز",
-    "year": "یک سال",
+    "year": "سال",
     "away": "غیبت",
     "awayUntil": "تا {{date}}",
     "load": "{{open, number}} باز",

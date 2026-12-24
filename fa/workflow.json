@@ -932,7 +932,7 @@
     "live": "نسخهٔ {{number}} فعال",
     "draft": "پیش‌نویس نسخهٔ {{number}}",
     "start": "شروع «{{name}}»",
-    "actionsFor": "عملیات «{{name}}»",
+    "actionsFor": "عملیات برای «{{name}}»",
     "atOnce": "{{n}} مورد هم‌زمان",
     "brief": "کار چطور پیش می‌رود؟",
     "draftWithAi": "پیش‌نویس با هوش مصنوعی",
