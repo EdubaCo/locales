@@ -1292,5 +1292,16 @@
       "safe": "Safe to remove",
       "unregistered": "Not registered"
     }
+  },
+  "pay": {
+    "button": "Pay {{amount}}",
+    "title": "Mark as paid",
+    "confirm": "Mark paid",
+    "cancel": "Cancel",
+    "to": "To",
+    "commissions": "Commissions",
+    "done": "Commissions marked paid.",
+    "selectAll": "Select all confirmed",
+    "select": "Select {{amount}}, {{date}}"
   }
 }
