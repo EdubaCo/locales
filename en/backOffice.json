@@ -1177,6 +1177,7 @@
     "session": "Debug session",
     "screenshot": "Screenshot",
     "screenshotError": "The screenshot could not be loaded.",
+    "steps": "Last steps",
     "errorIds": "Error ids",
     "network": "Network",
     "online": "Connection",
