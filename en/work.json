@@ -5,6 +5,8 @@
     "cancelReply": "Cancel",
     "react": "Add a reaction",
     "removedQuote": "The quoted comment was removed",
+    "mention": "Mention someone",
+    "mentionCannotView": "Someone you mentioned can't open this task. Your comment was not posted.",
     "reaction": {
       "thumbs_up": "Thumbs up",
       "heart": "Heart",
@@ -411,7 +413,7 @@
       "status": {
         "open": "Waiting",
         "sent_back": "Sent back",
-        "taken_back": "Taken back",
+        "taken_back": "Returned to the previous step",
         "closed": "Closed"
       },
       "events": {
@@ -420,8 +422,8 @@
         "reassigned": "{{actor}} reassigned this step to {{target}}",
         "reassignedNoTarget": "{{actor}} reassigned this step",
         "reassignedNoActor": "This step was reassigned",
-        "takenBack": "{{actor}} took this step back",
-        "takenBackNoActor": "This step was taken back",
+        "takenBack": "{{actor}} took back the previous step",
+        "takenBackNoActor": "The previous step was taken back",
         "sentBack": "{{actor}} sent this step back",
         "sentBackNoActor": "This step was sent back",
         "reason": "Reason: {{reason}}"
@@ -439,6 +441,7 @@
     "diagram": "Diagram",
     "diagramClose": "Close",
     "diagramError": "The diagram could not be loaded.",
+    "formError": "The form of this step could not be loaded.",
     "sendBack": {
       "open": "Send back",
       "title": "Send back to {{step}}",

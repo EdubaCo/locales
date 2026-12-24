@@ -237,7 +237,7 @@
       "open": "Waiting",
       "completed": "Done",
       "sent_back": "Sent back",
-      "taken_back": "Taken back",
+      "taken_back": "Returned to the previous step",
       "closed": "Closed"
     }
   },

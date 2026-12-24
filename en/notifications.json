@@ -23,6 +23,8 @@
     "token_assigned": "Task assigned",
     "token_takenBack": "A step offered to you was taken back",
     "task_fileAdded": "A file was added to your task",
+    "task_commentMention": "You were mentioned in a task",
+    "task_commentReply": "Someone replied to your comment",
     "token_slaWarning": "Task due soon",
     "check_requested": "Review requested",
     "run_failed": "Workflow failed",
