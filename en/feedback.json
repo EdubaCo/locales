@@ -13,7 +13,9 @@
     "idea": "Idea"
   },
   "message": {
-    "label": "Message"
+    "label": "Message",
+    "tooLong_one": "{{n}} character too many.",
+    "tooLong_other": "{{n}} characters too many."
   },
   "screenshot": {
     "label": "Screenshot",

@@ -39,6 +39,8 @@
     "next": "Next lesson",
     "restart": "Start again",
     "leave": "Stop the lesson",
+    "ask": "Ask Rira",
+    "draftWithAi": "Draft it with AI",
     "offer": {
       "title": "Start the lessons?",
       "start": "Start",
