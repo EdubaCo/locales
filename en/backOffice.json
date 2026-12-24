@@ -1139,6 +1139,21 @@
         "past_end_date": "Period is over"
       },
       "daysSince": "Days since"
+    },
+    "stages": {
+      "label": "Plan end stages",
+      "reminder": "Reminder",
+      "beforeEnd": "14, 7 and 1 days before",
+      "ends": "Plan ends",
+      "endDay": "Day 0",
+      "readOnly": "Read only",
+      "readOnlyDays": "30 days",
+      "beforeDeletion": "14, 7 and 1 days before deletion",
+      "deletion": "Deletion list",
+      "deletionDay": "After 30 days",
+      "notRunning": "Not running yet",
+      "workspaces_one": "{{n}} workspace",
+      "workspaces_other": "{{n}} workspaces"
     }
   },
   "feedbackDetail": {

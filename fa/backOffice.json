@@ -1139,6 +1139,21 @@
         "past_end_date": "دوره تمام شده"
       },
       "daysSince": "روز گذشته"
+    },
+    "stages": {
+      "label": "مرحله‌های پایان طرح",
+      "reminder": "یادآوری",
+      "beforeEnd": "۱۴، ۷ و ۱ روز پیش از پایان",
+      "ends": "پایان طرح",
+      "endDay": "روز ۰",
+      "readOnly": "فقط‌خواندنی",
+      "readOnlyDays": "۳۰ روز",
+      "beforeDeletion": "۱۴، ۷ و ۱ روز پیش از حذف",
+      "deletion": "فهرست حذف",
+      "deletionDay": "پس از ۳۰ روز",
+      "notRunning": "هنوز اجرا نمی‌شود",
+      "workspaces_one": "{{n}} فضای کاری",
+      "workspaces_other": "{{n}} فضای کاری"
     }
   },
   "feedbackDetail": {
