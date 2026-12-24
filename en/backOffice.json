@@ -11,8 +11,8 @@
     "affiliates": "Affiliates",
     "referralProgram": "Referral program",
     "feedback": "Docs feedback",
-    "feedbackNewCount": "{{count}} new submission",
-    "feedbackNewCount_other": "{{count}} new submissions",
+    "feedbackWaitingCount": "{{count}} report waiting",
+    "feedbackWaitingCount_other": "{{count}} reports waiting",
     "emailLog": "Outgoing email",
     "packModeration": "Pack moderation",
     "packModerationPendingCount": "{{count}} pending submission",
@@ -665,27 +665,29 @@
     "tab": {
       "all": "All",
       "new": "New",
-      "triaged": "Triaged",
-      "resolved": "Resolved",
-      "dismissed": "Dismissed"
+      "in_progress": "In progress",
+      "answered": "Answered",
+      "closed": "Closed"
     },
     "status": {
       "new": "New",
-      "triaged": "Triaged",
-      "resolved": "Resolved",
-      "dismissed": "Dismissed"
+      "in_progress": "In progress",
+      "answered": "Answered",
+      "closed": "Closed"
     },
     "action": {
-      "triage": "Triage",
-      "resolve": "Resolve",
-      "dismiss": "Dismiss",
+      "takeUp": "Take up",
+      "answer": "Send answer",
+      "close": "Close",
+      "closeWithoutAnswer": "Close without answer",
       "reopen": "Re-open"
     },
     "toast": {
-      "triaged": "Marked as triaged.",
-      "resolved": "Marked as resolved.",
-      "dismissed": "Dismissed.",
-      "error": "Could not update the submission."
+      "takeUp": "Marked as in progress.",
+      "answer": "Answer sent.",
+      "close": "Closed.",
+      "changed": "Someone wrote on this report after you opened it. Read it, then try again.",
+      "error": "Could not update the report."
     },
     "filterBySource": "Source",
     "filterByType": "Type",
@@ -698,10 +700,11 @@
     },
     "type": {
       "problem": "Problem",
-      "idea": "Idea",
-      "praise": "Praise"
+      "question": "Question",
+      "idea": "Idea"
     },
     "open": "Open",
+    "answer": "Answer",
     "hasScreenshot": "Screenshot attached",
     "hasRecording": "Recording attached",
     "col": {
@@ -895,7 +898,8 @@
         "title": "This month",
         "cost": "Supplier cost",
         "charged": "Charged to workspaces",
-        "unspent": "Unused purchased credit"
+        "unspent": "Unused purchased credit",
+        "own": "Support drafts, paid by Eduba"
       },
       "table": {
         "workspace": "Workspace",
@@ -1126,7 +1130,8 @@
     "events": {
       "accessRequest": "A new access request",
       "fxRatePaused": "Online payments are paused because there is no usable exchange rate",
-      "aiUnpriced": "AI is off because the model has no prices"
+      "aiUnpriced": "AI is off because the model has no prices",
+      "question": "A new question"
     },
     "locale": "Language",
     "locales": {
@@ -1203,13 +1208,26 @@
     "session": "Debug session",
     "screenshot": "Screenshot",
     "screenshotError": "The screenshot could not be loaded.",
+    "steps": "Last steps",
     "errorIds": "Error ids",
     "network": "Network",
     "online": "Connection",
     "effectiveType": "Connection type",
     "rtt": "Round trip",
     "downlink": "Download speed",
-    "openPage": "Open the page"
+    "failedAttempts": "Failed attempts",
+    "openPage": "Open the page",
+    "draft": "Draft an answer",
+    "draftError": "The draft could not be written. Try again.",
+    "draftLimit": "Too many drafts in a short time. Try again in a few minutes.",
+    "draftReplace": "Replace your text?",
+    "draftReplaceBody": "The draft will replace what you wrote in the answer box.",
+    "draftReplaceConfirm": "Replace",
+    "draftReplaceCancel": "Keep my text",
+    "author": {
+      "admin": "Our answer",
+      "sender": "Reply from the sender"
+    }
   },
   "replay": {
     "title": "Recording",
@@ -1285,7 +1303,8 @@
       "productionReportRetentionDays": "Keep reports",
       "productionScreenshotsAllowed": "Screenshots allowed",
       "productionTrailLength": "Actions kept in the trail",
-      "productionEdgeCheck": "Edge check",
+      "productionEdgeCheck": "Connection check",
+      "productionDraftAnswers": "AI-drafted answers",
       "agentMaxTokenLifetimeDays": "Longest token lifetime"
     },
     "unit": {
@@ -1296,6 +1315,12 @@
       "productionReportRetentionDays": "days",
       "productionTrailLength": "actions",
       "agentMaxTokenLifetimeDays": "days"
+    },
+    "draftConfirm": {
+      "title": "Turn on AI-drafted answers?",
+      "body": "The privacy policy has to name this use first.",
+      "confirm": "Turn on",
+      "cancel": "Cancel"
     }
   },
   "agentTokens": {
