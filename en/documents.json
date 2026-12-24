@@ -281,6 +281,7 @@
       "encrypted": "This PDF is protected, so comments can't be saved into it.",
       "damaged": "This PDF is damaged, so comments can't be saved into it.",
       "password": "This PDF needs a password. Download it to open it in its own app.",
+      "unreadable": "This PDF is damaged and can't be opened.",
       "leaveTitle": "Close without saving your comments?",
       "leaveDiscard": "Close without saving",
       "leaveStay": "Keep working",
