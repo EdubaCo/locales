@@ -338,6 +338,7 @@
     "pending": "Waiting",
     "adjust": "Change balance",
     "table": {
+      "status": "Status",
       "date": "When",
       "reason": "What",
       "amount": "Amount",
