@@ -676,6 +676,17 @@
     "success": "Inbox exported.",
     "error": "Couldn't export the inbox. Please try again."
   },
+  "practice": {
+    "badge": "Practice",
+    "delete": {
+      "action": "Delete practice project",
+      "title": "Delete your practice project?",
+      "body": "Its tasks and files are deleted for good. This cannot be undone.",
+      "confirm": "Delete",
+      "keep": "Cancel",
+      "error": "The practice project was not deleted. Try again."
+    }
+  },
   "theta": {
     "addFile": "Add a file",
     "changes": "Changes",
