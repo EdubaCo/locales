@@ -11,8 +11,8 @@
     "affiliates": "بازاریاب‌ها",
     "referralProgram": "برنامهٔ معرفی",
     "feedback": "بازخورد مستندات",
-    "feedbackNewCount": "{{count}} ارسال جدید",
-    "feedbackNewCount_other": "{{count}} ارسال جدید",
+    "feedbackWaitingCount": "{{count}} گزارش در انتظار",
+    "feedbackWaitingCount_other": "{{count}} گزارش در انتظار",
     "emailLog": "ایمیل‌های ارسالی",
     "packModeration": "بررسی بسته‌ها",
     "packModerationPendingCount": "{{count}} درخواست در انتظار",
@@ -663,27 +663,29 @@
     "tab": {
       "all": "همه",
       "new": "جدید",
-      "triaged": "در حال بررسی",
-      "resolved": "حل‌شده",
-      "dismissed": "نادیده‌گرفته‌شده"
+      "in_progress": "در حال بررسی",
+      "answered": "پاسخ داده شد",
+      "closed": "بسته شد"
     },
     "status": {
       "new": "جدید",
-      "triaged": "در حال بررسی",
-      "resolved": "حل‌شده",
-      "dismissed": "نادیده‌گرفته‌شده"
+      "in_progress": "در حال بررسی",
+      "answered": "پاسخ داده شد",
+      "closed": "بسته شد"
     },
     "action": {
-      "triage": "بررسی",
-      "resolve": "علامت‌گذاری به‌عنوان حل‌شده",
-      "dismiss": "نادیده گرفتن",
+      "takeUp": "شروع بررسی",
+      "answer": "ارسال پاسخ",
+      "close": "بستن",
+      "closeWithoutAnswer": "بستن بدون پاسخ",
       "reopen": "بازگشایی"
     },
     "toast": {
-      "triaged": "به «در حال بررسی» تغییر کرد.",
-      "resolved": "به «حل‌شده» تغییر کرد.",
-      "dismissed": "نادیده گرفته شد.",
-      "error": "این مورد به‌روزرسانی نشد."
+      "takeUp": "به «در حال بررسی» تغییر کرد.",
+      "answer": "پاسخ فرستاده شد.",
+      "close": "بسته شد.",
+      "changed": "بعد از اینکه این گزارش را باز کردید، پیام تازه‌ای در آن نوشته شد. آن را بخوانید و دوباره امتحان کنید.",
+      "error": "این گزارش به‌روزرسانی نشد."
     },
     "filterBySource": "منبع",
     "filterByType": "نوع",
@@ -696,10 +698,12 @@
     },
     "type": {
       "problem": "مشکل",
+      "question": "پرسش",
       "idea": "پیشنهاد",
       "praise": "قدردانی"
     },
     "open": "باز کردن",
+    "answer": "پاسخ",
     "hasScreenshot": "تصویر صفحه پیوست شده",
     "hasRecording": "ضبط جلسه پیوست شده",
     "col": {
@@ -1108,7 +1112,8 @@
     "events": {
       "accessRequest": "درخواست دسترسی تازه",
       "fxRatePaused": "توقف پرداخت آنلاین، چون نرخ ارز قابل استفاده‌ای در دست نیست",
-      "aiUnpriced": "خاموش بودن هوش مصنوعی، چون قیمت مدل وارد نشده است"
+      "aiUnpriced": "خاموش بودن هوش مصنوعی، چون قیمت مدل وارد نشده است",
+      "question": "پرسش تازه"
     },
     "locale": "زبان",
     "locales": {
@@ -1177,7 +1182,11 @@
     "effectiveType": "نوع اتصال",
     "rtt": "زمان رفت و برگشت",
     "downlink": "سرعت دانلود",
-    "openPage": "باز کردن صفحه"
+    "openPage": "باز کردن صفحه",
+    "author": {
+      "admin": "پاسخ ما",
+      "sender": "پاسخ فرستنده"
+    }
   },
   "replay": {
     "title": "ضبط جلسه",
