@@ -353,6 +353,7 @@
     "record": "Record",
     "parts": "Parts of this run",
     "collected": "Collected so far",
+    "drawing": "Drawing",
     "path": "The run's steps",
     "actions": "Run actions",
     "export": "Export record",

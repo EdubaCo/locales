@@ -224,6 +224,15 @@
       "edit": "Edit",
       "close": "Close"
     },
+    "drawing": {
+      "label": "Drawing number",
+      "unset": "None",
+      "add": "Add",
+      "edit": "Edit",
+      "save": "Save",
+      "cancel": "Cancel",
+      "error": "The drawing number could not be saved."
+    },
     "noOpenStep": "No action required",
     "noOpenStepBody": "There's no step waiting on you for this task right now.",
     "actionIntro": "Review the task and submit your decision. Your decision routes the task forward.",
@@ -511,6 +520,7 @@
       "priorityLabel": "Priority",
       "ownerUnitLabel": "Owning unit",
       "ownerUnitPlaceholder": "No unit",
+      "drawingNumberLabel": "Drawing number",
       "descriptionLabel": "Description",
       "descriptionPlaceholder": "What is this task about?",
       "optional": "Optional",
@@ -694,6 +704,7 @@
     "filled": "{{done}} of {{total}} filled",
     "goesNextTo": "Goes next to",
     "workflow": "Workflow",
+    "drawing": "Drawing",
     "step": "Step",
     "stepOf": "{{current}} of {{total}}",
     "due": "Due",

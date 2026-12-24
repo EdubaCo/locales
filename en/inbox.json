@@ -170,6 +170,7 @@
     "task": "Task",
     "route": "Route",
     "file": "File",
+    "drawing": "Drawing",
     "revision": "Revision",
     "from": "From",
     "role": "Role",
