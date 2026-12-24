@@ -23,6 +23,30 @@
     "confirmed": "Done. The assistant made this change for you.",
     "discarded": "Discarded. Nothing changed.",
     "expired": "This proposal expired and nothing changed. Ask the assistant again.",
-    "error": "The change was not made. Ask the assistant again."
+    "error": "The change was not made. Ask the assistant again.",
+    "unknown": "It is not known whether this change was made. Check before you ask for it again."
+  },
+  "chat": {
+    "name": "Rira",
+    "ai": "AI",
+    "open": "Rira, the AI assistant",
+    "new": "New chat",
+    "history": "Earlier chats",
+    "historyTip": "Earlier chats. Chats are kept for 90 days.",
+    "close": "Close",
+    "you": "You",
+    "input": "Message Rira",
+    "send": "Send",
+    "thinking": "Rira is writing",
+    "error": "Rira could not answer. Try again.",
+    "gone": "This chat no longer exists.",
+    "loadError": "The chat could not be loaded.",
+    "listError": "Your chats could not be loaded.",
+    "retry": "Try again",
+    "delete": "Delete chat",
+    "deleteTitle": "Delete this chat?",
+    "deleteBody": "It cannot be restored.",
+    "deleteError": "The chat was not deleted. Try again.",
+    "cancel": "Cancel"
   }
 }
