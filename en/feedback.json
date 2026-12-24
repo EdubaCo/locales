@@ -9,6 +9,7 @@
   "type": {
     "label": "Type",
     "problem": "Problem",
+    "question": "Question",
     "idea": "Idea",
     "praise": "Praise"
   },

@@ -684,6 +684,7 @@
     },
     "type": {
       "problem": "Problem",
+      "question": "Question",
       "idea": "Idea",
       "praise": "Praise"
     },

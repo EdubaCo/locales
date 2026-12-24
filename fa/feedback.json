@@ -9,6 +9,7 @@
   "type": {
     "label": "نوع",
     "problem": "مشکل",
+    "question": "پرسش",
     "idea": "پیشنهاد",
     "praise": "قدردانی"
   },
