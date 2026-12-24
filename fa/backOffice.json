@@ -340,8 +340,8 @@
     "table": {
       "date": "تاریخ",
       "reason": "شرح",
-      "status": "وضعیت",
-      "amount": "مبلغ"
+      "amount": "مبلغ",
+      "balance": "مانده"
     },
     "kind": {
       "grant": "اعطا",
@@ -367,7 +367,8 @@
     "search": "جست‌وجوی فضای کاری",
     "workspaces": "فضاهای کاری",
     "noWorkspaces": "هنوز فضای کاری‌ای نیست.",
-    "ledgerError": "تاریخچه بارگذاری نشد."
+    "ledgerError": "تاریخچه بارگذاری نشد.",
+    "reserved": "رزروشده"
   },
   "adjustForm": {
     "title": "تغییر موجودی",
@@ -637,7 +638,17 @@
       "rateLimited": "تعداد تلاش‌ها زیاد بود؛ کمی بعد دوباره تلاش کنید.",
       "generic": "حساب ساخته نشد. فیلدها را بررسی کنید و دوباره تلاش کنید."
     },
-    "passwordRule": "دست‌کم {{min}} کاراکتر"
+    "passwordRule": "دست‌کم {{min}} کاراکتر",
+    "server": {
+      "title": "این سرور",
+      "database": "پایگاه داده",
+      "files": "فایل‌ها",
+      "engine": "موتور گردش‌کار",
+      "email": "ایمیل",
+      "ready": "آماده",
+      "notReady": "آماده نیست",
+      "notSet": "تنظیم نشده"
+    }
   },
   "feedback": {
     "title": "بازخورد",
@@ -1128,6 +1139,21 @@
         "past_end_date": "دوره تمام شده"
       },
       "daysSince": "روز گذشته"
+    },
+    "stages": {
+      "label": "مرحله‌های پایان طرح",
+      "reminder": "یادآوری",
+      "beforeEnd": "۱۴، ۷ و ۱ روز پیش از پایان",
+      "ends": "پایان طرح",
+      "endDay": "روز ۰",
+      "readOnly": "فقط‌خواندنی",
+      "readOnlyDays": "۳۰ روز",
+      "beforeDeletion": "۱۴، ۷ و ۱ روز پیش از حذف",
+      "deletion": "فهرست حذف",
+      "deletionDay": "پس از ۳۰ روز",
+      "notRunning": "هنوز اجرا نمی‌شود",
+      "workspaces_one": "{{n}} فضای کاری",
+      "workspaces_other": "{{n}} فضای کاری"
     }
   },
   "feedbackDetail": {
@@ -1291,5 +1317,16 @@
       "safe": "قابل حذف",
       "unregistered": "ثبت‌نشده"
     }
+  },
+  "pay": {
+    "button": "پرداخت {{amount}}",
+    "title": "ثبت پرداخت",
+    "confirm": "ثبت پرداخت",
+    "cancel": "انصراف",
+    "to": "گیرنده",
+    "commissions": "تعداد کمیسیون",
+    "done": "پرداخت کمیسیون‌ها ثبت شد.",
+    "selectAll": "انتخاب همهٔ تأییدشده‌ها",
+    "select": "انتخاب {{amount}}، {{date}}"
   }
 }
