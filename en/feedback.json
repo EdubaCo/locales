@@ -10,8 +10,7 @@
     "label": "Type",
     "problem": "Problem",
     "question": "Question",
-    "idea": "Idea",
-    "praise": "Praise"
+    "idea": "Idea"
   },
   "message": {
     "label": "Message"
@@ -22,6 +21,49 @@
     "remove": "Remove screenshot",
     "take": "Take screenshot",
     "failed": "The screenshot could not be taken."
+  },
+  "attached": {
+    "title": "Also attached",
+    "page": "Page",
+    "version": "App version",
+    "browser": "Browser",
+    "language": "Language",
+    "recording": "Recording",
+    "recordingOn": "This tab, since it was opened",
+    "errorIds": "Error ids",
+    "steps": "Your last steps"
+  },
+  "trail": {
+    "kind": {
+      "navigation": "Opened",
+      "click": "Pressed",
+      "submit": "Sent form",
+      "request": "Request",
+      "error": "Error"
+    },
+    "role": {
+      "button": "button",
+      "link": "link",
+      "checkbox": "checkbox",
+      "radio": "option",
+      "switch": "switch",
+      "tab": "tab",
+      "menuitem": "menu item",
+      "option": "list item",
+      "combobox": "list",
+      "textbox": "field",
+      "slider": "slider"
+    },
+    "outcome": {
+      "ok": "done",
+      "failed": "failed"
+    },
+    "errorKind": {
+      "network": "no connection",
+      "timeout": "timed out"
+    },
+    "waiting": "no answer yet",
+    "seconds": "{{value}} s"
   },
   "send": "Send",
   "cancel": "Cancel",
