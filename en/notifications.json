@@ -80,6 +80,16 @@
     "removeError": "Couldn't remove the device. Try again.",
     "mutedHint": "Muted events never send push notifications."
   },
+  "quiet": {
+    "title": "Quiet time",
+    "between": "Nothing between",
+    "and": "and",
+    "from": "Quiet from",
+    "to": "Quiet until",
+    "clear": "Clear",
+    "daysOff": "Days off",
+    "timeZone": "Time zone"
+  },
   "theta": {
     "unread": "Unread",
     "open": "Open",
