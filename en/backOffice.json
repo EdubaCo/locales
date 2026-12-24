@@ -752,7 +752,13 @@
       "status": "Status",
       "recipient": "Recipient",
       "kind": "Kind",
-      "tenant": "Workspace"
+      "tenant": "Workspace",
+      "action": "Action"
+    },
+    "resend": {
+      "action": "Send again",
+      "sent": "Sent with a new link.",
+      "error": "The email was not sent."
     }
   },
   "packModeration": {
@@ -944,7 +950,9 @@
       "accept": "Use this rate",
       "acceptError": "That rate is no longer waiting. Check the current rate and try again.",
       "soldAt": "1 US dollar, sold at",
-      "marketLine": "Toman. Market {{market}} plus {{markup}}%"
+      "marketLine": "Toman. Market {{market}} plus {{markup}}%",
+      "ignore": "Ignore",
+      "ignoreError": "That rate is no longer waiting. Check the current rate and try again."
     },
     "settings": {
       "save": "Save changes",
@@ -1001,6 +1009,14 @@
       "high": "Highest",
       "last": "Last",
       "chart": "Market rate over the last 14 days, from {{low}} to {{high}} Toman"
+    },
+    "gateway": {
+      "title": "Zarinpal",
+      "takesPayments": "Takes payments",
+      "sandbox": "Sandbox",
+      "merchantId": "Merchant ID",
+      "yes": "Yes",
+      "no": "No"
     }
   },
   "dependencies": {
@@ -1157,6 +1173,20 @@
       "notRunning": "Not running yet",
       "workspaces_one": "{{n}} workspace",
       "workspaces_other": "{{n}} workspaces"
+    },
+    "run": {
+      "button_one": "Run now for {{n}} workspace",
+      "button_other": "Run now for {{n}} workspaces",
+      "title_one": "End the plan of {{n}} workspace and make it read-only?",
+      "title_other": "End the plans of {{n}} workspaces and make them read-only?",
+      "confirm": "End plans",
+      "cancel": "Cancel",
+      "error": "The run did not finish. Check the list and try again.",
+      "outcome": {
+        "ended": "Plan ended",
+        "not_due": "No longer due",
+        "failed": "Failed"
+      }
     }
   },
   "feedbackDetail": {
