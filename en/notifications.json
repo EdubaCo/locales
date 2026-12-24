@@ -35,7 +35,8 @@
     "node_failed": "Step could not run",
     "node_escalated": "Someone escalated a failed step",
     "project_customerRevisionApplied": "Customer revision applied",
-    "ai_creditExhausted": "AI credit has run out"
+    "ai_creditExhausted": "AI credit has run out",
+    "feedback_answered": "Eduba answered your request"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",
