@@ -48,6 +48,11 @@
     "away": "Away",
     "awayUntil": "Until {{date}}",
     "load": "{{open, number}} open",
-    "loadLate": "{{open, number}} open, {{late, number}} late"
+    "loadLate": "{{open, number}} open, {{late, number}} late",
+    "export": "Export",
+    "exportFailed": "Couldn't export the figures. Try again.",
+    "working": "Working",
+    "waiting": "Waiting",
+    "pickUp": "Waiting to be picked up"
   }
 }
