@@ -700,8 +700,7 @@
     "type": {
       "problem": "Problem",
       "question": "Question",
-      "idea": "Idea",
-      "praise": "Praise"
+      "idea": "Idea"
     },
     "open": "Open",
     "answer": "Answer",
