@@ -638,7 +638,17 @@
       "rateLimited": "Too many attempts. Try again shortly.",
       "generic": "Could not create the account. Check the fields and try again."
     },
-    "passwordRule": "{{min}} characters or more"
+    "passwordRule": "{{min}} characters or more",
+    "server": {
+      "title": "This server",
+      "database": "Database",
+      "files": "Files",
+      "engine": "Workflow engine",
+      "email": "Email",
+      "ready": "Ready",
+      "notReady": "Not ready",
+      "notSet": "Not set"
+    }
   },
   "feedback": {
     "title": "Feedback",
