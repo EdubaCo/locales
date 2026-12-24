@@ -32,7 +32,8 @@
     "groupMoney": "Money",
     "menu": "Open menu",
     "blockUsage": "Block usage",
-    "platformAdmins": "Platform admins"
+    "platformAdmins": "Platform admins",
+    "platformSettings": "Settings"
   },
   "plans": {
     "title": "Plan catalog",
@@ -1359,5 +1360,72 @@
     "cancel": "Cancel",
     "emailTaken": "A platform admin with this email already exists.",
     "addError": "Could not add the admin."
+  },
+  "platformSettings": {
+    "title": "Settings",
+    "intro": "These start from the server’s environment variables. A change here applies within a few seconds, with no restart.",
+    "loadError": "Could not load the settings.",
+    "on": "On",
+    "off": "Off",
+    "set": "Set",
+    "unset": "Not set",
+    "save": "Save",
+    "reset": "Reset",
+    "overridden": "Changed here",
+    "envValue": "Server value:",
+    "envOnly": "Set on the server only",
+    "envOnlyHelp": "Secrets, addresses and start-up values. Change them in the server’s environment file and restart.",
+    "error": {
+      "save": "Could not save the setting.",
+      "invalid": "This value is not valid.",
+      "zarinpal_unconfigured": "Set the Zarinpal merchant ID and callback address on the server first.",
+      "web_push_unconfigured": "Set a Web Push subject or a platform sender address on the server first."
+    },
+    "debugConfirm": {
+      "title": "Turn on debug mode?",
+      "body": "Debug mode records the whole session of everyone who uses this server, in every workspace, so the team can replay problems. Do not turn it on where customers work.",
+      "confirm": "Turn on",
+      "cancel": "Cancel"
+    },
+    "group": {
+      "feedback": "Feedback and debugging",
+      "links": "Public links",
+      "security": "Sign-in",
+      "features": "Features",
+      "payments": "Online payments",
+      "retention": "Data retention"
+    },
+    "field": {
+      "FEEDBACK_ENABLED": "Feedback form",
+      "DEBUG_MODE_ENABLED": "Debug mode",
+      "EDUBA_DOCS_BASE_URL": "Documentation site",
+      "EDUBA_STATUS_URL": "Status page",
+      "EDUBA_SUPPORT_EMAIL": "Support e-mail",
+      "AUTH_RATE_LIMIT_MAX": "Sign-in attempts per window",
+      "MARKETPLACE_ENABLED": "Marketplace",
+      "WEB_PUSH_ENABLED": "Browser push notifications",
+      "DEPENDENCY_STATUS_ENABLED": "Live dependency checks",
+      "BACKUP_ENABLED": "Daily backups",
+      "ZARINPAL_ENABLED": "Zarinpal checkout",
+      "ZARINPAL_SANDBOX": "Zarinpal test mode",
+      "FX_RATE_ENABLED": "Live dollar rate",
+      "EMAIL_LOG_RETENTION_DAYS": "Days to keep the e-mail log"
+    },
+    "help": {
+      "FEEDBACK_ENABLED": "Lets signed-in people send feedback from the app.",
+      "DEBUG_MODE_ENABLED": "Records whole sessions for debugging. Also turns the feedback form on.",
+      "EDUBA_DOCS_BASE_URL": "Where help links point.",
+      "EDUBA_STATUS_URL": "Linked from the sign-in pages.",
+      "EDUBA_SUPPORT_EMAIL": "Shown to people who cannot sign in.",
+      "AUTH_RATE_LIMIT_MAX": "How many tries one address gets before it has to wait.",
+      "MARKETPLACE_ENABLED": "Off stops every marketplace call to other servers.",
+      "WEB_PUSH_ENABLED": "Sends notifications through the browser maker’s push service.",
+      "DEPENDENCY_STATUS_ENABLED": "Asks public registries for newer versions and advisories.",
+      "BACKUP_ENABLED": "Backs up every managed workspace each day.",
+      "ZARINPAL_ENABLED": "Offers online payment to workspaces.",
+      "ZARINPAL_SANDBOX": "Payments go to the Zarinpal sandbox, so no real money moves.",
+      "FX_RATE_ENABLED": "Reads the dollar to rial price from Nobitex.",
+      "EMAIL_LOG_RETENTION_DAYS": "Older rows are deleted each day."
+    }
   }
 }
