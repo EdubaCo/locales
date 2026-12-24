@@ -738,7 +738,8 @@
       "password_reset": "Password reset",
       "magic_link": "Sign-in link",
       "notification": "Notification",
-      "platform_notification": "Platform notice"
+      "platform_notification": "Platform notice",
+      "invoice": "Invoice"
     },
     "filter": {
       "recipient": "Search by recipient",
@@ -823,7 +824,9 @@
       "paid": "Paid",
       "unpaid": "Not paid",
       "overdue_one": "{{count}} day late",
-      "overdue_other": "{{count}} days late"
+      "overdue_other": "{{count}} days late",
+      "draft": "Draft",
+      "sent": "Sent"
     },
     "actions": {
       "edit": "Edit"
@@ -831,7 +834,12 @@
     "toast": {
       "created": "Invoice recorded.",
       "updated": "Invoice updated.",
-      "error": "Something went wrong. Please try again."
+      "error": "Something went wrong. Please try again.",
+      "draft": "Kept as a draft.",
+      "deleted": "Draft deleted.",
+      "sent_one": "{{number}} sent to {{count}} admin.",
+      "sent_other": "{{number}} sent to {{count}} admins.",
+      "notEmailed": "{{number}} could not be emailed. Open it to email it again."
     },
     "breakdown": {
       "net": "Net {{amount}}",
@@ -842,7 +850,8 @@
       "all": "All",
       "overdue": "Late",
       "unpaid": "Not paid",
-      "paid": "Paid"
+      "paid": "Paid",
+      "draft": "Drafts"
     },
     "search": "Find an invoice",
     "noMatch": "No matching invoices.",
@@ -866,7 +875,24 @@
     "creditTip": "VAT is charged on the rest. This does not take credit out of the wallet.",
     "vat": "VAT, {{percent}}%",
     "toPay": "To pay",
-    "close": "Close"
+    "close": "Close",
+    "lines": "Lines",
+    "what": "What",
+    "quantity": "Quantity",
+    "price": "Price",
+    "addLine": "Add a line",
+    "removeLine": "Remove line",
+    "chooseTenant": "Choose a workspace",
+    "draftTitle": "Draft invoice",
+    "keepDraft": "Keep as draft",
+    "send": "Send",
+    "deleteDraft": "Delete draft",
+    "emailAgain": "Email again",
+    "errors": {
+      "no_admins": "This workspace has no admin to email.",
+      "email_not_configured": "Email is not set up, so nothing was sent.",
+      "not_a_draft": "This invoice was already sent."
+    }
   },
   "ai": {
     "title": "AI and credit",
