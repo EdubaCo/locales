@@ -40,6 +40,7 @@
     "thinking": "Rira is writing",
     "error": "Rira could not answer. Try again.",
     "gone": "This chat no longer exists.",
+    "support": "Send to support",
     "loadError": "The chat could not be loaded.",
     "listError": "Your chats could not be loaded.",
     "retry": "Try again",
