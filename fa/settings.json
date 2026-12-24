@@ -1774,6 +1774,26 @@
       "importUpdate_one": "به‌روزرسانی {{n}} نفر",
       "importUpdate_other": "به‌روزرسانی {{n}} نفر",
       "importBoth": "افزودن {{added}} و به‌روزرسانی {{updated}}"
+    },
+    "inviteMany": {
+      "title": "دعوت افراد",
+      "emails": "آدرس‌های ایمیل",
+      "invalid": "این‌ها آدرس ایمیل نیستند: {{list}}",
+      "submit_one": "دعوت {{n}} نفر",
+      "submit_other": "دعوت {{n}} نفر",
+      "state": {
+        "waiting": "در صف",
+        "sending": "در حال ارسال",
+        "invited": "دعوت شد",
+        "exists": "از قبل عضو است",
+        "noSeat": "جای خالی نمانده",
+        "failed": "ناموفق",
+        "notSent": "ارسال نشد"
+      },
+      "copy": "کپی لینک",
+      "copied": "کپی شد",
+      "retry": "تلاش دوباره",
+      "done": "بستن"
     }
   },
   "secrets": {
