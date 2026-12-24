@@ -190,7 +190,7 @@
   "theta": {
     "areas": "بخش‌ها",
     "pages": "صفحه‌های این بخش",
-    "waiting_one": "یک وظیفه منتظر شماست",
+    "waiting_one": "{{count}} وظیفه منتظر شماست",
     "waiting_other": "{{count}} وظیفه منتظر شماست",
     "theme": "پوسته",
     "mode": {
