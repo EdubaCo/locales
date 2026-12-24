@@ -897,7 +897,8 @@
     "body": "The pack's version of this workflow is published as its next version. New projects use it. Running work and existing projects stay on v{{current}}; a workflow admin can move a project from the project's page.",
     "confirm": "Upgrade",
     "cancel": "Cancel",
-    "error": "Couldn't upgrade the workflow. Please try again."
+    "error": "Couldn't upgrade the workflow. Please try again.",
+    "formsKept": "You changed these forms, so your version was kept: {{names}}."
   },
   "packRules": {
     "banner": "Pack version {{version}} has new or changed policy rules. Review them before they apply.",
