@@ -46,6 +46,8 @@
     "days": "{{n}} روز",
     "year": "یک سال",
     "away": "غیبت",
-    "awayUntil": "تا {{date}}"
+    "awayUntil": "تا {{date}}",
+    "load": "{{open, number}} باز",
+    "loadLate": "{{open, number}} باز، {{late, number}} دیرشده"
   }
 }

@@ -46,6 +46,8 @@
     "days": "{{n}} days",
     "year": "Year",
     "away": "Away",
-    "awayUntil": "Until {{date}}"
+    "awayUntil": "Until {{date}}",
+    "load": "{{open, number}} open",
+    "loadLate": "{{open, number}} open, {{late, number}} late"
   }
 }

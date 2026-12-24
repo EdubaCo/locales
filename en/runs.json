@@ -149,6 +149,7 @@
         "reassigned": "Step reassigned",
         "sentBack": "Step sent back",
         "takenBack": "Step taken back",
+        "reminded": "Reminder sent",
         "assignmentChanged": "Assignment changed",
         "bulkAssignmentChanged": "Assignment changed in bulk"
       },
@@ -198,6 +199,7 @@
           "reassigned": "{{actor}} reassigned {{step}} to {{target}}",
           "reassignedNoTarget": "{{actor}} reassigned {{step}}",
           "takenBack": "{{actor}} took back {{step}}",
+          "reminded": "{{actor}} sent a reminder about {{step}}",
           "sentBack": "{{actor}} sent {{step}} back",
           "claimed": "{{actor}} claimed {{step}}",
           "released": "{{actor}} released {{step}}"

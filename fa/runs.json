@@ -149,6 +149,7 @@
         "reassigned": "مرحله دوباره واگذار شد",
         "sentBack": "مرحله برگردانده شد",
         "takenBack": "مرحله پس گرفته شد",
+        "reminded": "یادآوری فرستاده شد",
         "assignmentChanged": "واگذاری عوض شد",
         "bulkAssignmentChanged": "واگذاری گروهی عوض شد"
       },
@@ -198,6 +199,7 @@
           "reassigned": "{{actor}} «{{step}}» را به {{target}} واگذار کرد",
           "reassignedNoTarget": "{{actor}} «{{step}}» را واگذار کرد",
           "takenBack": "{{actor}} «{{step}}» را پس گرفت",
+          "reminded": "{{actor}} «{{step}}» را یادآوری کرد",
           "sentBack": "{{actor}} «{{step}}» را برگرداند",
           "claimed": "{{actor}} «{{step}}» را بر عهده گرفت",
           "released": "{{actor}} «{{step}}» را رها کرد"
