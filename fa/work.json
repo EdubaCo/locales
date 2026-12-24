@@ -424,6 +424,8 @@
         "reassignedNoActor": "این مرحله واگذار شد",
         "takenBack": "{{actor}} مرحلهٔ قبل را پس گرفت",
         "takenBackNoActor": "مرحلهٔ قبل پس گرفته شد",
+        "reminded": "{{actor}} برای این مرحله یادآوری فرستاد",
+        "remindedNoActor": "برای این مرحله یادآوری فرستاده شد",
         "sentBack": "{{actor}} این مرحله را برگشت داد",
         "sentBackNoActor": "این مرحله برگشت داده شد",
         "reason": "دلیل: {{reason}}"
@@ -705,6 +707,17 @@
     "handOver": "واگذاری",
     "handOverFrom": "واگذاری کار {{name}}",
     "giveTo": "واگذاری به",
-    "handOverTo": "واگذاری به {{name}}"
+    "handOverTo": "واگذاری به {{name}}",
+    "requestedBy": "درخواست‌کننده",
+    "handOverCount_one": "واگذاری {{count, number}} مورد به {{name}}",
+    "handOverCount_other": "واگذاری {{count, number}} مورد به {{name}}",
+    "handedOver": "واگذار شد",
+    "handOverFailed": "واگذار نشد"
+  },
+  "remind": {
+    "button": "یادآوری",
+    "person": "یادآوری به {{name}}",
+    "sent": "یادآوری شد",
+    "error": "یادآوری فرستاده نشد. دوباره امتحان کنید."
   }
 }

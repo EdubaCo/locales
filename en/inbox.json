@@ -184,6 +184,15 @@
     "files": "Files",
     "openFile": "Open {{name}}",
     "noDone": "No finished tasks yet.",
-    "chooseTask": "No task is open here."
+    "chooseTask": "No task is open here.",
+    "approveSeveral": "Approve several",
+    "approveAll_one": "{{count, number}} can be approved here",
+    "approveAll_other": "All {{count, number}} that can be approved here",
+    "approveCount_one": "Approve {{count, number}}",
+    "approveCount_other": "Approve {{count, number}}",
+    "approveCancel": "Cancel",
+    "approveClose": "Close",
+    "decideThere": "Decided on its own page",
+    "approve": "Approve"
   }
 }

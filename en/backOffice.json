@@ -31,7 +31,8 @@
     "groupCustomers": "Customers",
     "groupMoney": "Money",
     "menu": "Open menu",
-    "blockUsage": "Block usage"
+    "blockUsage": "Block usage",
+    "platformAdmins": "Platform admins"
   },
   "plans": {
     "title": "Plan catalog",
@@ -338,10 +339,11 @@
     "pending": "Waiting",
     "adjust": "Change balance",
     "table": {
+      "status": "Status",
       "date": "When",
       "reason": "What",
-      "status": "Status",
-      "amount": "Amount"
+      "amount": "Amount",
+      "balance": "Balance"
     },
     "kind": {
       "grant": "Grant",
@@ -367,7 +369,8 @@
     "search": "Find a workspace",
     "workspaces": "Workspaces",
     "noWorkspaces": "No workspaces yet.",
-    "ledgerError": "Could not load the history."
+    "ledgerError": "Could not load the history.",
+    "reserved": "Reserved"
   },
   "adjustForm": {
     "title": "Change balance",
@@ -637,7 +640,17 @@
       "rateLimited": "Too many attempts. Try again shortly.",
       "generic": "Could not create the account. Check the fields and try again."
     },
-    "passwordRule": "{{min}} characters or more"
+    "passwordRule": "{{min}} characters or more",
+    "server": {
+      "title": "This server",
+      "database": "Database",
+      "files": "Files",
+      "engine": "Workflow engine",
+      "email": "Email",
+      "ready": "Ready",
+      "notReady": "Not ready",
+      "notSet": "Not set"
+    }
   },
   "feedback": {
     "title": "Feedback",
@@ -1128,6 +1141,21 @@
         "past_end_date": "Period is over"
       },
       "daysSince": "Days since"
+    },
+    "stages": {
+      "label": "Plan end stages",
+      "reminder": "Reminder",
+      "beforeEnd": "14, 7 and 1 days before",
+      "ends": "Plan ends",
+      "endDay": "Day 0",
+      "readOnly": "Read only",
+      "readOnlyDays": "30 days",
+      "beforeDeletion": "14, 7 and 1 days before deletion",
+      "deletion": "Deletion list",
+      "deletionDay": "After 30 days",
+      "notRunning": "Not running yet",
+      "workspaces_one": "{{n}} workspace",
+      "workspaces_other": "{{n}} workspaces"
     }
   },
   "feedbackDetail": {
@@ -1291,5 +1319,35 @@
       "safe": "Safe to remove",
       "unregistered": "Not registered"
     }
+  },
+  "pay": {
+    "button": "Pay {{amount}}",
+    "title": "Mark as paid",
+    "confirm": "Mark paid",
+    "cancel": "Cancel",
+    "to": "To",
+    "commissions": "Commissions",
+    "done": "Commissions marked paid.",
+    "selectAll": "Select all confirmed",
+    "select": "Select {{amount}}, {{date}}"
+  },
+  "platformAdmins": {
+    "title": "Platform admins",
+    "add": "Add admin",
+    "loadError": "Could not load the platform admins.",
+    "loading": "Loading platform admins",
+    "name": "Name",
+    "nameOptional": "Name (optional)",
+    "email": "Email",
+    "twoStep": "Two-step sign-in",
+    "twoStepOn": "On",
+    "twoStepPending": "Set up at first sign-in",
+    "added": "Added",
+    "password": "First password",
+    "passwordHint": "At least 12 characters. Give it to them privately; they set up two-step sign-in the first time they sign in.",
+    "submit": "Add",
+    "cancel": "Cancel",
+    "emailTaken": "A platform admin with this email already exists.",
+    "addError": "Could not add the admin."
   }
 }

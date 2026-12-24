@@ -54,12 +54,12 @@
       "drafts": "پیش‌نویس‌ها",
       "form": "فرم",
       "version": "نسخه",
-      "used": "کاربرد",
+      "used": "استفاده‌شده در",
       "changed": "آخرین تغییر",
       "liveVersion": "نسخهٔ {{version}} فعال",
       "nextDraft": "پیش‌نویس نسخهٔ {{version}}",
-      "find": "جستجوی فرم",
-      "menu": "کارهای {{name}}",
+      "find": "جست‌وجوی فرم",
+      "menu": "عملیات برای {{name}}",
       "noMatch": "فرمی پیدا نشد."
     }
   },
@@ -352,5 +352,22 @@
     "limit": "حداکثر {{count}} فایل.",
     "tooFew": "دست‌کم {{count}} فایل اضافه کنید.",
     "accept": "نوع‌های مجاز: {{types}}"
+  },
+  "range": {
+    "both": {
+      "none": "از {{min}} تا {{max}}",
+      "within": "در محدودهٔ {{min}} تا {{max}}",
+      "outside": "خارج از محدودهٔ {{min}} تا {{max}}"
+    },
+    "min": {
+      "none": "دست‌کم {{min}}",
+      "within": "دست‌کم {{min}}",
+      "outside": "کمتر از {{min}}"
+    },
+    "max": {
+      "none": "حداکثر {{max}}",
+      "within": "حداکثر {{max}}",
+      "outside": "بیشتر از {{max}}"
+    }
   }
 }

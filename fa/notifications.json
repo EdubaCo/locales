@@ -22,6 +22,7 @@
   "types": {
     "token_assigned": "وظیفه‌ای به شما واگذار شد",
     "token_takenBack": "مرحله‌ای که به شما رسیده بود پس گرفته شد",
+    "token_reminded": "یادآوری: یک مرحله منتظر شماست",
     "task_fileAdded": "فایلی به وظیفهٔ شما اضافه شد",
     "task_commentMention": "در یک وظیفه از شما نام برده شد",
     "task_commentReply": "به نظر شما پاسخ داده شد",
@@ -53,7 +54,9 @@
     "saveError": "ترجیح ذخیره نشد",
     "loading": "در حال بارگذاری ترجیحات…",
     "error": "ترجیحات بارگذاری نشد",
-    "columnPush": "اعلان فوری"
+    "columnPush": "اعلان فوری",
+    "columnInApp": "داخل برنامه",
+    "columnEmail": "ایمیل"
   },
   "channels": {
     "in_app_only": "فقط داخل برنامه",
