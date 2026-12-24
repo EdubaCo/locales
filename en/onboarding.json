@@ -54,5 +54,13 @@
       "packCertified": "Certified",
       "packDraft": "Draft"
     }
+  },
+  "theta": {
+    "step": {
+      "branding": "Your mark",
+      "people": "Your people",
+      "workflow": "First workflow"
+    },
+    "later": "Leave for later"
   }
 }

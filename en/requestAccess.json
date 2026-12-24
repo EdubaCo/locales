@@ -58,5 +58,19 @@
     "privacy": "Privacy",
     "terms": "Terms",
     "licenses": "Licenses"
+  },
+  "theta": {
+    "title": "Ask for a workspace",
+    "people": "People",
+    "choose": "Choose",
+    "received": "We have it, {{name}}",
+    "route": "Progress of your request",
+    "asked": "Asked",
+    "read": "Read",
+    "ready": "Ready",
+    "you": "You",
+    "team": "Eduba team",
+    "byEmail": "By email",
+    "answerTo": "The answer goes to {{email}}."
   }
 }

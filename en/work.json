@@ -410,12 +410,10 @@
       "due": "Due {{date}}",
       "yes": "Yes",
       "no": "No",
-      "rows_one": "{{count}} row",
-      "rows_other": "{{count}} rows",
       "status": {
         "open": "Waiting",
         "sent_back": "Sent back",
-        "taken_back": "Taken back",
+        "taken_back": "Returned to the previous step",
         "closed": "Closed"
       },
       "events": {
@@ -424,13 +422,15 @@
         "reassigned": "{{actor}} reassigned this step to {{target}}",
         "reassignedNoTarget": "{{actor}} reassigned this step",
         "reassignedNoActor": "This step was reassigned",
-        "takenBack": "{{actor}} took this step back",
-        "takenBackNoActor": "This step was taken back",
+        "takenBack": "{{actor}} took back the previous step",
+        "takenBackNoActor": "The previous step was taken back",
         "sentBack": "{{actor}} sent this step back",
         "sentBackNoActor": "This step was sent back",
         "reason": "Reason: {{reason}}"
       },
-      "next": "Next"
+      "next": "Next",
+      "rows_one": "{{count}} row",
+      "rows_other": "{{count}} rows"
     },
     "dueChip": {
       "overdue": "Overdue {{when}}",
@@ -441,6 +441,7 @@
     "diagram": "Diagram",
     "diagramClose": "Close",
     "diagramError": "The diagram could not be loaded.",
+    "formError": "The form of this step could not be loaded.",
     "sendBack": {
       "open": "Send back",
       "title": "Send back to {{step}}",
@@ -574,7 +575,10 @@
     },
     "success": "Task created — {{name}}",
     "linkedTitle": "Start a linked task",
-    "linkedSubtitle": "Pick one of the workflows this task's workflow allows, then set the details. The new task stays linked to this one."
+    "linkedSubtitle": "Pick one of the workflows this task's workflow allows, then set the details. The new task stays linked to this one.",
+    "theta": {
+      "route": "It will travel like this"
+    }
   },
   "actions": {
     "menu": "Actions",
@@ -667,5 +671,29 @@
   "export": {
     "success": "Inbox exported.",
     "error": "Couldn't export the inbox. Please try again."
+  },
+  "theta": {
+    "addFile": "Add a file",
+    "changes": "Changes",
+    "needed": "Needed",
+    "filled": "{{done}} of {{total}} filled",
+    "goesNextTo": "Goes next to",
+    "workflow": "Workflow",
+    "step": "Step",
+    "stepOf": "{{current}} of {{total}}",
+    "due": "Due",
+    "finished": "Finished",
+    "thisStep": "This step",
+    "record": "Record",
+    "parts": "Parts of this task",
+    "yourTurn": "Your turn:",
+    "less": "Less: {{field}}",
+    "more": "More: {{field}}",
+    "whoFixes": "Who fixes it",
+    "sendBackTo": "Send back to {{name}}",
+    "handOver": "Hand over",
+    "handOverFrom": "Hand over from {{name}}",
+    "giveTo": "Give to",
+    "handOverTo": "Hand over to {{name}}"
   }
 }

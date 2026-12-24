@@ -76,5 +76,10 @@
     "error": "Couldn't turn on push notifications. Try again.",
     "removeError": "Couldn't remove the device. Try again.",
     "mutedHint": "Muted events never send push notifications."
+  },
+  "theta": {
+    "unread": "Unread",
+    "open": "Open",
+    "review": "Review"
   }
 }

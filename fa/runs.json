@@ -237,7 +237,7 @@
       "open": "در انتظار",
       "completed": "انجام شد",
       "sent_back": "برگشت داده شد",
-      "taken_back": "پس گرفته شد",
+      "taken_back": "به مرحلهٔ قبل برگشت",
       "closed": "پایان‌یافته"
     }
   },
@@ -338,5 +338,19 @@
     },
     "sentBack_one": "یک بار برگشت خورده",
     "sentBack_other": "{{count}} بار برگشت خورده"
+  },
+  "theta": {
+    "workflow": "گردش‌کار",
+    "started": "شروع",
+    "runningFor": "زمان گذشته",
+    "took": "مدت",
+    "step": "مرحله",
+    "stepOf": "{{current}} از {{total}}",
+    "soFar": "تا الان {{duration}}",
+    "timeSpent": "زمان هر مرحله",
+    "record": "سوابق",
+    "parts": "بخش‌های این اجرا",
+    "collected": "اطلاعات ثبت‌شده",
+    "path": "مراحل اجرا"
   }
 }

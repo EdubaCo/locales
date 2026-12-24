@@ -410,12 +410,10 @@
       "due": "سررسید: {{date}}",
       "yes": "بله",
       "no": "خیر",
-      "rows_one": "{{count}} ردیف",
-      "rows_other": "{{count}} ردیف",
       "status": {
         "open": "در انتظار",
         "sent_back": "برگشت داده شد",
-        "taken_back": "پس گرفته شد",
+        "taken_back": "به مرحلهٔ قبل برگشت",
         "closed": "بسته شد"
       },
       "events": {
@@ -424,13 +422,15 @@
         "reassigned": "{{actor}} این مرحله را به {{target}} واگذار کرد",
         "reassignedNoTarget": "{{actor}} این مرحله را واگذار کرد",
         "reassignedNoActor": "این مرحله واگذار شد",
-        "takenBack": "{{actor}} این مرحله را پس گرفت",
-        "takenBackNoActor": "این مرحله پس گرفته شد",
+        "takenBack": "{{actor}} مرحلهٔ قبل را پس گرفت",
+        "takenBackNoActor": "مرحلهٔ قبل پس گرفته شد",
         "sentBack": "{{actor}} این مرحله را برگشت داد",
         "sentBackNoActor": "این مرحله برگشت داده شد",
         "reason": "دلیل: {{reason}}"
       },
-      "next": "بعدی"
+      "next": "بعدی",
+      "rows_one": "{{count}} ردیف",
+      "rows_other": "{{count}} ردیف"
     },
     "dueChip": {
       "overdue": "سررسید گذشته: {{when}}",
@@ -441,6 +441,7 @@
     "diagram": "نمودار",
     "diagramClose": "بستن",
     "diagramError": "نمودار بارگذاری نشد.",
+    "formError": "فرم این مرحله بارگذاری نشد.",
     "sendBack": {
       "open": "برگرداندن",
       "title": "برگرداندن به «{{step}}»",
@@ -574,7 +575,10 @@
     },
     "success": "وظیفه ساخته شد — {{name}}",
     "linkedTitle": "شروع وظیفهٔ مرتبط",
-    "linkedSubtitle": "یکی از گردش‌کارهایی را که گردش‌کار این وظیفه اجازه می‌دهد انتخاب کنید و جزئیات را وارد کنید. وظیفهٔ جدید به این وظیفه مرتبط می‌ماند."
+    "linkedSubtitle": "یکی از گردش‌کارهایی را که گردش‌کار این وظیفه اجازه می‌دهد انتخاب کنید و جزئیات را وارد کنید. وظیفهٔ جدید به این وظیفه مرتبط می‌ماند.",
+    "theta": {
+      "route": "مسیر کار"
+    }
   },
   "actions": {
     "menu": "عملیات",
@@ -667,5 +671,29 @@
   "export": {
     "success": "خروجی کارتابل گرفته شد.",
     "error": "خروجی کارتابل گرفته نشد. دوباره تلاش کنید."
+  },
+  "theta": {
+    "addFile": "افزودن فایل",
+    "changes": "تغییرات",
+    "needed": "لازم است",
+    "filled": "{{done}} از {{total}} پر شده",
+    "goesNextTo": "نفر بعد",
+    "workflow": "گردش‌کار",
+    "step": "مرحله",
+    "stepOf": "{{current}} از {{total}}",
+    "due": "سررسید",
+    "finished": "پایان",
+    "thisStep": "این مرحله",
+    "record": "سوابق",
+    "parts": "بخش‌های این وظیفه",
+    "yourTurn": "نوبت شماست:",
+    "less": "کمتر: {{field}}",
+    "more": "بیشتر: {{field}}",
+    "whoFixes": "اصلاح با",
+    "sendBackTo": "برگرداندن به {{name}}",
+    "handOver": "واگذاری",
+    "handOverFrom": "واگذاری کار {{name}}",
+    "giveTo": "واگذاری به",
+    "handOverTo": "واگذاری به {{name}}"
   }
 }

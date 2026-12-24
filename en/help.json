@@ -34,5 +34,15 @@
     "error": "Something went wrong. Please try again.",
     "retry": "Try again",
     "required": "Please enter a message."
+  },
+  "theta": {
+    "search": "Search help",
+    "route": "The route",
+    "finished": "Finished",
+    "turn": "Your turn",
+    "waiting": "With someone else",
+    "soon": "Due soon",
+    "late": "Late",
+    "guide": "Open the guide"
   }
 }

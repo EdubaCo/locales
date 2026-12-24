@@ -49,7 +49,9 @@
     "privacy": "Privacy",
     "profile": "Profile",
     "profileFields": "Profile fields",
-    "accountSecurity": "Sign-in security"
+    "accountSecurity": "Sign-in security",
+    "find": "Find a setting",
+    "noneFound": "No setting found."
   },
   "files": {
     "title": "Files on tasks",
@@ -60,7 +62,11 @@
     "edit": "Change",
     "view": "View",
     "loadError": "We couldn’t load this setting. Try again.",
-    "saveError": "We couldn’t save this setting. Try again."
+    "saveError": "We couldn’t save this setting. Try again.",
+    "theta": {
+      "who": "Who may add files to any task",
+      "everyone": "Everyone on the task"
+    }
   },
   "comingSoon": {
     "title": "{{section}} coming soon",
@@ -413,6 +419,60 @@
       "passkeys": "Also remove their passkeys",
       "cancel": "Cancel",
       "confirm": "Reset 2FA"
+    },
+    "theta": {
+      "seats": "{{used}} of {{cap}} seats",
+      "fromFile": "Add from a file",
+      "invite": "Invite",
+      "find": "Find a person",
+      "people": "People",
+      "invited": "Invited",
+      "machines": "Machines",
+      "off": "Switched off",
+      "person": "Person",
+      "unit": "Unit",
+      "status": {
+        "active": "Active",
+        "invited": "Invited",
+        "suspended": "Switched off",
+        "retired": "Retired"
+      },
+      "sendAgain": "Send again",
+      "open": "Open {{name}}",
+      "listSeparator": ", ",
+      "since": "Here since",
+      "place": "Place",
+      "reportsTo": "Reports to",
+      "groups": "Groups",
+      "access": "Access",
+      "signIn": "Sign-in",
+      "password": "Password",
+      "authenticator": "authenticator",
+      "passkeys_one": "{{count}} passkey",
+      "passkeys_other": "{{count}} passkeys",
+      "leaving": "Leaving",
+      "account": "Account",
+      "eraseData": "Erase personal data",
+      "erase": "Erase...",
+      "close": "Close",
+      "importTitle": "Add people from a file",
+      "pasted": "Pasted text",
+      "replace": "Replace",
+      "rows_one": "{{n}} row",
+      "rows_other": "{{n}} rows",
+      "ready_one": "{{n}} ready",
+      "ready_other": "{{n}} ready",
+      "toFix_one": "{{n}} to fix",
+      "toFix_other": "{{n}} to fix",
+      "alreadyHere_one": "{{n}} already here",
+      "alreadyHere_other": "{{n}} already here",
+      "here": "Already here",
+      "line": "Line {{n}}",
+      "importAdd_one": "Add {{n}} person",
+      "importAdd_other": "Add {{n}} people",
+      "importUpdate_one": "Update {{n}} person",
+      "importUpdate_other": "Update {{n}} people",
+      "importBoth": "Add {{added}}, update {{updated}}"
     }
   },
   "groups": {
@@ -471,6 +531,12 @@
       "deleted": "Group “{{name}}” deleted.",
       "membersSaved": "Members of “{{name}}” updated.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "edit": "Edit",
+      "people": "People",
+      "add": "Add a person",
+      "remove": "Remove {{name}}"
     }
   },
   "orgChart": {
@@ -555,7 +621,17 @@
     "collapseUnit": "Hide the units under {{name}}",
     "moreMembers": "+{{count}} more",
     "membersListTitle": "Members of {{name}}",
-    "close": "Close"
+    "close": "Close",
+    "theta": {
+      "chart": "Chart",
+      "list": "List",
+      "newUnit": "New unit",
+      "noHead": "No head",
+      "people": "People",
+      "remove": "Remove {{name}}",
+      "addPerson": "Add a person",
+      "addBelow": "Add a unit below"
+    }
   },
   "delegations": {
     "title": "Delegations",
@@ -634,6 +710,21 @@
       "created": "Delegation created.",
       "revoked": "Delegation revoked.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "status": {
+        "active": "Now",
+        "scheduled": "Coming",
+        "expired": "Finished",
+        "revoked": "Stopped"
+      },
+      "filter": {
+        "all": "All",
+        "now": "Now",
+        "coming": "Coming",
+        "past": "Past"
+      },
+      "stop": "Stop"
     }
   },
   "roles": {
@@ -746,6 +837,13 @@
         "ruleRemoved": "Rule removed",
         "other": "Policy change"
       }
+    },
+    "theta": {
+      "find": "Find a permission",
+      "notSet": "Not set",
+      "holders": "People with this role",
+      "people": "People",
+      "remove": "Remove {{name}}"
     }
   },
   "packs": {
@@ -906,6 +1004,19 @@
         "published": "“{{packId}}” published as a draft.",
         "submitted": "“{{packId}}” submitted."
       }
+    },
+    "theta": {
+      "title": "Packs",
+      "browse": "Browse",
+      "search": "Find a pack",
+      "noMatch": "No pack matches.",
+      "importFile": "Import a file",
+      "notCertified": "Not certified",
+      "who": "Who does these jobs here?",
+      "official": "Official · {{publisher}}",
+      "community": "Community · {{publisher}}",
+      "inside": "Inside",
+      "revision": "Revision {{number}}"
     }
   },
   "fieldHints": {
@@ -966,6 +1077,12 @@
       "enforceHint": "Disable password sign-in except for admin break-glass.",
       "allowAdminFallback": "Allow admin password fallback",
       "allowAdminFallbackHint": "Admins can still sign in with a password if SSO is down."
+    },
+    "theta": {
+      "mustContain": "Must contain",
+      "capital": "Capital letter",
+      "number": "Number",
+      "symbol": "Symbol"
     }
   },
   "eventLog": {
@@ -1116,6 +1233,12 @@
       "edubaUnavailable": "Not set up on this installation.",
       "own": "Your own provider and key",
       "ownHint": "You pay your provider directly. Eduba does not measure or limit this use."
+    },
+    "theta": {
+      "cap": "Each person may use",
+      "aMonth": "a month",
+      "all": "All",
+      "left": "Credit left"
     }
   },
   "storage": {
@@ -1176,6 +1299,12 @@
       "cors_download": "Browsers can't download from your workspace. Add the CORS rule below.",
       "range_read": "Partial downloads ignore the file type and download name.",
       "cors_headers": "The bucket doesn't expose every header in the CORS rule below."
+    },
+    "theta": {
+      "managed": "Eduba keeps files",
+      "byo": "Our own storage",
+      "byoSub": "S3, MinIO and compatible",
+      "connection": "Connection"
     }
   },
   "dbConnector": {
@@ -1222,6 +1351,11 @@
     "enterpriseOnly": {
       "title": "Your own database is available on Enterprise",
       "body": "Your data is kept on our managed database, within your plan's quota. To run on your own PostgreSQL server, contact us about the Enterprise plan."
+    },
+    "theta": {
+      "managed": "Eduba runs it",
+      "byo": "Our own PostgreSQL",
+      "connection": "Connection"
     }
   },
   "move": {
@@ -1276,6 +1410,10 @@
       "copy_failed": "The copy broke off.",
       "copy_differs": "The copy did not match the original.",
       "interrupted": "The connection settings changed during the move."
+    },
+    "theta": {
+      "back": "Moving back",
+      "return": "Return the data to Eduba"
     }
   },
   "subscription": {
@@ -1334,6 +1472,23 @@
       "byo": "On your own server, so the plan limit does not apply",
       "storageFull": "Full. New uploads are refused until the plan is upgraded.",
       "databaseFull": "Full. New uploads, records and tasks are refused until the plan is upgraded."
+    },
+    "theta": {
+      "of": "of {{cap}}",
+      "database": "Database",
+      "storage": "Files",
+      "unlimited": "{{what}}: unlimited",
+      "seatCount_one": "{{n}} seat",
+      "seatCount_other": "{{n}} seats",
+      "workflowCount_one": "{{n}} workflow",
+      "workflowCount_other": "{{n}} workflows",
+      "runCount_one": "{{n}} run a month",
+      "runCount_other": "{{n}} runs a month",
+      "price": {
+        "monthly": "{{price}} a month",
+        "annual": "{{price}} a year",
+        "custom": "{{price}}, custom billing"
+      }
     }
   },
   "referralCredits": {
@@ -1417,6 +1572,14 @@
         "available": "Available",
         "reversed": "Reversed"
       }
+    },
+    "theta": {
+      "discount": "Your discount",
+      "brought": "Workspaces you brought",
+      "toSpend": "Credit to spend",
+      "highest": "Highest",
+      "workspaces_one": "{{n}} workspace",
+      "workspaces_other": "{{n}} workspaces"
     }
   },
   "landing": {
@@ -1459,7 +1622,12 @@
     "languageLabel": "Default language",
     "languageHint": "Members who haven't picked a language of their own see the app in this one.",
     "uiModeLabel": "Default display mode",
-    "uiModeHint": "Members who haven't picked a mode of their own start in this one."
+    "uiModeHint": "Members who haven't picked a mode of their own start in this one.",
+    "theta": {
+      "name": "Name",
+      "defaults": "Defaults for new people",
+      "data": "Where data is kept"
+    }
   },
   "branding": {
     "title": "Branding",
@@ -1516,6 +1684,16 @@
     "readOnly": {
       "title": "View-only access",
       "body": "Branding is managed by a tenant admin. You can view it but not make changes."
+    },
+    "theta": {
+      "mark": "Mark",
+      "words": "Words",
+      "preview": "Preview",
+      "view": {
+        "login": "Sign-in",
+        "shell": "App",
+        "email": "Email"
+      }
     }
   },
   "preferences": {
@@ -1577,7 +1755,12 @@
     "save": "Save typography",
     "saved": "Default typography saved.",
     "saveError": "Couldn't save typography. Please try again.",
-    "systemFont": "System default"
+    "systemFont": "System default",
+    "theta": {
+      "title": "Type",
+      "ltr": "Left to right",
+      "rtl": "Right to left"
+    }
   },
   "language": {
     "title": "Language & region",
@@ -1647,6 +1830,11 @@
       "deleted": "{{name}} was deleted.",
       "inUse": "A connector still uses this secret. Remove it from the connector first.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "replace": "Replace",
+      "close": "Close",
+      "writeOnly": "No one can read the value again, only replace it."
     }
   },
   "privacy": {
@@ -1759,6 +1947,9 @@
       "resumed": "{{name}} was resumed.",
       "deleted": "{{name}} was deleted.",
       "error": "Something went wrong. Please try again."
+    },
+    "theta": {
+      "open": "Open"
     }
   },
   "profile": {
@@ -1849,7 +2040,13 @@
     },
     "save": "Save profile settings",
     "saved": "Profile settings saved.",
-    "saveFailed": "The profile settings could not be saved. Try again."
+    "saveFailed": "The profile settings could not be saved. Try again.",
+    "theta": {
+      "fields": "What people fill in",
+      "field": "Field",
+      "selfEdit": "Person may change it",
+      "seenBy": "Seen by"
+    }
   },
   "payments": {
     "renew": {
@@ -1922,6 +2119,10 @@
       "quote_expired": "This price has expired. Get the new price.",
       "provider_unavailable": "The payment page is not answering. Try again in a moment.",
       "generic": "Something went wrong. Try again."
+    },
+    "theta": {
+      "credit": "Credit",
+      "cancel": "Cancel"
     }
   },
   "accountSecurity": {
@@ -2005,6 +2206,23 @@
       "title": "Set up two-step sign-in",
       "body": "This workspace asks for a code from an authenticator app when you sign in. Set it up once to continue.",
       "start": "Set it up"
+    },
+    "theta": {
+      "secondStep": "Second step",
+      "left": "{{count}} left"
     }
+  },
+  "theta": {
+    "workspace": "Workspace",
+    "people": "People",
+    "data": "Data and connections",
+    "needsYou": "Needs you",
+    "parked_one": "{{count}} email is parked",
+    "parked_other": "{{count}} emails are parked",
+    "sort": "Sort them",
+    "full": "{{what}} is almost full, {{used}} of {{max}}",
+    "storage": "File storage",
+    "database": "Database",
+    "plan": "See the plan"
   }
 }
