@@ -352,5 +352,22 @@
     "limit": "No more than {{count}} files.",
     "tooFew": "Add at least {{count}} files.",
     "accept": "Accepted types: {{types}}"
+  },
+  "range": {
+    "both": {
+      "none": "{{min}} to {{max}}",
+      "within": "Within {{min}} to {{max}}",
+      "outside": "Outside {{min}} to {{max}}"
+    },
+    "min": {
+      "none": "At least {{min}}",
+      "within": "At least {{min}}",
+      "outside": "Below {{min}}"
+    },
+    "max": {
+      "none": "At most {{max}}",
+      "within": "At most {{max}}",
+      "outside": "Above {{max}}"
+    }
   }
 }
