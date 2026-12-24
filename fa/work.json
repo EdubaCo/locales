@@ -413,7 +413,7 @@
       "status": {
         "open": "در انتظار",
         "sent_back": "برگشت داده شد",
-        "taken_back": "پس گرفته شد",
+        "taken_back": "به مرحلهٔ قبل برگشت",
         "closed": "بسته شد"
       },
       "events": {
@@ -422,8 +422,8 @@
         "reassigned": "{{actor}} این مرحله را به {{target}} واگذار کرد",
         "reassignedNoTarget": "{{actor}} این مرحله را واگذار کرد",
         "reassignedNoActor": "این مرحله واگذار شد",
-        "takenBack": "{{actor}} این مرحله را پس گرفت",
-        "takenBackNoActor": "این مرحله پس گرفته شد",
+        "takenBack": "{{actor}} مرحلهٔ قبل را پس گرفت",
+        "takenBackNoActor": "مرحلهٔ قبل پس گرفته شد",
         "sentBack": "{{actor}} این مرحله را برگشت داد",
         "sentBackNoActor": "این مرحله برگشت داده شد",
         "reason": "دلیل: {{reason}}"
@@ -439,6 +439,7 @@
     "diagram": "نمودار",
     "diagramClose": "بستن",
     "diagramError": "نمودار بارگذاری نشد.",
+    "formError": "فرم این مرحله بارگذاری نشد.",
     "sendBack": {
       "open": "برگرداندن",
       "title": "برگرداندن به «{{step}}»",

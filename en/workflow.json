@@ -123,6 +123,25 @@
     "saved": "Saved",
     "saveError": "Save failed",
     "saveStale": "Draft changed elsewhere",
+    "saveRetry": "Try again",
+    "saveKeepMine": "Keep my version",
+    "saveUseSaved": "Load the saved draft",
+    "replaceMine": {
+      "title": "Replace your changes with the saved draft?",
+      "confirm": "Replace",
+      "cancel": "Cancel"
+    },
+    "restore": {
+      "title": "Unsaved changes from {{date}}",
+      "changedSince": "The draft was changed elsewhere after that.",
+      "apply": "Restore my changes",
+      "discard": "Discard them"
+    },
+    "leave": {
+      "title": "Leave without saving?",
+      "stay": "Stay",
+      "confirm": "Leave"
+    },
     "zoomIn": "Zoom in",
     "zoomOut": "Zoom out",
     "zoomReset": "Fit to viewport",
@@ -376,6 +395,9 @@
         },
         "searchPlaceholder": "Search…",
         "noResults": "No matches.",
+        "roleHolders_one": "{{count}} person",
+        "roleHolders_other": "{{count}} people",
+        "roleNoHolders": "Nobody has this role",
         "clear": "Clear",
         "dynamic": {
           "hint": "A FEEL variable path resolved to an assignee at runtime, e.g. variables.reviewerId.",
@@ -751,6 +773,7 @@
         "callableOneStart": "A workflow used as a step must have exactly one start.",
         "callableLinkedTaskStart": "Step '{{node}}' starts a linked task, which a workflow used as a step cannot do. Move that step to the workflow that uses this one, or turn off Use as a step.",
         "formNotFound": "Step '{{step}}' uses a form that does not exist or has no published version. Pick another form.",
+        "requireFormWithoutForm": "Step '{{step}}' asks for its form to be filled in, but it has no form. Link a form, or turn that setting off.",
         "formMixedFields": "Step '{{step}}' has a form, so remove its own fields ({{fields}}). Only person fields can stay.",
         "formKeyIsPort": "The form of step '{{step}}' has a field '{{key}}', which is also a value this step passes on. Rename the field.",
         "startFormNotFound": "The start step uses a form that does not exist or has no published version. Pick another form.",

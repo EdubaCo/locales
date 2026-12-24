@@ -204,6 +204,8 @@
     },
     "pageSize": "Rows per page",
     "breakdown": "Breakdown",
+    "sortLate": "Most late first",
+    "sortLeast": "Least work first",
     "clear": "Clear"
   },
   "goToMyWork": "Go to my work",
