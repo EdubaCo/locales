@@ -431,6 +431,7 @@
       "off": "Switched off",
       "person": "Person",
       "unit": "Unit",
+      "lastHere": "Last here",
       "status": {
         "active": "Active",
         "invited": "Invited",

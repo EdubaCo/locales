@@ -738,7 +738,8 @@
       "password_reset": "Password reset",
       "magic_link": "Sign-in link",
       "notification": "Notification",
-      "platform_notification": "Platform notice"
+      "platform_notification": "Platform notice",
+      "invoice": "Invoice"
     },
     "filter": {
       "recipient": "Search by recipient",
@@ -755,7 +756,13 @@
       "status": "Status",
       "recipient": "Recipient",
       "kind": "Kind",
-      "tenant": "Workspace"
+      "tenant": "Workspace",
+      "action": "Action"
+    },
+    "resend": {
+      "action": "Send again",
+      "sent": "Sent with a new link.",
+      "error": "The email was not sent."
     }
   },
   "packModeration": {
@@ -817,7 +824,9 @@
       "paid": "Paid",
       "unpaid": "Not paid",
       "overdue_one": "{{count}} day late",
-      "overdue_other": "{{count}} days late"
+      "overdue_other": "{{count}} days late",
+      "draft": "Draft",
+      "sent": "Sent"
     },
     "actions": {
       "edit": "Edit"
@@ -825,7 +834,12 @@
     "toast": {
       "created": "Invoice recorded.",
       "updated": "Invoice updated.",
-      "error": "Something went wrong. Please try again."
+      "error": "Something went wrong. Please try again.",
+      "draft": "Kept as a draft.",
+      "deleted": "Draft deleted.",
+      "sent_one": "{{number}} sent to {{count}} admin.",
+      "sent_other": "{{number}} sent to {{count}} admins.",
+      "notEmailed": "{{number}} could not be emailed. Open it to email it again."
     },
     "breakdown": {
       "net": "Net {{amount}}",
@@ -836,7 +850,8 @@
       "all": "All",
       "overdue": "Late",
       "unpaid": "Not paid",
-      "paid": "Paid"
+      "paid": "Paid",
+      "draft": "Drafts"
     },
     "search": "Find an invoice",
     "noMatch": "No matching invoices.",
@@ -860,7 +875,24 @@
     "creditTip": "VAT is charged on the rest. This does not take credit out of the wallet.",
     "vat": "VAT, {{percent}}%",
     "toPay": "To pay",
-    "close": "Close"
+    "close": "Close",
+    "lines": "Lines",
+    "what": "What",
+    "quantity": "Quantity",
+    "price": "Price",
+    "addLine": "Add a line",
+    "removeLine": "Remove line",
+    "chooseTenant": "Choose a workspace",
+    "draftTitle": "Draft invoice",
+    "keepDraft": "Keep as draft",
+    "send": "Send",
+    "deleteDraft": "Delete draft",
+    "emailAgain": "Email again",
+    "errors": {
+      "no_admins": "This workspace has no admin to email.",
+      "email_not_configured": "Email is not set up, so nothing was sent.",
+      "not_a_draft": "This invoice was already sent."
+    }
   },
   "ai": {
     "title": "AI and credit",
@@ -948,7 +980,9 @@
       "accept": "Use this rate",
       "acceptError": "That rate is no longer waiting. Check the current rate and try again.",
       "soldAt": "1 US dollar, sold at",
-      "marketLine": "Toman. Market {{market}} plus {{markup}}%"
+      "marketLine": "Toman. Market {{market}} plus {{markup}}%",
+      "ignore": "Ignore",
+      "ignoreError": "That rate is no longer waiting. Check the current rate and try again."
     },
     "settings": {
       "save": "Save changes",
@@ -1005,6 +1039,14 @@
       "high": "Highest",
       "last": "Last",
       "chart": "Market rate over the last 14 days, from {{low}} to {{high}} Toman"
+    },
+    "gateway": {
+      "title": "Zarinpal",
+      "takesPayments": "Takes payments",
+      "sandbox": "Sandbox",
+      "merchantId": "Merchant ID",
+      "yes": "Yes",
+      "no": "No"
     }
   },
   "dependencies": {
@@ -1162,6 +1204,20 @@
       "notRunning": "Not running yet",
       "workspaces_one": "{{n}} workspace",
       "workspaces_other": "{{n}} workspaces"
+    },
+    "run": {
+      "button_one": "Run now for {{n}} workspace",
+      "button_other": "Run now for {{n}} workspaces",
+      "title_one": "End the plan of {{n}} workspace and make it read-only?",
+      "title_other": "End the plans of {{n}} workspaces and make them read-only?",
+      "confirm": "End plans",
+      "cancel": "Cancel",
+      "error": "The run did not finish. Check the list and try again.",
+      "outcome": {
+        "ended": "Plan ended",
+        "not_due": "No longer due",
+        "failed": "Failed"
+      }
     }
   },
   "feedbackDetail": {

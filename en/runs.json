@@ -354,6 +354,8 @@
     "parts": "Parts of this run",
     "collected": "Collected so far",
     "path": "The run's steps",
-    "actions": "Run actions"
+    "actions": "Run actions",
+    "export": "Export record",
+    "exportFailed": "Couldn't read the whole record. Try again."
   }
 }

@@ -48,6 +48,11 @@
     "away": "غیبت",
     "awayUntil": "تا {{date}}",
     "load": "{{open, number}} باز",
-    "loadLate": "{{open, number}} باز، {{late, number}} دیرشده"
+    "loadLate": "{{open, number}} باز، {{late, number}} دیرشده",
+    "export": "خروجی گرفتن",
+    "exportFailed": "خروجی آماده نشد. دوباره تلاش کنید.",
+    "working": "در حال انجام",
+    "waiting": "در انتظار",
+    "pickUp": "در انتظار برداشته شدن"
   }
 }
