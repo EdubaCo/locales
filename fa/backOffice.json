@@ -892,7 +892,8 @@
         "title": "این ماه",
         "cost": "هزینهٔ ارائه‌دهنده",
         "charged": "هزینهٔ فضاهای کاری",
-        "unspent": "اعتبار خریداری‌شدهٔ مصرف‌نشده"
+        "unspent": "اعتبار خریداری‌شدهٔ مصرف‌نشده",
+        "own": "پیش‌نویس پاسخ‌های پشتیبانی، به هزینهٔ Eduba"
       },
       "table": {
         "workspace": "فضای کاری",
@@ -1186,6 +1187,13 @@
     "downlink": "سرعت دانلود",
     "failedAttempts": "تلاش‌های ناموفق",
     "openPage": "باز کردن صفحه",
+    "draft": "نوشتن پیش‌نویس پاسخ",
+    "draftError": "پیش‌نویس نوشته نشد. دوباره امتحان کنید.",
+    "draftLimit": "تعداد درخواست‌ها زیاد بود. چند دقیقهٔ دیگر دوباره امتحان کنید.",
+    "draftReplace": "پیش‌نویس جای متن شما را بگیرد؟",
+    "draftReplaceBody": "پیش‌نویس جای متنی را می‌گیرد که در کادر پاسخ نوشته‌اید.",
+    "draftReplaceConfirm": "جایگزین کردن",
+    "draftReplaceCancel": "نگه داشتن متن من",
     "author": {
       "admin": "پاسخ ما",
       "sender": "پاسخ فرستنده"
@@ -1266,6 +1274,7 @@
       "productionScreenshotsAllowed": "اجازهٔ پیوست تصویر صفحه",
       "productionTrailLength": "تعداد اقدام‌های ثبت‌شده",
       "productionEdgeCheck": "آزمایش اتصال",
+      "productionDraftAnswers": "پیش‌نویس پاسخ با هوش مصنوعی",
       "agentMaxTokenLifetimeDays": "بیشترین عمر توکن"
     },
     "unit": {
@@ -1276,6 +1285,12 @@
       "productionReportRetentionDays": "روز",
       "productionTrailLength": "اقدام",
       "agentMaxTokenLifetimeDays": "روز"
+    },
+    "draftConfirm": {
+      "title": "پیش‌نویس پاسخ با هوش مصنوعی روشن شود؟",
+      "body": "اول باید این کاربرد در سیاست حریم خصوصی نوشته شده باشد.",
+      "confirm": "روشن کردن",
+      "cancel": "انصراف"
     }
   },
   "agentTokens": {
