@@ -28,6 +28,7 @@
     "page": "Page",
     "version": "App version",
     "browser": "Browser",
+    "language": "Language",
     "recording": "Recording",
     "recordingOn": "This tab, since it was opened",
     "errorIds": "Error ids",
