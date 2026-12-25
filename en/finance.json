@@ -51,7 +51,13 @@
     "not_locked": "This period isn't locked.",
     "no_series": "Vouchers have no numbering for this year yet.",
     "opening_not_first": "Opening balances belong to the first year. Later years carry over by themselves.",
-    "lines_withheld": "This draft has lines you don't have access to, so you can't change or post it."
+    "lines_withheld": "This draft has lines you don't have access to, so you can't change or post it.",
+    "files_withheld": "This voucher has lines you don't have access to, so its files aren't shown.",
+    "file_exists": "This voucher already has a file with this name.",
+    "file_kept": "The voucher is posted, so its files stay with it.",
+    "upload_incomplete": "The upload didn't finish. Try again.",
+    "storage_quota_exceeded": "Your plan has no storage left for this file. Ask a workspace admin to upgrade.",
+    "database_quota_exceeded": "The workspace database is full, so no file can be added. Ask a workspace admin to upgrade."
   },
   "calendar": {
     "persian": "Persian",
@@ -461,5 +467,22 @@
     "reverseTitle": "Reverse voucher {{number}}?",
     "reverseBody": "A new voucher with the two sides changed over is posted. Both stay in the books.",
     "reversalText": "Reversal of {{number}}"
+  },
+  "files": {
+    "title": "Files",
+    "loadError": "Couldn't load the files.",
+    "empty": "No files yet.",
+    "add": "Add files",
+    "drop": "or drop them here",
+    "download": "Download {{name}}",
+    "delete": "Delete {{name}}",
+    "uploading": "Uploading {{name}}",
+    "addError": "Couldn't upload this file.",
+    "tooLarge": "This file is larger than {{limit}}. Choose a smaller one.",
+    "dismiss": "Remove {{name}} from the list",
+    "downloadError": "Couldn't open this file. Please try again.",
+    "deleteTitle": "Delete this file?",
+    "deleteBody": "<b>{{name}}</b> is deleted for good.",
+    "deleteConfirm": "Delete file"
   }
 }
