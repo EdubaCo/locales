@@ -1430,7 +1430,8 @@
     "empty": "No blocks to show.",
     "incomplete": "This report is incomplete because some tenants couldn't be read. Don't remove any block until it is complete.",
     "releaseNote": "Blocks are part of Eduba itself, so one is removed in a new release, not on this page. A block is safe to remove when a release has shipped since it was deprecated and no published workflow or subflow, unfinished run or pack uses it. Drafts don't hold it back.",
-    "since": "Since",
+    "deprecatedIn": "Deprecated in",
+    "removedIn": "Removed in",
     "inPack": "Declared by a pack",
     "col": {
       "name": "Block",
