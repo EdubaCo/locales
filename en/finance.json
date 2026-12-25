@@ -691,5 +691,30 @@
       "parent_level": "It would go under a subsidiary account, and nothing goes there.",
       "parent_inactive": "The account above it is switched off."
     }
+  },
+  "excel": {
+    "button": "Excel",
+    "reading": "{{rows}} rows read",
+    "stop": "Stop",
+    "gregorianDate": "Gregorian date",
+    "persianDate": "Persian date",
+    "balanceAtEnd": "Balance at the end of {{year}}",
+    "cut": "The first {{rows}} rows are here. There are more: narrow the list to get the rest.",
+    "withheld": "Amounts that you don't have access to are left out. Their cells are empty.",
+    "long": "Amounts with more than 15 digits are written as text and marked in yellow, because Excel would round them as numbers.",
+    "changed": "The books kept changing while they were read. Try again.",
+    "failed": "The Excel file couldn't be made. Try again."
+  },
+  "print": {
+    "button": "Print",
+    "back": "Back",
+    "amounts": "Amounts: {{unit}}",
+    "range": "{{from}} to {{to}}",
+    "rangeAdjusted": "{{from}} to {{to}}, with year-end adjustments",
+    "printedOn": "Printed on",
+    "postedBy": "Posted by",
+    "prepared": "Prepared by",
+    "checked": "Checked by",
+    "approved": "Approved by"
   }
 }
