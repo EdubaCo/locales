@@ -2245,5 +2245,79 @@
     "storage": "File storage",
     "database": "Database",
     "plan": "See the plan"
+  },
+  "refunds": {
+    "title": "Cancellation and refunds",
+    "loadError": "Refunds could not be loaded. Try again.",
+    "toman": "{{amount}} Toman",
+    "cancel": {
+      "button": "Cancel plan",
+      "title": "Cancel the plan?",
+      "body": "The plan keeps working until {{date}}. Then the workspace becomes read-only for 30 days. Cancelling does not refund anything.",
+      "bodyNoDate": "The plan keeps working until the paid period ends. Then the workspace becomes read-only for 30 days. Cancelling does not refund anything.",
+      "confirm": "Cancel plan",
+      "keep": "Keep the plan",
+      "done": "The plan is cancelled and ends on {{date}}. Renewing it undoes this.",
+      "doneNoDate": "The plan is cancelled and ends with the paid period. Renewing it undoes this.",
+      "error": "The plan was not cancelled. Try again."
+    },
+    "kind": {
+      "plan": "Plan",
+      "ai_credit": "AI credit"
+    },
+    "ask": {
+      "plan": {
+        "button": "Refund the plan",
+        "title": "Refund the plan",
+        "effect": "When we approve this, the plan ends and the workspace becomes read-only. AI allowance used until then is also taken off."
+      },
+      "ai_credit": {
+        "button": "Refund unused credit",
+        "title": "Refund unused AI credit",
+        "effect": "This credit is on hold until we decide."
+      },
+      "iban": "Sheba number",
+      "ibanInvalid": "Enter a valid Sheba number: IR and 24 digits.",
+      "send": "Send request",
+      "close": "Cancel",
+      "errors": {
+        "calculation_changed": "The amount has changed. Check it and send again.",
+        "already_requested": "There is already an open request.",
+        "generic": "The request was not sent. Try again."
+      }
+    },
+    "unavailable": {
+      "window_one": "A plan can be refunded within {{n}} day of the first payment.",
+      "window_other": "A plan can be refunded within {{n}} days of the first payment.",
+      "unsupported_currency": "This payment cannot be refunded here. Ask us through Help."
+    },
+    "lines": {
+      "price": "Price paid, before VAT",
+      "days": "Used {{used}} of {{total}} days",
+      "ai": "AI allowance used",
+      "lot": "Bought {{date}}: {{unused}} of {{total}} unused",
+      "lotFee": "Bought {{date}}: {{unused}} of {{total}} unused, less the {{fee}} top-up fee",
+      "vat": "VAT",
+      "vatKept": "VAT is not returned",
+      "bankFee": "Bank fee",
+      "wallet": "Wallet credit returned",
+      "amount": "Bank transfer"
+    },
+    "held": "On hold for a refund",
+    "requests": {
+      "title": "Your requests",
+      "withWallet": "{{amount}} and {{wallet}} to the wallet",
+      "walletOnly": "{{wallet}} to the wallet",
+      "reason": "Reason: {{reason}}",
+      "withdraw": "Withdraw",
+      "withdrawError": "The request was not withdrawn. Try again.",
+      "status": {
+        "pending": "Waiting for our decision",
+        "approved": "Approved, transfer to follow",
+        "paid": "Refunded",
+        "rejected": "Rejected",
+        "withdrawn": "Withdrawn"
+      }
+    }
   }
 }
