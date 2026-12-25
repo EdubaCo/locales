@@ -1198,6 +1198,7 @@
       "projects": "پروژه‌ها",
       "tasks": "وظایف",
       "library": "کتابخانه",
+      "finance": "مالی",
       "users": "کاربران",
       "settings": "تنظیمات"
     },
@@ -1215,6 +1216,11 @@
       "importPack": "درون‌ریزی بسته‌ها",
       "attachStandard": "پیوست استاندارد",
       "manageStandards": "مدیریت کتابخانهٔ استانداردها",
+      "viewFinance": "مشاهدهٔ بخش مالی",
+      "enterFinance": "تهیه و ارسال سندهای مالی",
+      "postFinance": "ثبت سندهای مالی در دفتر",
+      "finalizeFinance": "قطعی کردن سندها، بستن و باز کردن دوره‌ها",
+      "manageFinance": "مدیریت حساب‌ها و قواعد مالی",
       "manageUsers": "مدیریت کاربران و دسترسی‌ها",
       "manageDelegations": "مدیریت تفویض‌ها",
       "manageEmailIngest": "مدیریت دریافت ایمیل"

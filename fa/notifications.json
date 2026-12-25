@@ -36,7 +36,8 @@
     "node_escalated": "مرحلهٔ ناموفقی به سطح بالاتر ارجاع شد",
     "project_customerRevisionApplied": "اعمال بازنگری مشتری",
     "ai_creditExhausted": "اعتبار هوش مصنوعی تمام شد",
-    "feedback_answered": "Eduba به درخواست شما پاسخ داد"
+    "feedback_answered": "Eduba به درخواست شما پاسخ داد",
+    "finance_ledgerCheckFailed": "دفترها به بررسی نیاز دارد"
   },
   "reset": {
     "summary": "{{actorName}} بازنگری تازهٔ مشتری را برای {{inputs}} در پروژهٔ «{{projectName}}» اعمال کرد. باید دوباره انجام شوند: {{tasks}}. دلیل: {{reason}}",
@@ -44,6 +45,13 @@
     "input": "{{name}} (از بازنگری {{prior}} به {{next}})",
     "inputFirst": "{{name}} (بازنگری {{next}})",
     "someone": "یکی از همکاران",
+    "listSeparator": "، "
+  },
+  "ledger": {
+    "lines": "ردیف‌های این سندها بعد از ثبت تغییر کرده است: {{names}}.",
+    "balances": "ماندهٔ این حساب‌ها با جمع گردششان برابر نیست: {{names}}.",
+    "numbers": "این شماره‌های سند جا افتاده است: {{names}}.",
+    "chain": "سندهای قطعی از سند {{names}} به بعد دست خورده است.",
     "listSeparator": "، "
   },
   "prefs": {

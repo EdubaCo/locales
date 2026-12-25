@@ -825,6 +825,7 @@
       "projects": "Projects",
       "tasks": "Tasks",
       "library": "Library",
+      "finance": "Finance",
       "users": "Users",
       "settings": "Settings"
     },
@@ -842,6 +843,11 @@
       "importPack": "Import packs",
       "attachStandard": "Attach standards",
       "manageStandards": "Manage standards library",
+      "viewFinance": "View finance",
+      "enterFinance": "Draft and submit finance documents",
+      "postFinance": "Post finance documents",
+      "finalizeFinance": "Make vouchers final, close and reopen periods",
+      "manageFinance": "Manage accounts and finance rules",
       "manageUsers": "Manage users & access",
       "manageDelegations": "Manage delegations",
       "manageEmailIngest": "Manage email ingest"
