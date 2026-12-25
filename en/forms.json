@@ -308,7 +308,12 @@
       "label": "Type",
       "date": "Date",
       "time": "Time",
-      "datetime": "Date and time"
+      "datetime": "Date and time",
+      "noPast": "No past dates",
+      "step": "Time step",
+      "anyTime": "Any time",
+      "minutes_one": "{{count}} minute",
+      "minutes_other": "{{count}} minutes"
     },
     "layout": {
       "title": "Layout",
@@ -324,7 +329,12 @@
       "height": "Height in pixels",
       "outline": "Frame"
     },
-    "duplicate": "Duplicate"
+    "duplicate": "Duplicate",
+    "dateStart": {
+      "none": "Empty",
+      "today": "Today",
+      "day": "A fixed day"
+    }
   },
   "runtime": {
     "required": "Field is required.",
@@ -368,7 +378,10 @@
     "removeRow": "Remove row {{index}}",
     "rowsRequired": "{{label}}: add at least one row.",
     "rowsLimit": "{{label}}: no more than {{limit}} rows.",
-    "timeOf": "Time: {{label}}"
+    "timeOf": "Time: {{label}}",
+    "pastDate": "Choose today or a later day.",
+    "timeStep_one": "Choose a time in steps of {{count}} minute.",
+    "timeStep_other": "Choose a time in steps of {{count}} minutes."
   },
   "attachment": {
     "editorHint": "The person filling the form adds files here.",

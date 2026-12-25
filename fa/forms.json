@@ -308,7 +308,12 @@
       "label": "نوع",
       "date": "تاریخ",
       "time": "ساعت",
-      "datetime": "تاریخ و ساعت"
+      "datetime": "تاریخ و ساعت",
+      "noPast": "تاریخ گذشته پذیرفته نشود",
+      "step": "فاصلهٔ ساعت‌ها",
+      "anyTime": "هر ساعتی",
+      "minutes_one": "{{count}} دقیقه",
+      "minutes_other": "{{count}} دقیقه"
     },
     "layout": {
       "title": "چیدمان",
@@ -324,7 +329,12 @@
       "height": "ارتفاع به پیکسل",
       "outline": "کادر"
     },
-    "duplicate": "ایجاد کپی"
+    "duplicate": "ایجاد کپی",
+    "dateStart": {
+      "none": "خالی",
+      "today": "امروز",
+      "day": "یک روز مشخص"
+    }
   },
   "runtime": {
     "required": "پر کردن این فیلد الزامی است.",
@@ -368,7 +378,10 @@
     "removeRow": "حذف ردیف {{index}}",
     "rowsRequired": "{{label}}: دست‌کم یک ردیف اضافه کنید.",
     "rowsLimit": "{{label}}: بیش از {{limit}} ردیف مجاز نیست.",
-    "timeOf": "ساعت: {{label}}"
+    "timeOf": "ساعت: {{label}}",
+    "pastDate": "امروز یا روزی پس از آن را انتخاب کنید.",
+    "timeStep_one": "ساعت باید با فاصلهٔ {{count}} دقیقه باشد.",
+    "timeStep_other": "ساعت باید با فاصله‌های {{count}} دقیقه‌ای باشد."
   },
   "attachment": {
     "editorHint": "کسی که فرم را پر می‌کند، فایل‌ها را اینجا اضافه می‌کند.",
