@@ -35,8 +35,8 @@
     "platformAdmins": "Platform admins",
     "platformSettings": "Settings",
     "refunds": "Refunds",
-    "refundsWaitingCount_one": "{{count}} refund waiting",
-    "refundsWaitingCount_other": "{{count}} refunds waiting"
+    "refundsWaitingCount_one": "{{count}} request waiting",
+    "refundsWaitingCount_other": "{{count}} requests waiting"
   },
   "plans": {
     "title": "Plan catalog",
@@ -294,7 +294,24 @@
     "ownDatabase": "Own database and storage",
     "ownDatabaseHint": "Enterprise workspaces always can. Turn this on to let a smaller plan connect its own servers.",
     "limits": "Limits",
-    "stopping": "Stopping"
+    "stopping": "Stopping",
+    "hold": {
+      "title": "Legal hold",
+      "intro": "While a hold stands, this workspace can't be deleted and nobody in it can be erased. The workspace is not told about it.",
+      "place": "Place a legal hold…",
+      "since": "On hold since {{date}}",
+      "lift": "Lift the hold…",
+      "placeTitle": "Place a legal hold",
+      "liftTitle": "Lift the legal hold",
+      "liftBody": "The workspace and its people can be deleted again.",
+      "reason": "Reason",
+      "reasonTip": "Only platform admins see it. It is kept in the security log.",
+      "placeConfirm": "Place hold",
+      "liftConfirm": "Lift hold",
+      "cancel": "Cancel",
+      "error": "Your change was not saved. Reload the page and try again.",
+      "loadError": "The legal hold could not be loaded."
+    }
   },
   "tenantForm": {
     "createTitle": "New workspace",
@@ -1171,7 +1188,10 @@
       "aiUnpriced": "AI is off because the model has no prices",
       "question": "A new question",
       "refundRequest": "A new refund request",
-      "refundWithdrawn": "A refund request was withdrawn"
+      "refundWithdrawn": "A refund request was withdrawn",
+      "deletionRequest": "A workspace asked to be deleted",
+      "deletionWithdrawn": "A request to delete a workspace was withdrawn",
+      "deletionDue": "A workspace has been read-only for 30 days and can be deleted"
     },
     "locale": "Language",
     "locales": {
@@ -1572,6 +1592,57 @@
       "saved": "Saved.",
       "saveError": "Could not save. Try again.",
       "invalid": "Enter 1 to 90 days, and a bank fee of 0 to 10,000,000 Toman."
+    }
+  },
+  "deletions": {
+    "title": "Workspaces to delete",
+    "why": "Why",
+    "state": "Status",
+    "reason": {
+      "requested": "Asked on {{date}}",
+      "plan_ended": "Read-only since {{date}}"
+    },
+    "ready": "Ready to confirm",
+    "blocked": {
+      "legal_hold": "Legal hold",
+      "open_refund": "Open refund"
+    },
+    "open": "Open the deletion of {{name}}",
+    "loadError": "The workspaces to delete could not be loaded. Try again.",
+    "dialog": {
+      "title": "Delete {{name}}?",
+      "body": "Everyone loses access now. The database, the files, the people and the reports they sent to Eduba are then deleted. This can't be undone.",
+      "ownDatabase": "The workspace uses its own database. We leave it as it is.",
+      "ownStorage": "The workspace uses its own storage. We leave it as it is.",
+      "aiCredit": "Unused AI credit",
+      "wallet": "Wallet credit",
+      "payments": "Last payments",
+      "noPayments": "None",
+      "purpose": {
+        "subscription": "Plan",
+        "ai_credit": "AI credit"
+      },
+      "holdBlocks": "This workspace is under a legal hold. Lift it on the workspace's page first.",
+      "refundBlocks": "This workspace has an open refund. Settle it first.",
+      "typeSlug": "Type the address, {{slug}}, to confirm",
+      "confirm": "Delete workspace",
+      "close": "Close"
+    },
+    "errors": {
+      "wrong_name": "That isn't the address of this workspace.",
+      "legal_hold": "This workspace is under a legal hold.",
+      "open_refund": "This workspace has an open refund. Settle it first.",
+      "move_in_progress": "This workspace's data is being moved. Try again when that is done.",
+      "not_due": "This workspace no longer waits for deletion.",
+      "wrong_state": "This deletion has already been confirmed.",
+      "generic": "The workspace was not deleted. Try again."
+    },
+    "runs": {
+      "title": "Confirmed deletions",
+      "confirmed": "Confirmed",
+      "deleting": "Deleting",
+      "failed": "Failed, trying again",
+      "done": "Deleted"
     }
   }
 }

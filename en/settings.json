@@ -188,7 +188,8 @@
       "confirmPlaceholder": "Type the email address to confirm",
       "confirmMismatch": "Doesn't match {{email}}.",
       "cancel": "Cancel",
-      "confirm": "Permanently erase"
+      "confirm": "Permanently erase",
+      "notNow": "This person can't be erased now. Contact Eduba. You can still deactivate them."
     },
     "machine": {
       "title": "Machine users",
@@ -1648,6 +1649,27 @@
       "name": "Name",
       "defaults": "Defaults for new people",
       "data": "Where data is kept"
+    },
+    "delete": {
+      "title": "Delete the workspace",
+      "intro": "This deletes the workspace with its projects, documents and people. It can't be undone. Eduba confirms each request first, and until then nothing changes.",
+      "button": "Delete workspace…",
+      "requested": "You asked on {{date}} to delete this workspace. People can keep working until Eduba confirms it.",
+      "withdraw": "Withdraw the request",
+      "withdrawError": "The request was not withdrawn. Reload the page and try again.",
+      "dialogTitle": "Ask to delete this workspace?",
+      "dialogBody": "Once Eduba confirms, everyone loses access and all of its projects, documents and people are deleted. Your own database or storage, if you connected any, stays as it is.",
+      "credit": "{{amount}} of unused AI credit is lost with the workspace. To get it back, ask for a refund under Plan & usage first.",
+      "refund": "Your open refund request has to be settled before we can delete the workspace.",
+      "typeName": "Type the workspace name, {{name}}, to confirm",
+      "send": "Send request",
+      "cancel": "Cancel",
+      "errors": {
+        "wrong_name": "That isn't the workspace name.",
+        "already_requested": "The deletion was already requested.",
+        "not_now": "This workspace can't be deleted now. Contact Eduba.",
+        "generic": "The request was not sent. Try again."
+      }
     }
   },
   "branding": {
