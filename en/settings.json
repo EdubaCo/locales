@@ -1653,7 +1653,7 @@
     "export": {
       "title": "Export the workspace",
       "intro": "Get a copy of the workspace: a ZIP file with all files, and a PostgreSQL dump of the database for your IT team. You can download them for 7 days.",
-      "leftOut": "Passwords, sign-in sessions, saved secrets and people's chats with the assistant are not included.",
+      "leftOut": "Passwords, sign-in sessions, saved secrets, and people's lesson practice and chats with the assistant are not included.",
       "ownDatabase": "Your database is on your own server, so it is not included.",
       "ownStorage": "Your files are in your own storage, so they are not included.",
       "nothing": "Your database and files are on your own servers, so there is nothing for us to export.",
