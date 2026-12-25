@@ -237,6 +237,11 @@
     "nextTwoWeeks": "دو هفتهٔ آیندهٔ شما",
     "dayDue_one": "{{day}}: {{count, number}} مرحله",
     "dayDue_other": "{{day}}: {{count, number}} مرحله",
-    "late": "دیرشده"
+    "late": "دیرشده",
+    "previousTask": "وظیفهٔ قبلی",
+    "nextTask": "وظیفهٔ بعدی",
+    "stackCount": "{{n, number}} از {{total, number}}",
+    "yourTurnStack": "وظیفه‌هایی که نوبت شماست",
+    "onTop": "روی دسته"
   }
 }

@@ -237,6 +237,11 @@
     "nextTwoWeeks": "Your next two weeks",
     "dayDue_one": "{{day}}: {{count, number}} step",
     "dayDue_other": "{{day}}: {{count, number}} steps",
-    "late": "Late"
+    "late": "Late",
+    "previousTask": "Previous task",
+    "nextTask": "Next task",
+    "stackCount": "{{n, number}} of {{total, number}}",
+    "yourTurnStack": "Tasks waiting for you",
+    "onTop": "On top"
   }
 }
