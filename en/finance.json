@@ -17,7 +17,22 @@
     "finance_feature_missing": "Your plan doesn't include this.",
     "unknown_person": "This person is no longer in the workspace.",
     "unknown_chart": "This chart of accounts is no longer offered.",
-    "not_found": "This is no longer here, or you don't have access to it."
+    "not_found": "This is no longer here, or you don't have access to it.",
+    "unknown_year": "This fiscal year is not open.",
+    "has_children": "There are accounts below it.",
+    "has_detail_rules": "It asks for detail accounts. Take those off first.",
+    "parent_inactive": "The account above it is switched off. Switch that on first.",
+    "account_sensitive": "You don't have access to sensitive accounts, so you can't take this mark off.",
+    "unknown_parent": "It can't go under this account.",
+    "parent_level": "Nothing goes under a subsidiary account.",
+    "code_outside_parent": "The code has to start with the code of the account above it.",
+    "code_too_long": "The code of an account below it would become too long.",
+    "type_of_group": "An account has the type of its group.",
+    "not_subsidiary": "Only subsidiary accounts take detail accounts.",
+    "unknown_kind": "One of these kinds is no longer there. Reload the page.",
+    "too_many_kinds": "Besides party, cost centre and project, an account takes at most four kinds.",
+    "kept_elsewhere": "Customers and projects are added and renamed on their own pages.",
+    "code_missing": "Give it a code first."
   },
   "calendar": {
     "persian": "Persian",
@@ -142,5 +157,123 @@
     "unit": "{{currency}}",
     "thousand": "Thousand {{currency}}",
     "million": "Million {{currency}}"
+  },
+  "accounts": {
+    "title": "Chart of accounts",
+    "new": "New account",
+    "show": "Accounts to show",
+    "filter": {
+      "all": "All",
+      "used": "In use",
+      "off": "Switched off"
+    },
+    "search": "Code or name",
+    "empty": "No accounts yet.",
+    "noMatch": "No account matches.",
+    "code": "Code",
+    "account": "Account",
+    "name": "Name",
+    "nameIn": {
+      "en": "Name in English",
+      "fa": "Name in Persian"
+    },
+    "side": "Side",
+    "sides": {
+      "debit": "Debit",
+      "credit": "Credit",
+      "both": "Either"
+    },
+    "details": "Detail",
+    "rules": {
+      "required": "Required",
+      "optional": "Optional",
+      "none": "Off"
+    },
+    "rulesLater": "Holds for vouchers posted from now on.",
+    "balance": "Balance {{year}}",
+    "partly": "Leaves out accounts you don't have access to.",
+    "state": "State",
+    "active": "Active",
+    "off": "Switched off",
+    "onHint": "The accounts below it stay switched off.",
+    "offHint": "Also switches off the accounts below it.",
+    "sensitive": "Sensitive",
+    "sensitiveHint": "Only people with access to sensitive accounts see its balance. Accounts below it follow.",
+    "fold": "Hide what is below {{name}}",
+    "unfold": "Show what is below {{name}}",
+    "under": "Under",
+    "asGroup": "Nothing (a group of its own)",
+    "addUnder": "Add below it",
+    "type": "Type",
+    "types": {
+      "asset": "Asset",
+      "liability": "Liability",
+      "equity": "Equity",
+      "income": "Income",
+      "expense": "Expense",
+      "memo": "Memorandum"
+    },
+    "fixed": "Fixed, because vouchers are posted.",
+    "levelFixed": "Vouchers are posted, so it stays at this level and type.",
+    "codeHint": "Latin letters, digits, - and . only.",
+    "codesBelow": "The codes below it change along.",
+    "delete": "Delete account",
+    "deleteTitle": "Delete {{name}}?",
+    "deleteBody": "Nothing is posted to it. It can't be brought back.",
+    "deleted": "Account deleted",
+    "errors": {
+      "code_taken": "Another account already has this code.",
+      "posted": "Vouchers are posted to it, so this can't change."
+    }
+  },
+  "details": {
+    "title": "Detail accounts",
+    "kinds": "Kinds",
+    "own": "Yours",
+    "newKind": "New kind",
+    "editKind": "Edit kind",
+    "codesFrom": "Codes from",
+    "codesTo": "Codes to",
+    "codesHint": "New ones are offered the next free code in this range. You can leave it empty.",
+    "badRange": "The range ends before it starts.",
+    "new": "New: {{kind}}",
+    "search": "Code or name",
+    "empty": "Nothing here yet.",
+    "noMatch": "Nothing matches.",
+    "code": "Code",
+    "name": "Name",
+    "state": "State",
+    "active": "Active",
+    "off": "Switched off",
+    "activeHint": "Switched off, it is no longer offered on new vouchers.",
+    "codeHint": "It has no code yet. This one is free.",
+    "owesUs": "Owes us",
+    "weOwe": "We owe",
+    "debit": "Debit",
+    "credit": "Credit",
+    "inYear": "Balances of {{year}}",
+    "partly": "Balances leave out accounts you don't have access to.",
+    "range": "{{from}} to {{to}} of {{total}}",
+    "previous": "Previous",
+    "kept": {
+      "customers": "These are your customers. Add and rename them in Customers.",
+      "projects": "These are your projects. Add and rename them in Projects."
+    },
+    "record": {
+      "customers": "Open customer",
+      "projects": "Open project"
+    },
+    "delete": "Delete",
+    "deleteTitle": "Delete {{name}}?",
+    "deleteBody": "It can't be brought back. If vouchers already name it, it stays, and you can switch it off instead.",
+    "deleted": "Deleted",
+    "removeCode": "Remove code",
+    "removeCodeTitle": "Remove the code of {{name}}?",
+    "removeCodeBody": "The record itself stays. If vouchers already name it, the code stays too.",
+    "codeRemoved": "Code removed",
+    "errors": {
+      "code_taken": "Another one of this kind already has this code.",
+      "posted": "Vouchers already name it. You can switch it off instead."
+    }
   }
 }

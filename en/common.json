@@ -33,7 +33,9 @@
     "workflowKpis": "Performance",
     "more": "More",
     "finance": "Finance",
-    "financeVouchers": "Vouchers"
+    "financeVouchers": "Vouchers",
+    "financeAccounts": "Chart of accounts",
+    "financeDetails": "Detail accounts"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",
