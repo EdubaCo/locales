@@ -57,7 +57,8 @@
     "file_kept": "The voucher is posted, so its files stay with it.",
     "upload_incomplete": "The upload didn't finish. Try again.",
     "storage_quota_exceeded": "Your plan has no storage left for this file. Ask a workspace admin to upgrade.",
-    "database_quota_exceeded": "The workspace database is full, so no file can be added. Ask a workspace admin to upgrade."
+    "database_quota_exceeded": "The workspace database is full, so no file can be added. Ask a workspace admin to upgrade.",
+    "branch_scope": "You have access to some branches of this company. These reports cover the whole company, so you can't open them."
   },
   "calendar": {
     "persian": "Persian",
@@ -484,5 +485,81 @@
     "deleteTitle": "Delete this file?",
     "deleteBody": "<b>{{name}}</b> is deleted for good.",
     "deleteConfirm": "Delete file"
+  },
+  "reports": {
+    "trialBalance": "Trial balance",
+    "review": "Account review",
+    "from": "First period",
+    "to": "Last period",
+    "withAdjustments": "{{month}}, with adjustments",
+    "level": "Level",
+    "levelIs": "Level: {{level}}",
+    "levels": {
+      "group": "Group",
+      "general": "General",
+      "subsidiary": "Subsidiary",
+      "detail": "Detail"
+    },
+    "lists": {
+      "group": "Groups",
+      "general": "General accounts",
+      "subsidiary": "Subsidiary accounts"
+    },
+    "columnCount": "Number of columns",
+    "columns": "columns",
+    "balanced": "Balanced",
+    "notBalanced": "Not balanced",
+    "code": "Code",
+    "name": "Name",
+    "account": "Account",
+    "opening": "Opening",
+    "turnover": "Turnover",
+    "total": "Opening and turnover",
+    "closing": "Closing",
+    "debit": "Debit",
+    "credit": "Credit",
+    "on": {
+      "debit": "debit",
+      "credit": "credit"
+    },
+    "balance": {
+      "debit": "Balance, debit",
+      "credit": "Balance, credit"
+    },
+    "sum": "Total",
+    "fold": "Close {{name}}",
+    "unfold": "Open {{name}}",
+    "omitted": "Sensitive accounts that you don't have access to are left out, so no totals are shown.",
+    "partial": "without sensitive accounts",
+    "empty": "Nothing was posted here in this range.",
+    "kind": "Kind of detail",
+    "filter": "Filter by detail",
+    "allOf": "{{kind}}: all",
+    "without": "Without {{kind}}",
+    "unfilter": "Remove {{name}}",
+    "find": "Code or name",
+    "notFound": "Nothing found.",
+    "noDetail": "No detail",
+    "path": "Path",
+    "all": "All",
+    "list": "What to list",
+    "byAccount": "By account",
+    "by": "By {{kind}}",
+    "showMore": "Show more",
+    "showAll": "Show all",
+    "openCard": "Open the full card",
+    "amountIn": "Amount, {{unit}}",
+    "balanceIn": "Balance, {{unit}}",
+    "monthly": "Balance at the end of each month",
+    "date": "Date",
+    "voucher": "Voucher",
+    "description": "Description",
+    "against": "Against",
+    "withheld": "Withheld",
+    "withheldHint": "The other side is a sensitive account that you don't have access to.",
+    "noLines": "No lines in this range.",
+    "moreLines": "Show older lines",
+    "before": "Before {{date}}",
+    "earlier": "From earlier periods"
   }
 }

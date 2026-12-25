@@ -35,7 +35,9 @@
     "finance": "Finance",
     "financeVouchers": "Vouchers",
     "financeAccounts": "Chart of accounts",
-    "financeDetails": "Detail accounts"
+    "financeDetails": "Detail accounts",
+    "financeReview": "Account review",
+    "financeTrialBalance": "Trial balance"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",
@@ -44,7 +46,8 @@
     "preferences": "Preferences",
     "display": "Display",
     "language": "Language & region",
-    "profile": "Profile"
+    "profile": "Profile",
+    "account": "Account"
   },
   "topbar": {
     "home": "Home",
