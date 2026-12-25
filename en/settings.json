@@ -2319,6 +2319,7 @@
     },
     "password": {
       "title": "Password",
+      "lastChanged": "Last changed",
       "action": "Change password",
       "current": "Current password",
       "new": "New password",
@@ -2335,7 +2336,10 @@
       "generic": "The password wasn't changed. Try again."
     },
     "others": {
-      "title": "Other devices",
+      "title": "Signed in on",
+      "thisDevice": "This device",
+      "unknown": "Unknown device",
+      "loadError": "We couldn't load where you are signed in.",
       "action": "Sign out everywhere else",
       "body": "You stay signed in here. Every other browser and device has to sign in again.",
       "cancel": "Cancel",
