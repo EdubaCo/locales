@@ -2306,6 +2306,33 @@
     "theta": {
       "secondStep": "Second step",
       "left": "{{count}} left"
+    },
+    "password": {
+      "title": "Password",
+      "action": "Change password",
+      "current": "Current password",
+      "new": "New password",
+      "repeat": "Repeat the new password",
+      "show": "Show passwords",
+      "hide": "Hide passwords",
+      "signOutOthers": "Sign out everywhere else",
+      "cancel": "Cancel",
+      "submit": "Change password",
+      "done": "Password changed.",
+      "wrong": "The current password is not right.",
+      "mismatch": "The new passwords don't match.",
+      "rateLimited": "Too many attempts. Wait a few minutes and try again.",
+      "generic": "The password wasn't changed. Try again."
+    },
+    "others": {
+      "title": "Other devices",
+      "action": "Sign out everywhere else",
+      "body": "You stay signed in here. Every other browser and device has to sign in again.",
+      "cancel": "Cancel",
+      "confirm": "Sign out",
+      "done": "Signed out everywhere else.",
+      "none": "You weren't signed in anywhere else.",
+      "generic": "Other devices are still signed in. Try again."
     }
   },
   "theta": {
