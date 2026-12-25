@@ -31,7 +31,9 @@
     "dashboard": "Dashboard",
     "team": "Team work",
     "workflowKpis": "Performance",
-    "more": "More"
+    "more": "More",
+    "finance": "Finance",
+    "financeVouchers": "Vouchers"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",

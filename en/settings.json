@@ -41,7 +41,7 @@
     "subscription": "Plan & usage",
     "referralCredits": "Referral & credits",
     "operations": "Operations",
-    "finance": "Finance",
+    "finance": "Company",
     "display": "Display",
     "language": "Language & region",
     "delegations": "Delegations",
@@ -51,7 +51,8 @@
     "profileFields": "Profile fields",
     "accountSecurity": "Sign-in security",
     "find": "Find a setting",
-    "noneFound": "No setting found."
+    "noneFound": "No setting found.",
+    "financeNumbering": "Numbering"
   },
   "files": {
     "title": "Files on tasks",

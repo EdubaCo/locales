@@ -1,0 +1,137 @@
+{
+  "loadError": "Couldn't load this page.",
+  "retry": "Try again",
+  "saveError": "Couldn't save. Please try again.",
+  "saved": "Saved",
+  "save": "Save",
+  "cancel": "Cancel",
+  "close": "Close",
+  "back": "Back",
+  "next": "Next",
+  "more": "More",
+  "off": "Not set",
+  "errors": {
+    "name_taken": "Another company already has this name.",
+    "code_taken": "Another branch already has this code.",
+    "currency_fixed": "Vouchers are already posted, so the currency can't change.",
+    "finance_feature_missing": "Your plan doesn't include this.",
+    "unknown_person": "This person is no longer in the workspace.",
+    "unknown_chart": "This chart of accounts is no longer offered.",
+    "not_found": "This is no longer here, or you don't have access to it."
+  },
+  "calendar": {
+    "persian": "Persian",
+    "gregory": "Gregorian"
+  },
+  "unit": {
+    "unit": "As stored",
+    "thousand": "Thousands",
+    "million": "Millions",
+    "rial": "Rial",
+    "toman": "Toman"
+  },
+  "start": {
+    "title": "Start finance",
+    "close": "Close",
+    "steps": {
+      "company": "Company",
+      "year": "Country and year",
+      "chart": "Accounts",
+      "summary": "Check and start"
+    },
+    "stepOf": "Step {{step}} of {{count}}",
+    "country": "Country",
+    "countries": {
+      "IR": "Iran",
+      "other": "Another country"
+    },
+    "countryCode": "Country code",
+    "countryCodeHint": "Two letters, such as DE.",
+    "months": "Calendar",
+    "firstMonth": "Year starts in",
+    "openingDate": "First day of the books",
+    "openingHint": "The fiscal year this day falls in is opened. Opening balances are entered as the first voucher.",
+    "firstYear": "First fiscal year",
+    "yearRange": "{{year}}, {{from}} to {{to}}",
+    "chart": "Accounts to start with",
+    "chartCount_one": "{{count}} account",
+    "chartCount_other": "{{count}} accounts",
+    "empty": "Start empty",
+    "emptyHint": "Add every account yourself.",
+    "notReviewed": "An accountant has not checked this chart yet. Have yours look at it before you post.",
+    "chartLater": "You can add, rename and switch off accounts later.",
+    "submit": "Start finance",
+    "nothingYet": "Nothing is saved until you press Start finance.",
+    "failed": "Finance was not started. Please try again.",
+    "unavailable": "Your plan allows one company.",
+    "noPlan": "Accounting is not in your plan."
+  },
+  "company": {
+    "title": "Company",
+    "legal": "Company",
+    "name": "Name",
+    "nationalId": "National ID",
+    "economicCode": "Economic code",
+    "address": "Address on invoices",
+    "year": "Fiscal year",
+    "yearStarts": "Year starts in",
+    "currentYear": "Years",
+    "openNext": "Open {{year}}",
+    "openNextTitle": "Open the year {{year}}?",
+    "openNextBody": "Vouchers can then be dated in {{year}}. An opened year can't be removed.",
+    "opened": "The year {{year}} is open.",
+    "adjustment": "Adjustments",
+    "yearClosed": "Closed",
+    "yearOpen": "Open",
+    "fixed": "Set when finance was started; it can't change.",
+    "money": "Money",
+    "currency": "Currency of the books",
+    "currencyFixed": "Fixed, because vouchers are posted.",
+    "reports": "Shown in reports as",
+    "documents": "Shown on documents as",
+    "branches": "Branches",
+    "noBranches": "No branches. Add them if you keep separate offices or plants.",
+    "addBranch": "Add branch",
+    "editBranch": "Edit branch",
+    "branch": "Branch",
+    "code": "Code",
+    "archived": "Archived",
+    "archive": "Archive",
+    "restore": "Restore",
+    "archiveHint": "An archived branch keeps its vouchers and takes no new ones.",
+    "choose": "Company",
+    "another": "Add a company"
+  },
+  "numbering": {
+    "title": "Numbering",
+    "document": "Document",
+    "last": "Last",
+    "next": "Next",
+    "restarts": "Starts again",
+    "gaps": "Gaps",
+    "none": "None",
+    "restart": {
+      "year": "Each year",
+      "never": "Never"
+    },
+    "documents": {
+      "voucher": "Voucher"
+    },
+    "prefix": "Before the number",
+    "prefixHint": "Letters, digits and - / . _ only.",
+    "digits": "Digits, at least",
+    "digitsHint": "Shorter numbers are filled up with zeros.",
+    "preview": "Next number",
+    "laterOnly": "Numbers already given don't change.",
+    "year": "Year {{year}}"
+  },
+  "home": {
+    "title": "Vouchers",
+    "empty": "No vouchers yet."
+  },
+  "noCompany": {
+    "title": "Finance isn't started yet",
+    "body": "An administrator starts it in Settings.",
+    "action": "Start finance"
+  }
+}

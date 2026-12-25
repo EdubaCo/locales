@@ -31,7 +31,9 @@
     "dashboard": "داشبورد",
     "team": "کار تیم",
     "workflowKpis": "عملکرد گردش‌کارها",
-    "more": "بیشتر"
+    "more": "بیشتر",
+    "finance": "مالی",
+    "financeVouchers": "اسناد حسابداری"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
