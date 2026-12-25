@@ -41,7 +41,7 @@
     "subscription": "طرح و مصرف",
     "referralCredits": "معرفی و اعتبار",
     "operations": "عملیات",
-    "finance": "مالی",
+    "finance": "شرکت",
     "display": "نمایش",
     "language": "زبان و منطقه",
     "delegations": "تفویض‌ها",
@@ -51,7 +51,8 @@
     "profileFields": "فیلدهای پروفایل",
     "accountSecurity": "امنیت ورود",
     "find": "جست‌وجوی تنظیمات",
-    "noneFound": "تنظیمی پیدا نشد."
+    "noneFound": "تنظیمی پیدا نشد.",
+    "financeNumbering": "شماره‌گذاری"
   },
   "files": {
     "title": "فایل‌های وظیفه",
