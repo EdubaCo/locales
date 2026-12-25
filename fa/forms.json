@@ -306,7 +306,22 @@
       "date": "تاریخ",
       "time": "ساعت",
       "datetime": "تاریخ و ساعت"
-    }
+    },
+    "layout": {
+      "title": "چیدمان",
+      "width": "عرض",
+      "auto": "خودکار",
+      "full": "تمام ردیف",
+      "threeQuarters": "سه‌چهارم",
+      "twoThirds": "دوسوم",
+      "half": "نصف",
+      "third": "یک‌سوم",
+      "quarter": "یک‌چهارم",
+      "columns": "{{columns}} ستون از ۱۶",
+      "height": "ارتفاع به پیکسل",
+      "outline": "کادر"
+    },
+    "duplicate": "ایجاد کپی"
   },
   "runtime": {
     "required": "پر کردن این فیلد الزامی است.",
