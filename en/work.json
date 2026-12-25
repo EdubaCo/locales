@@ -728,6 +728,9 @@
     "handedOver": "Handed over",
     "handOverFailed": "Not handed over"
   },
+  "confirm": {
+    "armed": "Confirm?"
+  },
   "remind": {
     "button": "Remind",
     "person": "Remind {{name}}",
