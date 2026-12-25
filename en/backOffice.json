@@ -33,7 +33,10 @@
     "menu": "Open menu",
     "blockUsage": "Block usage",
     "platformAdmins": "Platform admins",
-    "platformSettings": "Settings"
+    "platformSettings": "Settings",
+    "refunds": "Refunds",
+    "refundsWaitingCount_one": "{{count}} refund waiting",
+    "refundsWaitingCount_other": "{{count}} refunds waiting"
   },
   "plans": {
     "title": "Plan catalog",
@@ -330,7 +333,16 @@
     "periodEnd": "Period end",
     "optional": "Optional",
     "cancel": "Cancel",
-    "submit": "Record payment"
+    "submit": "Record payment",
+    "for": "For",
+    "forPlan": "Plan",
+    "forAiCredit": "AI credit",
+    "credit": "Credit to add (US$)",
+    "creditInvalid": "Enter an amount up to US$10,000.",
+    "received": "Received, before VAT (Toman)",
+    "receivedTip": "A refund is worked out from this amount.",
+    "receivedInvalid": "Enter a whole number of Toman.",
+    "vat": "VAT (Toman)"
   },
   "wallet": {
     "title": "Wallets",
@@ -1499,6 +1511,67 @@
       "ZARINPAL_SANDBOX": "Payments go to the Zarinpal sandbox, so no real money moves.",
       "FX_RATE_ENABLED": "Reads the dollar to rial price from Nobitex.",
       "EMAIL_LOG_RETENTION_DAYS": "Older rows are deleted each day."
+    }
+  },
+  "refunds": {
+    "title": "Refunds and cancellations",
+    "filter": "Filter by status",
+    "tabs": {
+      "pending": "To decide",
+      "approved": "To pay",
+      "paid": "Paid",
+      "rejected": "Rejected",
+      "withdrawn": "Withdrawn"
+    },
+    "loading": "Loading refunds",
+    "loadError": "Refunds could not be loaded. Try again.",
+    "empty": "No requests here.",
+    "workspace": "Workspace",
+    "for": "For",
+    "amount": "Amount",
+    "asked": "Asked",
+    "open": "Open the request of {{name}}",
+    "deleted": "Deleted",
+    "cancellations": {
+      "title": "Cancelled plans",
+      "cancelled": "Cancelled",
+      "ends": "Plan ends",
+      "noDate": "No date"
+    },
+    "detail": {
+      "title": "Refund for {{name}}",
+      "sent": "As sent",
+      "final": "As approved",
+      "iban": "Sheba number",
+      "bankReference": "Bank reference",
+      "reason": "Reason",
+      "reasonTip": "The workspace sees this.",
+      "planEffect": "Approving ends this workspace's plan now and makes it read-only.",
+      "creditEffect": "Approving removes this credit from the workspace.",
+      "approve": "Approve",
+      "reject": "Reject",
+      "paid": "Record the transfer",
+      "close": "Close",
+      "back": "Back"
+    },
+    "errors": {
+      "newer_payment": "This workspace has paid for its plan again since, so this payment can no longer be refunded.",
+      "payment_reversed": "This payment has already been reversed.",
+      "wrong_state": "This request has changed. Check it again.",
+      "generic": "Your change was not saved. Try again."
+    },
+    "settings": {
+      "title": "Refund terms",
+      "windowDays": "Refund a plan within",
+      "returnVat": "Return VAT",
+      "returnVatTip": "Turn this on only if the VAT on a refund can be recovered.",
+      "bankFee": "Bank fee on AI credit refunds",
+      "days": "days",
+      "toman": "Toman",
+      "save": "Save changes",
+      "saved": "Saved.",
+      "saveError": "Could not save. Try again.",
+      "invalid": "Enter 1 to 90 days, and a bank fee of 0 to 10,000,000 Toman."
     }
   }
 }
