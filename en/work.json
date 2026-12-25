@@ -473,6 +473,19 @@
       "confirm": "Take back",
       "close": "Close",
       "error": "The step could not be taken back. The next person may already have submitted theirs."
+    },
+    "submitAll": {
+      "open": "Submit all ({{count}})",
+      "title_one": "Submit this step?",
+      "title_other": "Submit these {{count}} steps?",
+      "ready": "Will be submitted",
+      "notReady": "Not submitted. Missing: {{missing}}",
+      "reason": "a reason",
+      "requirement": "a requirement of the step",
+      "cancel": "Cancel",
+      "confirm_one": "Submit 1 step",
+      "confirm_other": "Submit {{count}} steps",
+      "failed": "Not sent. Try again."
     }
   },
   "createTask": {
@@ -727,6 +740,9 @@
     "handOverCount_other": "Hand over {{count, number}} to {{name}}",
     "handedOver": "Handed over",
     "handOverFailed": "Not handed over"
+  },
+  "confirm": {
+    "armed": "Confirm?"
   },
   "remind": {
     "button": "Remind",
