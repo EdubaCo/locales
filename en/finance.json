@@ -58,7 +58,9 @@
     "upload_incomplete": "The upload didn't finish. Try again.",
     "storage_quota_exceeded": "Your plan has no storage left for this file. Ask a workspace admin to upgrade.",
     "database_quota_exceeded": "The workspace database is full, so no file can be added. Ask a workspace admin to upgrade.",
-    "branch_scope": "You have access to some branches of this company. These reports cover the whole company, so you can't open them."
+    "branch_scope": "You have access to some branches of this company. These reports cover the whole company, so you can't open them.",
+    "before_opening": "A later year already has opening balances, so nothing can be added before it.",
+    "parent_sensitive": "The account above it is sensitive, so this one stays sensitive."
   },
   "calendar": {
     "persian": "Persian",
@@ -393,7 +395,10 @@
     "keepMine": "Keep mine as a new draft",
     "leaveTitle": "Leave without saving?",
     "leaveBody": "The correction isn't saved, and what you changed is lost.",
-    "leave": "Leave"
+    "leave": "Leave",
+    "newerTitle": "Someone else changed this voucher",
+    "newerBody": "Your correction was written over an older version, so it can't be saved. Close this to copy what you need, or drop your text and open the new version.",
+    "leaveDraftBody": "What you typed last isn't saved, and is lost if you leave."
   },
   "vouchers": {
     "states": {
