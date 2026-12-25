@@ -221,6 +221,13 @@
     "deleteTitle": "Delete {{name}}?",
     "deleteBody": "Nothing is posted to it. It can't be brought back.",
     "deleted": "Account deleted",
+    "more_one": "{{count}} more account matches. Type on to narrow it down.",
+    "more_other": "{{count}} more accounts match. Type on to narrow it down.",
+    "unsaved": {
+      "title": "Drop your changes?",
+      "body": "What you changed here isn't saved yet.",
+      "drop": "Drop changes"
+    },
     "errors": {
       "code_taken": "Another account already has this code.",
       "posted": "Vouchers are posted to it, so this can't change."
