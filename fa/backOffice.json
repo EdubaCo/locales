@@ -36,7 +36,8 @@
     "platformSettings": "تنظیمات",
     "refunds": "بازپرداخت‌ها",
     "refundsWaitingCount_one": "یک درخواست در انتظار",
-    "refundsWaitingCount_other": "{{count}} درخواست در انتظار"
+    "refundsWaitingCount_other": "{{count}} درخواست در انتظار",
+    "aiEndpoints": "درگاه‌های هوش مصنوعی"
   },
   "plans": {
     "title": "فهرست طرح‌ها",
@@ -1655,6 +1656,23 @@
       "ready": "آماده تا {{date}}",
       "expired": "منقضی",
       "failed": "ناموفق"
+    }
+  },
+  "aiEndpoints": {
+    "title": "درگاه‌های هوش مصنوعی",
+    "empty": "درخواستی اینجا نیست.",
+    "error": "درخواست‌ها بارگذاری نشد.",
+    "decideError": "انجام نشد. فهرست به‌روز شد.",
+    "approve": "تأیید",
+    "reject": "رد",
+    "revoke": "لغو تأیید",
+    "cancel": "انصراف",
+    "rejectReason": "دلیل رد (فضای کاری آن را می‌بیند)",
+    "tab": {
+      "pending": "در انتظار",
+      "approved": "تأیید شده",
+      "rejected": "رد شده",
+      "revoked": "لغو شده"
     }
   }
 }
