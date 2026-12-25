@@ -61,7 +61,8 @@
     "branch_scope": "You have access to some branches of this company. These reports cover the whole company, so you can't open them.",
     "before_opening": "A later year already has opening balances, so nothing can be added before it.",
     "opening_exists": "There are opening balances in this year already. Reverse that voucher first if you want to import them again.",
-    "parent_sensitive": "The account above it is sensitive, so this one stays sensitive."
+    "parent_sensitive": "The account above it is sensitive, so this one stays sensitive.",
+    "other_year": "A correction can't move a voucher to another fiscal year. Reverse it and enter it again."
   },
   "calendar": {
     "persian": "Persian",
@@ -144,7 +145,8 @@
     "restore": "Restore",
     "archiveHint": "An archived branch keeps its vouchers and takes no new ones.",
     "choose": "Company",
-    "another": "Add a company"
+    "another": "Add a company",
+    "periods": "Periods and locks"
   },
   "numbering": {
     "title": "Numbering",
@@ -228,7 +230,7 @@
     "onHint": "The accounts below it stay switched off.",
     "offHint": "Also switches off the accounts below it.",
     "sensitive": "Sensitive",
-    "sensitiveHint": "Only people with access to sensitive accounts see its balance. Accounts below it follow.",
+    "sensitiveHint": "Seen only by people with access to sensitive accounts, once their access is limited. Accounts below it follow.",
     "fold": "Hide what is below {{name}}",
     "unfold": "Show what is below {{name}}",
     "under": "Under",
@@ -566,7 +568,8 @@
     "noLines": "No lines in this range.",
     "moreLines": "Show older lines",
     "before": "Before {{date}}",
-    "earlier": "From earlier periods"
+    "earlier": "From earlier periods",
+    "contraMore": "{{count}} more"
   },
   "import": {
     "name": "Import",
