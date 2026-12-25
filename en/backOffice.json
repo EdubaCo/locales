@@ -109,7 +109,16 @@
       "referral": "Earns referral rewards",
       "credit": "Payable with account credit"
     },
-    "retiredList": "Retired:"
+    "retiredList": "Retired:",
+    "financeFeatures": {
+      "accounting": "Accounting",
+      "multi_company": "Several companies",
+      "foreign_currency": "Foreign currency",
+      "parallel_ledgers": "Parallel ledgers",
+      "commitments": "Commitments and cash forecast",
+      "advanced_costing": "Advanced costing",
+      "payroll": "Payroll"
+    }
   },
   "planForm": {
     "createTitle": "New plan",
@@ -134,6 +143,7 @@
     "tierHint": "It cannot change later.",
     "per": "Per",
     "features": "What is in it",
+    "finance": "Finance",
     "selling": "Selling",
     "gb": "GB"
   },

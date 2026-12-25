@@ -31,7 +31,13 @@
     "dashboard": "داشبورد",
     "team": "کار تیم",
     "workflowKpis": "عملکرد گردش‌کارها",
-    "more": "بیشتر"
+    "more": "بیشتر",
+    "finance": "مالی",
+    "financeVouchers": "اسناد حسابداری",
+    "financeAccounts": "سرفصل حساب‌ها",
+    "financeDetails": "حساب‌های تفصیلی",
+    "financeReview": "مرور حساب‌ها",
+    "financeTrialBalance": "تراز آزمایشی"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
@@ -40,7 +46,8 @@
     "preferences": "ترجیحات",
     "display": "نمایش",
     "language": "زبان و منطقه",
-    "profile": "پروفایل"
+    "profile": "پروفایل",
+    "account": "حساب"
   },
   "topbar": {
     "home": "خانه",

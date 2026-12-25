@@ -109,7 +109,16 @@
       "referral": "پاداش معرفی می‌گیرد",
       "credit": "با اعتبار حساب قابل پرداخت است"
     },
-    "retiredList": "کنار گذاشته‌شده:"
+    "retiredList": "کنار گذاشته‌شده:",
+    "financeFeatures": {
+      "accounting": "حسابداری",
+      "multi_company": "چند شرکت",
+      "foreign_currency": "ارز",
+      "parallel_ledgers": "دفترهای موازی",
+      "commitments": "تعهدات و پیش‌بینی نقدینگی",
+      "advanced_costing": "بهای تمام‌شدهٔ پیشرفته",
+      "payroll": "حقوق و دستمزد"
+    }
   },
   "planForm": {
     "createTitle": "طرح جدید",
@@ -134,6 +143,7 @@
     "tierHint": "بعداً قابل تغییر نیست.",
     "per": "دورهٔ پرداخت",
     "features": "امکانات",
+    "finance": "مالی",
     "selling": "فروش",
     "gb": "گیگابایت"
   },

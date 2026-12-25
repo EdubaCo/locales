@@ -36,7 +36,8 @@
     "node_escalated": "Someone escalated a failed step",
     "project_customerRevisionApplied": "Customer revision applied",
     "ai_creditExhausted": "AI credit has run out",
-    "feedback_answered": "Eduba answered your request"
+    "feedback_answered": "Eduba answered your request",
+    "finance_ledgerCheckFailed": "The books need attention"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",
@@ -44,6 +45,13 @@
     "input": "{{name}} (revision {{prior}} to {{next}})",
     "inputFirst": "{{name}} (revision {{next}})",
     "someone": "A colleague",
+    "listSeparator": ", "
+  },
+  "ledger": {
+    "lines": "Vouchers whose lines were changed after posting: {{names}}.",
+    "balances": "Accounts whose balance is not the sum of their entries: {{names}}.",
+    "numbers": "Voucher numbers that are missing: {{names}}.",
+    "chain": "Final vouchers that were changed, starting at voucher {{names}}.",
     "listSeparator": ", "
   },
   "prefs": {
