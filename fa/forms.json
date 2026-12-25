@@ -249,7 +249,10 @@
       "separator": "جداکننده",
       "attachment": "بارگذاری فایل",
       "taglist": "چندانتخابی با جست‌وجو",
-      "dynamiclist": "ردیف‌های تکرارشونده"
+      "dynamiclist": "ردیف‌های تکرارشونده",
+      "yesno": "بله یا خیر",
+      "person": "فرد",
+      "note": "نکته"
     },
     "attachment": {
       "title": "فایل‌ها",

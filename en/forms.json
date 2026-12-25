@@ -249,7 +249,10 @@
       "separator": "Separator",
       "attachment": "File upload",
       "taglist": "Multi-select (searchable)",
-      "dynamiclist": "Repeating rows"
+      "dynamiclist": "Repeating rows",
+      "yesno": "Yes or no",
+      "person": "Person",
+      "note": "Note"
     },
     "attachment": {
       "title": "Files",
