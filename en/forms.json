@@ -109,7 +109,8 @@
         "type": "type",
         "condition": "condition",
         "other": "other",
-        "rows": "rows and columns"
+        "rows": "rows and columns",
+        "dueDate": "task due date"
       }
     },
     "issues": {
@@ -136,7 +137,9 @@
       "rowsNested": "A list of rows cannot hold a group or another list.",
       "rowsColumnCount": "“{{key}}” needs 1 to 8 columns.",
       "rowsColumnCondition": "The column “{{key}}” cannot have a hide condition.",
-      "rowsSettings": "“{{key}}” must repeat, and can start with at most 50 rows."
+      "rowsSettings": "“{{key}}” must repeat, and can start with at most 50 rows.",
+      "dueDateInvalid": "Only a date field can be the task’s due date.",
+      "dueDateDuplicate": "Only one field can be the task’s due date."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -206,6 +209,7 @@
     "keyReserved": "The workflow reserves this key.",
     "validation": "Validation",
     "required": "Required",
+    "taskDueDate": "Task due date",
     "min": "Minimum",
     "max": "Maximum",
     "minLength": "Minimum length",
