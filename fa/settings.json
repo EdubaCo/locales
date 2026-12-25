@@ -1393,7 +1393,8 @@
       "error": {
         "tierLimit": "انتشار بستهٔ گردش‌کار به طرح Professional یا بالاتر نیاز دارد.",
         "forbidden": "اجازهٔ انتشار بسته را ندارید.",
-        "generic": "مشکلی پیش آمد: {{detail}}"
+        "generic": "مشکلی پیش آمد: {{detail}}",
+        "notReady": "این نسخه هنوز برای گرفتن گواهی آماده نیست."
       },
       "toast": {
         "published": "«{{packId}}» به‌صورت پیش‌نویس منتشر شد.",
@@ -1411,7 +1412,39 @@
       "official": "رسمی · {{publisher}}",
       "community": "انجمنی · {{publisher}}",
       "inside": "محتوا",
-      "revision": "بازنگری {{number}}"
+      "revision": "بازنگری {{number}}",
+      "ready": "آمادهٔ ارسال است؟",
+      "send": "ارسال برای گواهی",
+      "fix": "اصلاح",
+      "fixPlace": "اصلاح {{name}}",
+      "showAll": "نمایش همه ({{count}})",
+      "notChecked": "برای ارسال، نسخهٔ تازه‌ای از این بسته بسازید.",
+      "check": {
+        "languages": "همهٔ متن‌ها به هر دو زبان نوشته شده",
+        "people": "نام هیچ فردی در آن نیست",
+        "secrets": "رمز یا آدرسی در آن نیست",
+        "roles": "همهٔ مرحله‌ها نقش دارند"
+      },
+      "reason": {
+        "untranslated_en": "متن انگلیسی ندارد",
+        "untranslated_fa": "متن فارسی ندارد",
+        "assigned": "به یک نفر واگذار شده",
+        "named": "نام یک نفر در آن آمده",
+        "secret": "شبیه رمز یا کلید است",
+        "address": "آدرس دارد",
+        "noAssignee": "نقش ندارد",
+        "group": "به یک گروه واگذار شده",
+        "notInPack": "نقش آن در این بسته نیست"
+      },
+      "steps_one": "{{count}} مرحله",
+      "steps_other": "{{count}} مرحله",
+      "workflows_one": "{{count}} گردش‌کار",
+      "workflows_other": "{{count}} گردش‌کار",
+      "subflows_one": "{{count}} زیرگردش",
+      "subflows_other": "{{count}} زیرگردش",
+      "forms_one": "{{count}} فرم",
+      "forms_other": "{{count}} فرم",
+      "counts": "{{flows}}، {{forms}}"
     }
   },
   "members": {

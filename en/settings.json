@@ -1020,7 +1020,8 @@
       "error": {
         "tierLimit": "Publishing a workflow pack requires the professional plan or higher.",
         "forbidden": "You don't have permission to publish packs.",
-        "generic": "Something went wrong: {{detail}}"
+        "generic": "Something went wrong: {{detail}}",
+        "notReady": "This version isn't ready for certification."
       },
       "toast": {
         "published": "“{{packId}}” published as a draft.",
@@ -1038,7 +1039,39 @@
       "official": "Official · {{publisher}}",
       "community": "Community · {{publisher}}",
       "inside": "Inside",
-      "revision": "Revision {{number}}"
+      "revision": "Revision {{number}}",
+      "ready": "Ready to send?",
+      "send": "Send for certification",
+      "fix": "Fix",
+      "fixPlace": "Fix {{name}}",
+      "showAll": "Show all ({{count}})",
+      "notChecked": "Build a new version to send this pack.",
+      "check": {
+        "languages": "Both languages filled in",
+        "people": "No names of real people",
+        "secrets": "No secrets or addresses",
+        "roles": "Every step has a role"
+      },
+      "reason": {
+        "untranslated_en": "No English text",
+        "untranslated_fa": "No Persian text",
+        "assigned": "Assigned to one person",
+        "named": "Names a person",
+        "secret": "Looks like a secret",
+        "address": "Has an address",
+        "noAssignee": "No role",
+        "group": "Assigned to a group",
+        "notInPack": "Its role is not in this pack"
+      },
+      "steps_one": "{{count}} step",
+      "steps_other": "{{count}} steps",
+      "workflows_one": "{{count}} workflow",
+      "workflows_other": "{{count}} workflows",
+      "subflows_one": "{{count}} subflow",
+      "subflows_other": "{{count}} subflows",
+      "forms_one": "{{count}} form",
+      "forms_other": "{{count}} forms",
+      "counts": "{{flows}}, {{forms}}"
     }
   },
   "fieldHints": {
