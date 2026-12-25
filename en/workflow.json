@@ -1032,7 +1032,10 @@
       "soFar": "So far",
       "again": "Start again",
       "stuck": "This never finishes: work still waits at a join.",
-      "blocked": "This cannot be tried past “{{name}}”."
+      "blocked": "This cannot be tried past “{{name}}”.",
+      "day": "Day {{n}}",
+      "skip": "Skip a day",
+      "formError": "The form did not load. You can go on without it."
     },
     "steps": {
       "add": "Add a step",
