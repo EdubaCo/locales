@@ -61,6 +61,7 @@
     },
     "parallel": {
       "done": "{{done}} از {{total}} انجام‌شده",
+      "station": "مرحله‌های همزمان",
       "waiting": "در انتظار {{name}}"
     },
     "cancelTask": {

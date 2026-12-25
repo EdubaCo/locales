@@ -61,6 +61,7 @@
     },
     "parallel": {
       "done": "{{done}} of {{total}} done",
+      "station": "Steps at the same time",
       "waiting": "Waiting for {{name}}"
     },
     "cancelTask": {
