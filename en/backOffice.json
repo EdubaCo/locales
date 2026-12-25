@@ -1157,7 +1157,9 @@
       "accessRequest": "A new access request",
       "fxRatePaused": "Online payments are paused because there is no usable exchange rate",
       "aiUnpriced": "AI is off because the model has no prices",
-      "question": "A new question"
+      "question": "A new question",
+      "refundRequest": "A new refund request",
+      "refundWithdrawn": "A refund request was withdrawn"
     },
     "locale": "Language",
     "locales": {
