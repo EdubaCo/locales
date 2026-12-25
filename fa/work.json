@@ -728,6 +728,9 @@
     "handedOver": "واگذار شد",
     "handOverFailed": "واگذار نشد"
   },
+  "confirm": {
+    "armed": "مطمئنید؟"
+  },
   "remind": {
     "button": "یادآوری",
     "person": "یادآوری به {{name}}",
