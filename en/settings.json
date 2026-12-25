@@ -1650,6 +1650,25 @@
       "defaults": "Defaults for new people",
       "data": "Where data is kept"
     },
+    "export": {
+      "title": "Export the workspace",
+      "intro": "Get a copy of the workspace: a ZIP file with all files, and a PostgreSQL dump of the database for your IT team. You can download them for 7 days.",
+      "leftOut": "Passwords, sign-in sessions, saved secrets and people's chats with the assistant are not included.",
+      "ownDatabase": "Your database is on your own server, so it is not included.",
+      "ownStorage": "Your files are in your own storage, so they are not included.",
+      "nothing": "Your database and files are on your own servers, so there is nothing for us to export.",
+      "button": "Create an export",
+      "again": "Create a new export",
+      "pending": "The export you asked for on {{date}} is being made. A large workspace can take hours. You can leave this page and come back.",
+      "ready": "Export of {{date}}. You can download it until {{until}}.",
+      "download": {
+        "files": "Download files ({{size}})",
+        "database": "Download database ({{size}})"
+      },
+      "failed": "The last export could not be made. Try again, or contact Eduba if it keeps failing.",
+      "askError": "The export was not started. Try again.",
+      "downloadError": "The download did not start. Try again."
+    },
     "delete": {
       "title": "Delete the workspace",
       "intro": "This deletes the workspace with its projects, documents and people. It can't be undone. Eduba confirms each request first, and until then nothing changes.",
@@ -1659,6 +1678,7 @@
       "withdrawError": "The request was not withdrawn. Reload the page and try again.",
       "dialogTitle": "Ask to delete this workspace?",
       "dialogBody": "Once Eduba confirms, everyone loses access and all of its projects, documents and people are deleted. Your own database or storage, if you connected any, stays as it is.",
+      "exportFirst": "To keep a copy, export the workspace first.",
       "credit": "{{amount}} of unused AI credit is lost with the workspace. To get it back, ask for a refund under Plan & usage first.",
       "refund": "Your open refund request has to be settled before we can delete the workspace.",
       "typeName": "Type the workspace name, {{name}}, to confirm",
