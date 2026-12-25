@@ -133,5 +133,14 @@
     "title": "Finance isn't started yet",
     "body": "An administrator starts it in Settings.",
     "action": "Start finance"
+  },
+  "money": {
+    "withheld": "You don't have access to this amount",
+    "shownIn": "Show amounts in",
+    "rial": "rial",
+    "toman": "Toman",
+    "unit": "{{currency}}",
+    "thousand": "Thousand {{currency}}",
+    "million": "Million {{currency}}"
   }
 }
