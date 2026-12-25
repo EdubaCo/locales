@@ -1301,6 +1301,22 @@
       "aMonth": "a month",
       "all": "All",
       "left": "Credit left"
+    },
+    "endpoints": {
+      "title": "Your own endpoint",
+      "hint": "This server reaches AI providers through a proxy. A platform admin must approve your own endpoint before you can save it. It must use HTTPS on port 443.",
+      "host": "Endpoint host",
+      "reason": "Why you need it, and who runs it",
+      "request": "Ask for approval",
+      "duplicate": "This host is already waiting or approved.",
+      "error": "The request was not sent. Try again.",
+      "notApproved": "This endpoint is not approved yet. Ask for approval below, then save again.",
+      "status": {
+        "pending": "Waiting",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "revoked": "Withdrawn"
+      }
     }
   },
   "storage": {
