@@ -1191,7 +1191,8 @@
       "refundWithdrawn": "A refund request was withdrawn",
       "deletionRequest": "A workspace asked to be deleted",
       "deletionWithdrawn": "A request to delete a workspace was withdrawn",
-      "deletionDue": "A workspace has been read-only for 30 days and can be deleted"
+      "deletionDue": "A workspace has been read-only for 30 days and can be deleted",
+      "exportRequest": "A workspace asked for an export of its data"
     },
     "locale": "Language",
     "locales": {
@@ -1643,6 +1644,17 @@
       "deleting": "Deleting",
       "failed": "Failed, trying again",
       "done": "Deleted"
+    }
+  },
+  "exports": {
+    "title": "Exports",
+    "asked": "Asked",
+    "loadError": "The exports could not be loaded. Try again.",
+    "status": {
+      "pending": "Being made",
+      "ready": "Ready until {{date}}",
+      "expired": "Expired",
+      "failed": "Failed"
     }
   }
 }
