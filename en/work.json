@@ -484,7 +484,8 @@
       "requirement": "a requirement of the step",
       "cancel": "Cancel",
       "confirm_one": "Submit 1 step",
-      "confirm_other": "Submit {{count}} steps"
+      "confirm_other": "Submit {{count}} steps",
+      "failed": "Not sent. Try again."
     }
   },
   "createTask": {
