@@ -1033,6 +1033,28 @@
       "again": "Start again",
       "stuck": "This never finishes: work still waits at a join.",
       "blocked": "This cannot be tried past “{{name}}”."
+    },
+    "steps": {
+      "add": "Add a step",
+      "settings": "Settings of {{name}}",
+      "move": "Move {{name}}",
+      "moved": "{{name}} is now step {{no}}",
+      "rename": "Name of {{name}}",
+      "who": "Who does {{name}}",
+      "time": "Time allowed for {{name}}",
+      "form": "Form of {{name}}",
+      "noForm": "No form",
+      "unit": "Unit",
+      "hours": "Hours",
+      "days": "Days",
+      "refused": {
+        "answers": "“{{name}}” cannot move here: its answer decides where the work goes next. Move it on the canvas.",
+        "branches": "“{{name}}” cannot move: several lines leave it. Move it on the canvas.",
+        "sentBack": "“{{name}}” cannot move: a later step sends work back to it. Move it on the canvas.",
+        "sameTime": "These steps are done at the same time, so their order changes nothing.",
+        "noLine": "There is no line here to put “{{name}}” on. Move it on the canvas.",
+        "add": "The work can finish in more than one way, so add the step on the canvas."
+      }
     }
   }
 }
