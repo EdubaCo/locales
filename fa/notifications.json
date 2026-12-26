@@ -39,7 +39,8 @@
     "feedback_answered": "Eduba به درخواست شما پاسخ داد",
     "finance_ledgerCheckFailed": "دفترها به بررسی نیاز دارد",
     "run_paused": "کار متوقف شد",
-    "run_resumed": "کار ادامه پیدا کرد"
+    "run_resumed": "کار ادامه پیدا کرد",
+    "finance_voucherReturned": "یک سند به شما برگشت"
   },
   "reset": {
     "summary": "{{actorName}} بازنگری تازهٔ مشتری را برای {{inputs}} در پروژهٔ «{{projectName}}» اعمال کرد. باید دوباره انجام شوند: {{tasks}}. دلیل: {{reason}}",
@@ -105,5 +106,11 @@
     "unread": "خوانده‌نشده",
     "open": "باز کردن",
     "review": "بررسی"
+  },
+  "voucher": {
+    "returned": "{{actorName}} آن را برگرداند: «{{reason}}»",
+    "returnedNoReason": "{{actorName}} آن را برگرداند.",
+    "undecided": "روند تأییدش بدون تصمیم تمام شد و دوباره پیش‌نویس است.",
+    "refused": "تأیید شد، ولی ثبت آن ممکن نبود."
   }
 }
