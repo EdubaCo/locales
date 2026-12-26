@@ -61,7 +61,8 @@
     "no": "No",
     "notFound": "This request is not available to you.",
     "submitError": "Your answer was not sent. Try again.",
-    "sendAgain": "Send again"
+    "sendAgain": "Send again",
+    "nobody": "Nobody can take this step until an administrator names somebody."
   },
   "back": "Back",
   "manage": {
