@@ -52,7 +52,9 @@
     "accountSecurity": "Sign-in security",
     "find": "Find a setting",
     "noneFound": "No setting found.",
-    "financeNumbering": "Numbering"
+    "financeNumbering": "Numbering",
+    "financeLimits": "Limits and duties",
+    "financeRoutes": "Approval routes"
   },
   "files": {
     "title": "Files on tasks",

@@ -52,7 +52,9 @@
     "accountSecurity": "امنیت ورود",
     "find": "جست‌وجوی تنظیمات",
     "noneFound": "تنظیمی پیدا نشد.",
-    "financeNumbering": "شماره‌گذاری"
+    "financeNumbering": "شماره‌گذاری",
+    "financeLimits": "اختیارات و تفکیک وظایف",
+    "financeRoutes": "مسیرهای تأیید"
   },
   "files": {
     "title": "فایل‌های وظیفه",
