@@ -37,6 +37,7 @@
     "newTaskNamed": "New task: {{name}}",
     "newProject": "New project",
     "startWorkflow": "Start {{name}}",
-    "open": "Find or do anything"
+    "open": "Find or do anything",
+    "openApp": "Send a request: {{name}}"
   }
 }
