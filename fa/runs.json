@@ -10,7 +10,7 @@
     "completed": "کامل‌شده",
     "failed": "ناموفق",
     "cancelled": "لغوشده",
-    "suspended": "معلق"
+    "suspended": "متوقف"
   },
   "terminal": {
     "completed": "این اجرا با موفقیت کامل شد.",
@@ -113,8 +113,8 @@
         "completed": "اجرا کامل شد",
         "failed": "اجرا ناموفق بود",
         "cancelled": "اجرا لغو شد",
-        "suspended": "اجرا معلق شد",
-        "resumed": "اجرا از سر گرفته شد"
+        "suspended": "اجرا متوقف شد",
+        "resumed": "اجرا ادامه پیدا کرد"
       },
       "node": {
         "entered": "مرحله شروع شد",
@@ -188,7 +188,9 @@
         },
         "run": {
           "started": "{{actor}} اجرا را شروع کرد",
-          "cancelled": "{{actor}} اجرا را لغو کرد"
+          "cancelled": "{{actor}} اجرا را لغو کرد",
+          "suspended": "{{actor}} اجرا را متوقف کرد",
+          "resumed": "{{actor}} اجرا را ادامه داد"
         },
         "task": {
           "comment": {
@@ -358,5 +360,22 @@
     "actions": "کارهای این اجرا",
     "export": "خروجی سوابق",
     "exportFailed": "همهٔ سوابق خوانده نشد. دوباره تلاش کنید."
+  },
+  "pause": {
+    "by": "{{name}} کار را متوقف کرده است",
+    "waitsFor": "در انتظار",
+    "linkedTask": "یک وظیفهٔ مرتبط",
+    "pause": "توقف موقت",
+    "resume": "ادامه",
+    "pauseRun": "توقف موقت…",
+    "resumeRun": "ادامه…",
+    "pauseTitle": "توقف موقت کار",
+    "resumeTitle": "ادامهٔ کار",
+    "reason": "دلیل",
+    "note": "یادداشت",
+    "keep": "انصراف",
+    "pauseFailed": "کار متوقف نشد. دوباره امتحان کنید.",
+    "resumeFailed": "کار هنوز متوقف است. دوباره امتحان کنید.",
+    "refused": "این کار متوقف است."
   }
 }

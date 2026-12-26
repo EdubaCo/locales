@@ -38,6 +38,8 @@
     "ai_creditExhausted": "AI credit has run out",
     "feedback_answered": "Eduba answered your request",
     "finance_ledgerCheckFailed": "The books need attention",
+    "run_paused": "Work was paused",
+    "run_resumed": "Work goes on",
     "finance_voucherReturned": "A voucher came back to you"
   },
   "reset": {

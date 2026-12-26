@@ -38,6 +38,8 @@
     "ai_creditExhausted": "اعتبار هوش مصنوعی تمام شد",
     "feedback_answered": "Eduba به درخواست شما پاسخ داد",
     "finance_ledgerCheckFailed": "دفترها به بررسی نیاز دارد",
+    "run_paused": "کار متوقف شد",
+    "run_resumed": "کار ادامه پیدا کرد",
     "finance_voucherReturned": "یک سند به شما برگشت"
   },
   "reset": {

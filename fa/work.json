@@ -246,6 +246,7 @@
       "note": "یادداشت",
       "file": "دست‌کم یک فایل در این کار",
       "form": "پر کردن فرم",
+      "signature": "امضا",
       "missing": "هنوز لازم است",
       "forOutcomes": "فقط برای: {{outcomes}}"
     },
@@ -308,7 +309,9 @@
       "node.waitStarted": "منتظر اقدام",
       "node.waitEnded": "مرحله کامل شد",
       "task.comment.created": "نظری اضافه شد",
-      "node.waiting": "منتظر اقدام"
+      "node.waiting": "منتظر اقدام",
+      "run.suspended": "کار متوقف شد",
+      "run.resumed": "کار ادامه پیدا کرد"
     },
     "description": "توضیحات",
     "noDescription": "هنوز توضیحی ثبت نشده است.",
@@ -607,7 +610,8 @@
     "linkedSubtitle": "یکی از گردش‌کارهایی را که گردش‌کار این وظیفه اجازه می‌دهد انتخاب کنید و جزئیات را وارد کنید. وظیفهٔ جدید به این وظیفه مرتبط می‌ماند.",
     "theta": {
       "route": "مسیر کار"
-    }
+    },
+    "pauseUntilDone": "تا پایان وظیفهٔ جدید، این وظیفه متوقف بماند"
   },
   "actions": {
     "menu": "عملیات",
@@ -740,7 +744,8 @@
     "handOverCount_one": "واگذاری {{count, number}} مورد به {{name}}",
     "handOverCount_other": "واگذاری {{count, number}} مورد به {{name}}",
     "handedOver": "واگذار شد",
-    "handOverFailed": "واگذار نشد"
+    "handOverFailed": "واگذار نشد",
+    "pausedStep": "متوقف:"
   },
   "confirm": {
     "armed": "مطمئنید؟"
@@ -750,5 +755,13 @@
     "person": "یادآوری به {{name}}",
     "sent": "یادآوری شد",
     "error": "یادآوری فرستاده نشد. دوباره امتحان کنید."
+  },
+  "signature": {
+    "label": "امضا",
+    "hint": "اینجا امضا کنید",
+    "clear": "پاک کردن",
+    "signUndrawn": "تأیید بدون کشیدن امضا",
+    "undrawn": "بدون کشیدن امضا تأیید شد",
+    "of": "امضای {{name}}"
   }
 }
