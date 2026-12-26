@@ -897,6 +897,92 @@
     "documents": "Finance documents",
     "cannot": "You can't decide on it",
     "cannotWhy": "Some of its lines are hidden from you, and this step has no way to send it back. Pass it on to someone else.",
-    "loadError": "The voucher couldn't be loaded, so it can't be decided on."
+    "loadError": "The voucher couldn't be loaded, so it can't be decided on.",
+    "linked": {
+      "event": "This started the task",
+      "made": "Entered by this workflow"
+    }
+  },
+  "starts": {
+    "title": "Automatic starts",
+    "new": "New start",
+    "empty": "No workflow starts by itself yet. Add one to have, for example, every large voucher looked at after it is posted.",
+    "when": "When",
+    "onlyIf": "Only if",
+    "starts": "Starts",
+    "count": "Started",
+    "last": "Last",
+    "on": "On",
+    "always": "Always",
+    "custom": "A condition of its own",
+    "customHint": "Its condition was not written on this page and can't be shown. Saving replaces it.",
+    "gone": "No longer there",
+    "switch": "{{event}}: start {{workflow}}",
+    "events": {
+      "voucher": {
+        "posted": "Voucher posted",
+        "reversed": "Voucher reversed",
+        "returned": "Voucher sent back"
+      },
+      "period": {
+        "locked": "Period locked"
+      },
+      "vouchers": {
+        "final": "Vouchers made final"
+      },
+      "ledger": {
+        "difference": "Nightly check found a difference"
+      }
+    },
+    "fields": {
+      "amount": "Amount",
+      "kind": "Type of voucher",
+      "count": "Number of vouchers"
+    },
+    "ops": {
+      "over": "is over",
+      "upTo": "is up to",
+      "is": "is",
+      "isNot": "is not"
+    },
+    "says": {
+      "over": "Over {{value}}",
+      "upTo": "Up to {{value}}",
+      "is": "Only: {{kind}}",
+      "isNot": "Not: {{kind}}"
+    },
+    "field": "What to compare",
+    "compare": "How to compare",
+    "value": "Value",
+    "amountIn": "Amount ({{unit}})",
+    "unit": "Unit: {{unit}}",
+    "addCondition": "Add a condition",
+    "removeCondition": "Remove this condition",
+    "noWorkflow": "There is no workflow for this yet. It has to be published, and must not post or give back a document.",
+    "try": "Try it",
+    "tried_one": "It would have started {{matched}} time for the last {{count}} event.",
+    "tried_other": "It would have started {{matched}} times for the last {{count}} events.",
+    "triedNone": "This has not happened yet, so there is nothing to try it on.",
+    "recent": "Started last",
+    "noneYet": "Nothing yet. A task starts about a minute after the event.",
+    "loop": "Stopped: these workflows kept starting each other.",
+    "trying": "Could not start yet. It is tried again every minute.",
+    "failed": "Could not be started, and is not tried again.",
+    "problems": {
+      "not_published": "Not in use any more, so nothing starts.",
+      "settles": "Posts or gives back a document, but has none here.",
+      "start_form": "Its start form asks for a person, and nobody is there to fill it in."
+    },
+    "short": {
+      "not_published": "not in use",
+      "settles": "posts or gives back a document",
+      "start_form": "start form asks for a person"
+    },
+    "errors": {
+      "workflow_not_published": "This workflow is not in use any more. Choose another one.",
+      "workflow_settles": "This workflow posts or gives back a document, and an automatic start has none for it.",
+      "workflow_start_form": "The start form of this workflow asks for a person. Take that field out, or choose another workflow.",
+      "too_many_starts": "A company can have 100 automatic starts at most."
+    }
   }
 }

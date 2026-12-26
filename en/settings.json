@@ -54,7 +54,8 @@
     "noneFound": "No setting found.",
     "financeNumbering": "Numbering",
     "financeLimits": "Limits and duties",
-    "financeRoutes": "Approval routes"
+    "financeRoutes": "Approval routes",
+    "financeStarts": "Automatic starts"
   },
   "files": {
     "title": "Files on tasks",
