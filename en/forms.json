@@ -159,6 +159,9 @@
       "compareInvalid": "“{{key}}” must be compared with a field of the same type.",
       "errorTextInvalid": "The error message of “{{key}}” must be plain text of at most 200 characters.",
       "formatInvalid": "“{{key}}” must have one format from the list.",
+      "fieldGroupNested": "A reusable group cannot hold another reusable group.",
+      "fieldGroupAnswer": "In a reusable group, “{{key}}” cannot start with an earlier answer, because that answer belongs to one workflow.",
+      "fieldGroupDueDate": "In a reusable group, “{{key}}” cannot be the task’s due date, because a form has only one.",
       "moneyInvalid": "“{{key}}” can’t hold money. Only a number can, with a currency."
     },
     "save": "Save",
