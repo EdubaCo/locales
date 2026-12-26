@@ -418,7 +418,8 @@
     "leave": "Leave",
     "newerTitle": "Someone else changed this voucher",
     "newerBody": "Your correction was written over an older version, so it can't be saved. Close this to copy what you need, or drop your text and open the new version.",
-    "leaveDraftBody": "What you typed last isn't saved, and is lost if you leave."
+    "leaveDraftBody": "What you typed last isn't saved, and is lost if you leave.",
+    "conflictWaiting": "It was sent for approval meanwhile. Your text is still here. Keep it as a separate draft, or drop it and open the voucher that was sent."
   },
   "vouchers": {
     "states": {
@@ -487,13 +488,21 @@
       "created": "entered it",
       "posted": "posted it",
       "corrected": "corrected it, version {{version}}",
-      "final": "made it final"
+      "final": "made it final",
+      "sent": "sent it for approval",
+      "returned": "sent it back",
+      "taken_back": "took it back",
+      "cancelled": "cancelled its approval",
+      "ended": "Its approval ended without posting it"
     },
     "showLines": "Show lines",
     "hideLines": "Hide lines",
     "reverseTitle": "Reverse voucher {{number}}?",
     "reverseBody": "A new voucher with the two sides changed over is posted. Both stay in the books.",
-    "reversalText": "Reversal of {{number}}"
+    "reversalText": "Reversal of {{number}}",
+    "reverseSent": "Vouchers like this one need approval. This makes a draft with the two sides changed over, which you then send.",
+    "reverseSecond": "In this company a second person must post it. This makes a draft with the two sides changed over for them.",
+    "makeDraft": "Make the draft"
   },
   "files": {
     "title": "Files",
@@ -839,5 +848,26 @@
     "tryNone": "It needs no approval.",
     "trySecond": "It needs no approval, but a second person must post it.",
     "titleOf": "{{kind}}, {{band}}"
+  },
+  "approval": {
+    "line": "Approval",
+    "sent": "Sent",
+    "approve": "Approve",
+    "post": "Post",
+    "automatic": "Automatic",
+    "stopped": "Stopped",
+    "starting": "On its way",
+    "holders": "Has it now",
+    "nobodyYet": "It is on its way to who decides.",
+    "openTask": "Open the task",
+    "takeBack": "Take back",
+    "send": "Send for approval",
+    "stuck": "A step of the approval failed. Whoever has it now can try it again. You can also take the voucher back.",
+    "startFailed": "The approval could not start yet. It is tried again every minute. You can also take the voucher back.",
+    "returnedBy": "{{name}} sent it back",
+    "refused": "It was approved, but could not be posted",
+    "cancelled": "Its approval was cancelled",
+    "ended": "Its approval ended without a decision",
+    "noLonger": "This voucher needs no approval any more. You can post it now."
   }
 }
