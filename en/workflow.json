@@ -632,6 +632,13 @@
         "unknown": "Unknown step {{id}}",
         "remove": "Remove",
         "none": "No earlier steps to choose from"
+      },
+      "result": {
+        "label": "Result",
+        "hint": "What the sender of a request sees when the workflow ends here.",
+        "done": "Done",
+        "approved": "Approved",
+        "rejected": "Rejected"
       }
     },
     "validation": {

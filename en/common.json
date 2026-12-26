@@ -37,7 +37,8 @@
     "financeAccounts": "Chart of accounts",
     "financeDetails": "Detail accounts",
     "financeReview": "Account review",
-    "financeTrialBalance": "Trial balance"
+    "financeTrialBalance": "Trial balance",
+    "apps": "Apps"
   },
   "breadcrumbs": {
     "label": "Breadcrumb",
