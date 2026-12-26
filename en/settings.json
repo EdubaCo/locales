@@ -2025,7 +2025,15 @@
       "working": "Preparing…",
       "error": "The download failed. Try again.",
       "tooMany": "You have downloaded it several times. Try again in an hour.",
-      "off": "Your workspace has turned this off."
+      "off": "Your workspace has turned this off.",
+      "confirm": "Confirm it is you",
+      "password": "Your password",
+      "wrong": "The password is not right.",
+      "tooManyTries": "Too many attempts. Wait a few minutes and try again.",
+      "signIn": "You have no password here. Sign in again, then download.",
+      "signInAgain": "Sign in again",
+      "signOutFailed": "That did not work. Try again.",
+      "cancel": "Cancel"
     }
   },
   "connectors": {
