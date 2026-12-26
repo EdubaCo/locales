@@ -53,7 +53,10 @@
     "find": "جست‌وجوی تنظیمات",
     "noneFound": "تنظیمی پیدا نشد.",
     "financeNumbering": "شماره‌گذاری",
-    "calendar": "تقویم کاری"
+    "calendar": "تقویم کاری",
+    "financeLimits": "اختیارات و تفکیک وظایف",
+    "financeRoutes": "مسیرهای تأیید",
+    "financeStarts": "شروع خودکار"
   },
   "files": {
     "title": "فایل‌های وظیفه",
