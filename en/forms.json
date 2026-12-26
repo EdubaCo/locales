@@ -112,7 +112,8 @@
         "rows": "rows and columns",
         "dueDate": "task due date",
         "calc": "calculation",
-        "help": "help text"
+        "help": "help text",
+        "readonly": "read-only"
       }
     },
     "issues": {
@@ -149,7 +150,8 @@
       "calcListUse": "“{{name}}” is a list. A calculation can only count its rows: count({{name}})",
       "calcLoop": "“{{key}}” depends on itself.",
       "calcNotNumber": "The calculation does not give a number.",
-      "helpInvalid": "The help text of “{{key}}” must be plain text of at most 200 characters."
+      "helpInvalid": "The help text of “{{key}}” must be plain text of at most 200 characters.",
+      "readonlyInvalid": "“{{key}}” needs a starting value to be read-only. A column of a list cannot be read-only."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -355,7 +357,8 @@
       "title": "Help text",
       "en": "Help text in English",
       "fa": "Help text in Persian"
-    }
+    },
+    "readOnly": "Read-only"
   },
   "runtime": {
     "required": "Field is required.",
