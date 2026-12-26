@@ -588,6 +588,7 @@
         "requireFile": "Require a file",
         "requireForm": "Require the form to be filled in",
         "requireSignature": "Ask for a signature",
+        "allowUndrawnSignature": "Allow signing without drawing",
         "requireForOutcomes": "Only for these decisions (empty: all)"
       },
       "workflowName": "Workflow name",
