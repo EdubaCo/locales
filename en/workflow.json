@@ -214,7 +214,8 @@
         "document": "Document",
         "subflows": "Subflows",
         "control": "Control",
-        "other": "Other"
+        "other": "Other",
+        "finance": "Finance"
       },
       "control": {
         "start": "Start",
@@ -589,7 +590,11 @@
         "requireNote": "Require a note",
         "requireFile": "Require a file",
         "requireForm": "Require the form to be filled in",
-        "requireForOutcomes": "Only for these decisions (empty: all)"
+        "requireForOutcomes": "Only for these decisions (empty: all)",
+        "companyId": "Company",
+        "voucherText": "What the voucher is for",
+        "lines": "Lines",
+        "date": "Date"
       },
       "workflowName": "Workflow name",
       "translationsHint": "Saved as you type. Everyone sees it right away, without publishing.",
@@ -633,6 +638,21 @@
         "unknown": "Unknown step {{id}}",
         "remove": "Remove",
         "none": "No earlier steps to choose from"
+      },
+      "resultPaths": {
+        "title": "Results",
+        "add": "Add a path for each result",
+        "hint": "Adds a decision after this step. Paths that lead nowhere yet end there until you connect them.",
+        "gateway": "Result",
+        "values": {
+          "posted": "Posted",
+          "refused": "Refused",
+          "draft": "Left as a draft",
+          "within": "Within the limit",
+          "over": "Over the limit",
+          "open": "Open",
+          "closed": "Closed"
+        }
       }
     },
     "validation": {
@@ -787,7 +807,8 @@
         "configKeyDeprecated": "Step '{{step}}' uses the setting '{{key}}', which is retired. Clear it before you publish.",
         "escalationWithoutDeadline": "Step '{{node}}' moves to someone else when it is late, but it has no time allowed. Set Time allowed (hours), or remove the people it moves to.",
         "documentNotSettled": "This workflow approves finance documents, but it can end after '{{step}}' without posting the document or giving it back. Put one of those two steps on that path.",
-        "conditionRowsColumn": "'{{name}}' has no column '{{column}}' with numbers, so there is nothing to add up."
+        "conditionRowsColumn": "'{{name}}' has no column '{{column}}' with numbers, so there is nothing to add up.",
+        "voucherPublisherCannotPost": "Step '{{node}}' enters a voucher. Only someone who may post vouchers in that company can publish this workflow."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {
@@ -975,7 +996,8 @@
       "subflow": "Subflow",
       "ai": "AI step",
       "phase": "Phase",
-      "more": "More"
+      "more": "More",
+      "finance": "Finance"
     },
     "part": {
       "step": "Step",
