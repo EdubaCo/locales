@@ -10,7 +10,7 @@
     "completed": "Completed",
     "failed": "Failed",
     "cancelled": "Canceled",
-    "suspended": "Suspended"
+    "suspended": "Paused"
   },
   "terminal": {
     "completed": "This run completed successfully.",
@@ -113,7 +113,7 @@
         "completed": "Run completed",
         "failed": "Run failed",
         "cancelled": "Run cancelled",
-        "suspended": "Run suspended",
+        "suspended": "Run paused",
         "resumed": "Run resumed"
       },
       "node": {
@@ -188,7 +188,9 @@
         },
         "run": {
           "started": "{{actor}} started the run",
-          "cancelled": "{{actor}} cancelled the run"
+          "cancelled": "{{actor}} cancelled the run",
+          "suspended": "{{actor}} paused the run",
+          "resumed": "{{actor}} resumed the run"
         },
         "task": {
           "comment": {
@@ -358,5 +360,22 @@
     "actions": "Run actions",
     "export": "Export record",
     "exportFailed": "Couldn't read the whole record. Try again."
+  },
+  "pause": {
+    "by": "Paused by {{name}}",
+    "waitsFor": "Waits for",
+    "linkedTask": "a linked task",
+    "pause": "Pause",
+    "resume": "Resume",
+    "pauseRun": "Pause…",
+    "resumeRun": "Resume…",
+    "pauseTitle": "Pause the work",
+    "resumeTitle": "Resume the work",
+    "reason": "Reason",
+    "note": "Note",
+    "keep": "Cancel",
+    "pauseFailed": "The work could not be paused. Try again.",
+    "resumeFailed": "The work is still paused. Try again.",
+    "refused": "This work is paused."
   }
 }

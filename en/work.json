@@ -246,6 +246,7 @@
       "note": "A note",
       "file": "At least one file on the task",
       "form": "The form filled in",
+      "signature": "A signature",
       "missing": "Still needed",
       "forOutcomes": "only for: {{outcomes}}"
     },
@@ -308,7 +309,9 @@
       "node.waitStarted": "Awaiting action",
       "node.waitEnded": "Step completed",
       "task.comment.created": "Comment added",
-      "node.waiting": "Awaiting action"
+      "node.waiting": "Awaiting action",
+      "run.suspended": "Work was paused",
+      "run.resumed": "Work went on"
     },
     "description": "Description",
     "noDescription": "No description added yet.",
@@ -387,7 +390,25 @@
       "reason": "Reason: {{reason}}"
     },
     "saveDraft": "Save draft",
-    "draftSaved": "Draft saved on this device",
+    "draft": {
+      "saved": "Draft saved {{when}}",
+      "failed": "The draft could not be saved.",
+      "loadFailed": "Your draft could not be loaded.",
+      "old": "This browser has a draft of this step.",
+      "use": "Use it",
+      "discard": "Discard",
+      "changed": "This draft was also saved elsewhere",
+      "same": "Both are the same.",
+      "field": "Field",
+      "here": "Here",
+      "there": "Saved {{when}}",
+      "empty": "Empty",
+      "yes": "Yes",
+      "no": "No",
+      "takeNewer": "Use the saved one",
+      "keepMine": "Keep what is here",
+      "later": "Decide later"
+    },
     "startedOn": "Started {{date}}",
     "dropZone": "Drop a file here or click to choose (up to {{limit}})",
     "filesView": {
@@ -607,7 +628,8 @@
     "linkedSubtitle": "Pick one of the workflows this task's workflow allows, then set the details. The new task stays linked to this one.",
     "theta": {
       "route": "It will travel like this"
-    }
+    },
+    "pauseUntilDone": "Pause this task until the new one is done"
   },
   "actions": {
     "menu": "Actions",
@@ -740,7 +762,8 @@
     "handOverCount_one": "Hand over {{count, number}} to {{name}}",
     "handOverCount_other": "Hand over {{count, number}} to {{name}}",
     "handedOver": "Handed over",
-    "handOverFailed": "Not handed over"
+    "handOverFailed": "Not handed over",
+    "pausedStep": "Paused:"
   },
   "confirm": {
     "armed": "Confirm?"
@@ -750,5 +773,13 @@
     "person": "Remind {{name}}",
     "sent": "Reminded",
     "error": "The reminder was not sent. Try again."
+  },
+  "signature": {
+    "label": "Signature",
+    "hint": "Sign here",
+    "clear": "Clear",
+    "signUndrawn": "Sign without drawing",
+    "undrawn": "Signed without drawing",
+    "of": "Signature of {{name}}"
   }
 }

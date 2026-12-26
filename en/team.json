@@ -45,6 +45,7 @@
     "perStep": "Median time per step",
     "days": "{{n}} days",
     "year": "Year",
+    "arriving": "Arriving this week",
     "away": "Away",
     "awayUntil": "Until {{date}}",
     "load": "{{open, number}} open",
