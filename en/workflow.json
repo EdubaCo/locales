@@ -808,7 +808,8 @@
         "escalationWithoutDeadline": "Step '{{node}}' moves to someone else when it is late, but it has no time allowed. Set Time allowed (hours), or remove the people it moves to.",
         "documentNotSettled": "This workflow approves finance documents, but it can end after '{{step}}' without posting the document or giving it back. Put one of those two steps on that path.",
         "conditionRowsColumn": "'{{name}}' has no column '{{column}}' with numbers, so there is nothing to add up.",
-        "voucherPublisherCannotPost": "Step '{{node}}' enters a voucher. Only someone who may post vouchers in that company can publish this workflow."
+        "voucherPublisherCannotPost": "Step '{{node}}' enters a voucher. Only someone who may post vouchers in that company can publish this workflow.",
+        "voucherReadsUnknown": "Step '{{node}}' enters a voucher from '{{name}}', but no step before it asks for that. Its line would be left out."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {
