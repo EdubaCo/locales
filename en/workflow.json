@@ -784,7 +784,8 @@
         "startFieldNotRequired": "Step '{{step}}' is assigned from '{{path}}', but that start form field is not required, so nobody may be assigned. Make the field required.",
         "conditionRowsCount": "'{{name}}' is a list of rows. A condition can only read how many it has: count({{name}}).",
         "configKeyDeprecated": "Step '{{step}}' uses the setting '{{key}}', which is retired. Clear it before you publish.",
-        "escalationWithoutDeadline": "Step '{{node}}' moves to someone else when it is late, but it has no time allowed. Set Time allowed (hours), or remove the people it moves to."
+        "escalationWithoutDeadline": "Step '{{node}}' moves to someone else when it is late, but it has no time allowed. Set Time allowed (hours), or remove the people it moves to.",
+        "documentNotSettled": "This workflow approves finance documents, but it can end after '{{step}}' without posting the document or giving it back. Put one of those two steps on that path."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {

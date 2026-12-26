@@ -198,5 +198,23 @@
       "name": "Start linked task",
       "description": "Starts a task on another published workflow, linked to this one, and goes on without waiting."
     }
+  },
+  "acc": {
+    "postDocument": {
+      "name": "Post the document",
+      "description": "Puts the document that this workflow decides on into the books, as the person who approved it. The books can refuse it, for example when the month is closed; give it back on that path."
+    },
+    "returnDocument": {
+      "name": "Give the document back",
+      "description": "Makes the document a draft again and tells who sent it, with the reason that the approver gave."
+    },
+    "checkAuthority": {
+      "name": "Check the approval limit",
+      "description": "Says whether the person who just approved may decide this amount. When it is over their limit, let a second person decide."
+    },
+    "checkPeriod": {
+      "name": "Check the period",
+      "description": "Says whether the period of the document is still open. It changes nothing."
+    }
   }
 }

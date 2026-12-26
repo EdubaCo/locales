@@ -62,7 +62,13 @@
     "before_opening": "A later year already has opening balances, so nothing can be added before it.",
     "opening_exists": "There are opening balances in this year already. Reverse that voucher first if you want to import them again.",
     "parent_sensitive": "The account above it is sensitive, so this one stays sensitive.",
-    "other_year": "A correction can't move a voucher to another fiscal year. Reverse it and enter it again."
+    "other_year": "A correction can't move a voucher to another fiscal year. Reverse it and enter it again.",
+    "needs_approval": "Vouchers like this one need approval. Send it instead.",
+    "second_person": "In this company a second person must post it.",
+    "waiting": "This voucher waits for approval. Take it back first.",
+    "not_waiting": "This voucher doesn’t wait for approval any more. Open it again.",
+    "no_route": "No approval route applies to this voucher.",
+    "route_unusable": "The workflow that approves this voucher can’t be started. Ask whoever sets up approval routes."
   },
   "calendar": {
     "persian": "Persian",
@@ -409,7 +415,8 @@
       "draft": "Draft",
       "posted": "Posted",
       "final": "Final",
-      "reversed": "Reversed"
+      "reversed": "Reversed",
+      "waiting": "Waiting"
     },
     "state": "State",
     "number": "Number",
