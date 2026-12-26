@@ -1085,6 +1085,7 @@
         "noLine": "There is no line here to put “{{name}}” on. Move it on the canvas.",
         "add": "The work can finish in more than one way, so add the step on the canvas."
       }
-    }
+    },
+    "version": "v{{number}}"
   }
 }
