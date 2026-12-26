@@ -309,7 +309,9 @@
       "node.waitStarted": "Awaiting action",
       "node.waitEnded": "Step completed",
       "task.comment.created": "Comment added",
-      "node.waiting": "Awaiting action"
+      "node.waiting": "Awaiting action",
+      "run.suspended": "Work was paused",
+      "run.resumed": "Work went on"
     },
     "description": "Description",
     "noDescription": "No description added yet.",
@@ -625,7 +627,8 @@
     "linkedSubtitle": "Pick one of the workflows this task's workflow allows, then set the details. The new task stays linked to this one.",
     "theta": {
       "route": "It will travel like this"
-    }
+    },
+    "pauseUntilDone": "Pause this task until the new one is done"
   },
   "actions": {
     "menu": "Actions",
@@ -758,7 +761,8 @@
     "handOverCount_one": "Hand over {{count, number}} to {{name}}",
     "handOverCount_other": "Hand over {{count, number}} to {{name}}",
     "handedOver": "Handed over",
-    "handOverFailed": "Not handed over"
+    "handOverFailed": "Not handed over",
+    "pausedStep": "Paused:"
   },
   "confirm": {
     "armed": "Confirm?"

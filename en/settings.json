@@ -835,6 +835,7 @@
       "designWorkflow": "Design workflows",
       "publishDefinition": "Publish definitions",
       "cancelRun": "Cancel tasks",
+      "pauseRun": "Pause and resume work",
       "viewRunInspector": "View run inspector",
       "startRun": "Start runs",
       "attachPlugin": "Attach plugins",

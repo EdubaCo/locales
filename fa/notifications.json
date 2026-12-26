@@ -37,7 +37,9 @@
     "project_customerRevisionApplied": "اعمال بازنگری مشتری",
     "ai_creditExhausted": "اعتبار هوش مصنوعی تمام شد",
     "feedback_answered": "Eduba به درخواست شما پاسخ داد",
-    "finance_ledgerCheckFailed": "دفترها به بررسی نیاز دارد"
+    "finance_ledgerCheckFailed": "دفترها به بررسی نیاز دارد",
+    "run_paused": "کار متوقف شد",
+    "run_resumed": "کار ادامه پیدا کرد"
   },
   "reset": {
     "summary": "{{actorName}} بازنگری تازهٔ مشتری را برای {{inputs}} در پروژهٔ «{{projectName}}» اعمال کرد. باید دوباره انجام شوند: {{tasks}}. دلیل: {{reason}}",
