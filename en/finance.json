@@ -869,5 +869,27 @@
     "cancelled": "Its approval was cancelled",
     "ended": "Its approval ended without a decision",
     "noLonger": "This voucher needs no approval any more. You can post it now."
+  },
+  "decide": {
+    "enteredBy": "Entered by",
+    "open": "On the desk",
+    "toApprove": "To approve, {{unit}}",
+    "amount": "Amount, {{unit}}",
+    "within": "Within your limit",
+    "over": "Above your limit",
+    "anyAmount": "You may approve any amount",
+    "noLimit": "No limit is set for you",
+    "periodOpen": "{{month}} is open",
+    "periodOpenHint": "It can be posted on its date",
+    "periodClosed": "{{month}} is not open",
+    "periodClosedHint": "It can't be posted on its date now. Send it back, or have the period opened.",
+    "onlyBack": "You can only send it back",
+    "onlyBackWhy": "Some of its lines are hidden from you",
+    "own": "You entered or sent it, so someone else decides",
+    "hidden_one": "{{count}} line on an account you may not see",
+    "hidden_other": "{{count}} lines on accounts you may not see",
+    "notYours": "This task is about a finance document you may not see.",
+    "runHidden": "There is a finance document you may not see.",
+    "documents": "Finance documents"
   }
 }
