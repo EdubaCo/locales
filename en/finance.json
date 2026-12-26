@@ -81,7 +81,12 @@
     "workflow_not_published": "This workflow is not in use. Publish it first.",
     "workflow_unsettled": "This workflow can end without posting the voucher or giving it back. Add a step for that on every path and publish it again.",
     "not_decided": "Nobody approved it. Its workflow needs a review or decision step for someone who didn't enter the voucher.",
-    "workflow_undecided": "No step of this workflow approves anything. Add a review or decision step and publish it again."
+    "workflow_undecided": "No step of this workflow approves anything. Add a review or decision step and publish it again.",
+    "party_needed": "This account shows what each party owes, so it always asks for a party.",
+    "matched": "This is matched with other entries. Undo the match first.",
+    "not_together": "These two amounts can’t be matched with each other.",
+    "less_open": "Less than this is still open. Load the page again.",
+    "before_items": "The date can’t be before the entries that are matched."
   },
   "calendar": {
     "persian": "Persian",

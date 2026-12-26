@@ -53,7 +53,8 @@
     "balances": "Accounts whose balance is not the sum of their entries: {{names}}.",
     "numbers": "Voucher numbers that are missing: {{names}}.",
     "chain": "Final vouchers that were changed, starting at voucher {{names}}.",
-    "listSeparator": ", "
+    "listSeparator": ", ",
+    "openItems": "Accounts whose unpaid amounts don’t add up to their balance: {{names}}."
   },
   "prefs": {
     "title": "Notification preferences",
