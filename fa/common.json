@@ -38,7 +38,8 @@
     "financeDetails": "حساب‌های تفصیلی",
     "financeReview": "مرور حساب‌ها",
     "financeTrialBalance": "تراز آزمایشی",
-    "apps": "برنامک‌ها"
+    "apps": "برنامک‌ها",
+    "appsManage": "مدیریت"
   },
   "breadcrumbs": {
     "label": "مسیر صفحه",
