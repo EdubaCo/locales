@@ -249,7 +249,10 @@
       "separator": "Separator",
       "attachment": "File upload",
       "taglist": "Multi-select (searchable)",
-      "dynamiclist": "Repeating rows"
+      "dynamiclist": "Repeating rows",
+      "yesno": "Yes or no",
+      "person": "Person",
+      "note": "Note"
     },
     "attachment": {
       "title": "Files",
@@ -300,6 +303,37 @@
     "unitIn": {
       "en": "Unit in English",
       "fa": "Unit in Persian"
+    },
+    "dateType": {
+      "label": "Type",
+      "date": "Date",
+      "time": "Time",
+      "datetime": "Date and time",
+      "noPast": "No past dates",
+      "step": "Time step",
+      "anyTime": "Any time",
+      "minutes_one": "{{count}} minute",
+      "minutes_other": "{{count}} minutes"
+    },
+    "layout": {
+      "title": "Layout",
+      "width": "Width",
+      "auto": "Automatic",
+      "full": "Full row",
+      "threeQuarters": "Three quarters",
+      "twoThirds": "Two thirds",
+      "half": "Half",
+      "third": "One third",
+      "quarter": "One quarter",
+      "columns": "{{columns}} of 16 columns",
+      "height": "Height in pixels",
+      "outline": "Frame"
+    },
+    "duplicate": "Duplicate",
+    "dateStart": {
+      "none": "Empty",
+      "today": "Today",
+      "day": "A fixed day"
     }
   },
   "runtime": {
@@ -343,7 +377,11 @@
     "addRow": "Add a row",
     "removeRow": "Remove row {{index}}",
     "rowsRequired": "{{label}}: add at least one row.",
-    "rowsLimit": "{{label}}: no more than {{limit}} rows."
+    "rowsLimit": "{{label}}: no more than {{limit}} rows.",
+    "timeOf": "Time: {{label}}",
+    "pastDate": "Choose today or a later day.",
+    "timeStep_one": "Choose a time in steps of {{count}} minute.",
+    "timeStep_other": "Choose a time in steps of {{count}} minutes."
   },
   "attachment": {
     "editorHint": "The person filling the form adds files here.",
