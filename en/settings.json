@@ -924,6 +924,7 @@
       "rulesSkipped_other": "{{count}} rules skipped (tenant rules with the same names already exist)",
       "rulesInvalid_one": "{{count}} rule can't be applied",
       "rulesInvalid_other": "{{count}} rules can't be applied",
+      "subflowsHeading": "Subflows copied to your library",
       "rolesHeading": "Roles this pack ships",
       "noRoles": "This pack ships no roles.",
       "roleRequired": "Required",
@@ -941,6 +942,10 @@
       "roleTargetGroups": "Groups",
       "roleMapButton": "Map",
       "roleMappedTo": "Mapped to {{name}}",
+      "copiesDraft_one": "{{names}} is a draft in your library. Publish it to use it.",
+      "copiesDraft_other": "{{names}} are drafts in your library. Publish them to use them.",
+      "copiesKept_one": "{{names}} was changed in this workspace, so it was not updated.",
+      "copiesKept_other": "{{names}} were changed in this workspace, so they were not updated.",
       "mapError": "Couldn't save this mapping. Please try again.",
       "autoCreateButton": "Create matching roles automatically",
       "autoCreateHint": "Creates a role for each unmapped pack role and maps it, so the pack's rules and assignments take effect. Adding people to these roles is done by someone who can manage users.",
@@ -1057,7 +1062,8 @@
         "languages": "Both languages filled in",
         "people": "No names of real people",
         "secrets": "No secrets or addresses",
-        "roles": "Every step has a role"
+        "roles": "Every step has a role",
+        "portable": "Nothing that belongs to this workspace only"
       },
       "reason": {
         "untranslated_en": "No English text",
@@ -1068,7 +1074,9 @@
         "address": "Has an address",
         "noAssignee": "No role",
         "group": "Assigned to a group",
-        "notInPack": "Its role is not in this pack"
+        "notInPack": "Its role is not in this pack",
+        "item": "Uses something of this workspace",
+        "notDrawn": "Holds something the designer can't draw"
       },
       "steps_one": "{{count}} step",
       "steps_other": "{{count}} steps",
