@@ -1062,7 +1062,8 @@
       "blocked": "This cannot be tried past “{{name}}”.",
       "day": "Day {{n}}",
       "skip": "Skip a day",
-      "formError": "The form did not load. You can go on without it."
+      "formError": "The form did not load. You can go on without it.",
+      "due": "Due {{when}}"
     },
     "steps": {
       "add": "Add a step",

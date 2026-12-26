@@ -45,6 +45,7 @@
     "perStep": "میانهٔ زمان هر مرحله",
     "days": "{{n}} روز",
     "year": "سال",
+    "arriving": "کارهای در راه این هفته",
     "away": "غیبت",
     "awayUntil": "تا {{date}}",
     "load": "{{open, number}} باز",
