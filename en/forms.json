@@ -111,7 +111,8 @@
         "other": "other",
         "rows": "rows and columns",
         "dueDate": "task due date",
-        "calc": "calculation"
+        "calc": "calculation",
+        "help": "help text"
       }
     },
     "issues": {
@@ -147,7 +148,8 @@
       "calcUnknownName": "The calculation reads “{{name}}”, which is not a number here.",
       "calcListUse": "“{{name}}” is a list. A calculation can only count its rows: count({{name}})",
       "calcLoop": "“{{key}}” depends on itself.",
-      "calcNotNumber": "The calculation does not give a number."
+      "calcNotNumber": "The calculation does not give a number.",
+      "helpInvalid": "The help text of “{{key}}” must be plain text of at most 200 characters."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -348,6 +350,11 @@
     "calc": {
       "title": "Calculation",
       "rowsOf": "Number of rows: {{label}}"
+    },
+    "help": {
+      "title": "Help text",
+      "en": "Help text in English",
+      "fa": "Help text in Persian"
     }
   },
   "runtime": {
@@ -395,7 +402,8 @@
     "timeOf": "Time: {{label}}",
     "pastDate": "Choose today or a later day.",
     "timeStep_one": "Choose a time in steps of {{count}} minute.",
-    "timeStep_other": "Choose a time in steps of {{count}} minutes."
+    "timeStep_other": "Choose a time in steps of {{count}} minutes.",
+    "helpFor": "Help for {{label}}"
   },
   "attachment": {
     "editorHint": "The person filling the form adds files here.",
