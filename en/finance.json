@@ -68,7 +68,12 @@
     "waiting": "This voucher waits for approval. Take it back first.",
     "not_waiting": "This voucher doesn’t wait for approval any more. Open it again.",
     "no_route": "No approval route applies to this voucher.",
-    "route_unusable": "The workflow that approves this voucher can’t be started. Ask whoever sets up approval routes."
+    "route_unusable": "The workflow that approves this voucher can’t be started. Ask whoever sets up approval routes.",
+    "own_access": "You can't change your own access. Ask someone else who manages finance.",
+    "access_limited": "Your own access is limited, so you can't change what others see.",
+    "amount_invalid": "This currency has fewer decimals.",
+    "unknown_role": "This role is no longer there. Reload the page.",
+    "unknown_branch": "One of these branches is no longer there. Reload the page."
   },
   "calendar": {
     "persian": "Persian",
@@ -236,7 +241,7 @@
     "onHint": "The accounts below it stay switched off.",
     "offHint": "Also switches off the accounts below it.",
     "sensitive": "Sensitive",
-    "sensitiveHint": "Seen only by people with access to sensitive accounts, once their access is limited. Accounts below it follow.",
+    "sensitiveHint": "Everyone who may see finance sees it, unless their access is limited in Settings, Limits and duties. Accounts below it follow.",
     "fold": "Hide what is below {{name}}",
     "unfold": "Show what is below {{name}}",
     "under": "Under",
@@ -726,5 +731,57 @@
     "prepared": "Prepared by",
     "checked": "Checked by",
     "approved": "Approved by"
+  },
+  "limits": {
+    "title": "Limits and duties",
+    "upTo": "May approve up to",
+    "role": "Role",
+    "kinds": {
+      "voucher": "Vouchers"
+    },
+    "people_one": "{{count}} person",
+    "people_other": "{{count}} people",
+    "none": "May approve nothing",
+    "any": "Any",
+    "edit": "Change the limit of {{name}}",
+    "of": "Limit of {{name}}",
+    "hint": "An approval workflow asks a second person when an amount is over the limit of whoever approved it.",
+    "duties": "Not for one person",
+    "dutiesHint": "This is a warning only. Someone who has both can still do both.",
+    "pairs": {
+      "enterFinalize": {
+        "a": "Enter vouchers",
+        "b": "Make vouchers final"
+      }
+    },
+    "hasBoth": "Have both:",
+    "nobodyBoth": "Nobody has both",
+    "more_one": "{{count}} more",
+    "more_other": "{{count}} more",
+    "warning": "These roles let one person do both: “{{a}}” and “{{b}}”. Two people are safer.",
+    "others": "Other limit than the role",
+    "nobody": "Everyone has the limit of their role.",
+    "addPerson": "A limit for one person",
+    "person": "Person",
+    "findPerson": "Find a person",
+    "noMatch": "Nobody found.",
+    "otherPerson": "Choose someone else",
+    "asRoles": "As their roles say",
+    "nothing": "Nothing",
+    "amount": "Up to",
+    "anyAmount": "Any amount",
+    "access": "Who sees only a part",
+    "addAccess": "Limit what a person sees",
+    "editAccess": "Change what {{name}} sees",
+    "accessOf": "What {{name}} sees",
+    "removeAccess": "Take the limits away",
+    "accessHint": "It counts at once, for everything their roles allow in finance.",
+    "wholeCompany": "Whole company",
+    "sensitive": "Sees sensitive accounts",
+    "noSensitive": "without sensitive accounts",
+    "archivedBranch": "An archived branch",
+    "everybody": "Everyone who may see finance sees all of it: every company, branch and sensitive account.",
+    "everybodyElse": "Everyone else who may see finance sees all of it.",
+    "accessLimited": "Your own access is limited, so you can't change what others see."
   }
 }
