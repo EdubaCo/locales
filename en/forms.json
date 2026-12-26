@@ -327,7 +327,8 @@
       "quarter": "One quarter",
       "columns": "{{columns}} of 16 columns",
       "height": "Height in pixels",
-      "outline": "Frame"
+      "outline": "Frame",
+      "table": "Table"
     },
     "duplicate": "Duplicate",
     "dateStart": {
