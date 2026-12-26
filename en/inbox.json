@@ -46,7 +46,8 @@
     "step": "Current step",
     "assignees": "Assignees",
     "whatToDo": "What to do",
-    "progress": "Progress"
+    "progress": "Progress",
+    "amount": "Amount"
   },
   "sla": {
     "red": "Overdue",
@@ -152,7 +153,8 @@
   },
   "tabs": {
     "label": "Quick filters",
-    "all": "All"
+    "all": "All",
+    "money": "Money"
   },
   "theta": {
     "assignedToMe": "Assigned to me",
