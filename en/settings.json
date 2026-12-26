@@ -1880,7 +1880,13 @@
       "largest": "Largest"
     },
     "textSizeError": "Your choice wasn't saved. Try again.",
-    "textSizeSample": "A"
+    "textSizeSample": "A",
+    "skinTitle": "Look",
+    "skin": {
+      "theta": "Theta",
+      "classic": "Classic"
+    },
+    "skinError": "Your choice wasn't saved. Try again."
   },
   "appearance": {
     "title": "Default typography",
