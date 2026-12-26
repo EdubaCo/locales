@@ -1115,6 +1115,11 @@
       "mfaRequired": "Require multi-factor authentication",
       "mfaRequiredHint": "Every member must set up an authenticator app. Anyone who has not, including you, has to do it before they can go on."
     },
+    "personalData": {
+      "title": "Personal data",
+      "allow": "People can download their own",
+      "allowHint": "Their profile, settings, sign-ins, assistant chats and reports to Eduba. Never task answers, comments or files. Each download is in the audit log."
+    },
     "sso": {
       "title": "Single sign-on (SSO)",
       "sub": "Delegate sign-in to your identity provider (OIDC or SAML).",
@@ -2003,7 +2008,17 @@
     "allow": "Yes, allow",
     "decline": "No thanks",
     "adminsTitle": "What workspace admins can see",
-    "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues. Your online status is the exception: when you hide it, admins do not see it either."
+    "adminsBody": "Workspace admins can see your email, phone and the other fields of your profile, even when you hide them from colleagues. Your online status is the exception: when you hide it, admins do not see it either.",
+    "myData": {
+      "title": "My data",
+      "label": "A copy of my data",
+      "tip": "Your profile, settings, sign-ins, assistant chats and the reports you sent to Eduba. For task answers, comments and files, ask your workspace admin.",
+      "download": "Download",
+      "working": "Preparing…",
+      "error": "The download failed. Try again.",
+      "tooMany": "You have downloaded it several times. Try again in an hour.",
+      "off": "Your workspace has turned this off."
+    }
   },
   "connectors": {
     "title": "Connectors",
