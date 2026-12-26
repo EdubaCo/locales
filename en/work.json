@@ -388,7 +388,25 @@
       "reason": "Reason: {{reason}}"
     },
     "saveDraft": "Save draft",
-    "draftSaved": "Draft saved on this device",
+    "draft": {
+      "saved": "Draft saved {{when}}",
+      "failed": "The draft could not be saved.",
+      "loadFailed": "Your draft could not be loaded.",
+      "old": "This browser has a draft of this step.",
+      "use": "Use it",
+      "discard": "Discard",
+      "changed": "This draft was also saved elsewhere",
+      "same": "Both are the same.",
+      "field": "Field",
+      "here": "Here",
+      "there": "Saved {{when}}",
+      "empty": "Empty",
+      "yes": "Yes",
+      "no": "No",
+      "takeNewer": "Use the saved one",
+      "keepMine": "Keep what is here",
+      "later": "Decide later"
+    },
     "startedOn": "Started {{date}}",
     "dropZone": "Drop a file here or click to choose (up to {{limit}})",
     "filesView": {
