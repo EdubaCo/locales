@@ -867,7 +867,13 @@
       "largest": "خیلی بزرگ"
     },
     "textSizeError": "انتخاب شما ذخیره نشد. دوباره تلاش کنید.",
-    "textSizeSample": "الف"
+    "textSizeSample": "الف",
+    "skinTitle": "ظاهر برنامه",
+    "skin": {
+      "theta": "تتا",
+      "classic": "کلاسیک"
+    },
+    "skinError": "انتخاب شما ذخیره نشد. دوباره تلاش کنید."
   },
   "appearance": {
     "title": "فونت پیش‌فرض",
