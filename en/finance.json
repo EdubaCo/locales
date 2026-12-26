@@ -409,7 +409,8 @@
       "draft": "Draft",
       "posted": "Posted",
       "final": "Final",
-      "reversed": "Reversed"
+      "reversed": "Reversed",
+      "waiting": "Waiting"
     },
     "state": "State",
     "number": "Number",
