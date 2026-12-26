@@ -111,7 +111,12 @@
         "other": "other",
         "rows": "rows and columns",
         "dueDate": "task due date",
-        "calc": "calculation"
+        "calc": "calculation",
+        "help": "help text",
+        "readonly": "read-only",
+        "requiredWhen": "required only when",
+        "compare": "comparison",
+        "errorText": "error message"
       }
     },
     "issues": {
@@ -127,10 +132,10 @@
       "keyDuplicate": "The key “{{key}}” is used by more than one field.",
       "componentIdDuplicate": "Two fields share the same internal id.",
       "attachmentInvalid": "The file settings of “{{key}}” cannot be met (check the counts and the accepted types).",
-      "conditionSyntax": "The hide condition is not a valid expression.",
-      "conditionTooCostly": "The hide condition takes too long to run. Use smaller ranges or fewer loops.",
-      "conditionUnknownName": "The hide condition reads “{{name}}”, which is not a field of this form.",
-      "conditionSelf": "The hide condition reads “{{name}}”, which it would itself hide.",
+      "conditionSyntax": "The condition is not a valid expression.",
+      "conditionTooCostly": "The condition takes too long to run. Use smaller ranges or fewer loops.",
+      "conditionUnknownName": "The condition reads “{{name}}”, which is not a field of this form.",
+      "conditionSelf": "The condition reads “{{name}}”, which is the field itself or inside it.",
       "conditionValue": "“{{value}}” is not one of the options of “{{name}}”.",
       "conditionListCompare": "“{{name}}” holds a list. Write: list contains({{name}}, \"value\")",
       "appearanceInvalid": "The unit of “{{key}}” must be plain text of at most 12 characters.",
@@ -147,7 +152,14 @@
       "calcUnknownName": "The calculation reads “{{name}}”, which is not a number here.",
       "calcListUse": "“{{name}}” is a list. A calculation can only count its rows: count({{name}})",
       "calcLoop": "“{{key}}” depends on itself.",
-      "calcNotNumber": "The calculation does not give a number."
+      "calcNotNumber": "The calculation does not give a number.",
+      "helpInvalid": "The help text of “{{key}}” must be plain text of at most 200 characters.",
+      "readonlyInvalid": "“{{key}}” needs a starting value to be read-only. A column of a list cannot be read-only.",
+      "requiredWhenInvalid": "“{{key}}” cannot be required on a condition: it is calculated, or a column of a list.",
+      "compareInvalid": "“{{key}}” must be compared with a field of the same type.",
+      "errorTextInvalid": "The error message of “{{key}}” must be plain text of at most 200 characters.",
+      "formatInvalid": "“{{key}}” must have one format from the list.",
+      "moneyInvalid": "“{{key}}” can’t hold money. Only a number can, with a currency."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -261,7 +273,11 @@
       "yesno": "Yes or no",
       "person": "Person",
       "note": "Note",
-      "calc": "Calculation"
+      "calc": "Calculation",
+      "money": "Money",
+      "account": "Account",
+      "costCentre": "Cost centre",
+      "detail": "Detail account"
     },
     "attachment": {
       "title": "Files",
@@ -290,7 +306,16 @@
       "task": "Tasks",
       "customer": "Customers",
       "limitRole": "Only people with this role",
-      "limitGroup": "Only people in this group"
+      "limitGroup": "Only people in this group",
+      "account": "Accounts",
+      "detail": "Detail accounts",
+      "company": "Company",
+      "chooseCompany": "Choose a company",
+      "otherCompany": "A company you don’t have access to",
+      "below": "Only accounts below",
+      "allAccounts": "All accounts",
+      "detailKind": "Kind of detail",
+      "chooseKind": "Choose a kind"
     },
     "prefill": {
       "label": "Starting value",
@@ -348,6 +373,53 @@
     "calc": {
       "title": "Calculation",
       "rowsOf": "Number of rows: {{label}}"
+    },
+    "help": {
+      "title": "Help text",
+      "en": "Help text in English",
+      "fa": "Help text in Persian"
+    },
+    "readOnly": "Read-only",
+    "showIf": "Show if",
+    "showMatch": "Show this field when",
+    "requiredWhen": "Required only when",
+    "requiredMatch": "This field is required when",
+    "compare": {
+      "title": "Compared with another field",
+      "op": "Comparison",
+      "with": "Other field",
+      "none": "No comparison",
+      "number": {
+        "lt": "Less than",
+        "le": "At most",
+        "gt": "More than",
+        "ge": "At least",
+        "eq": "Equal to",
+        "ne": "Different from"
+      },
+      "date": {
+        "lt": "Before",
+        "le": "No later than",
+        "gt": "After",
+        "ge": "No earlier than",
+        "eq": "The same as",
+        "ne": "Different from"
+      }
+    },
+    "errorText": {
+      "title": "Error message",
+      "en": "Error message in English",
+      "fa": "Error message in Persian"
+    },
+    "formats": {
+      "nationalId": "National ID (Iran)",
+      "companyId": "Company national ID (Iran)",
+      "postalCode": "Postal code (Iran)",
+      "sheba": "Sheba number"
+    },
+    "money": {
+      "is": "An amount of money",
+      "currency": "Currency"
     }
   },
   "runtime": {
@@ -384,7 +456,8 @@
       "input": "Input",
       "selection": "Selection",
       "presentation": "Presentation",
-      "containers": "Containers"
+      "containers": "Containers",
+      "finance": "Finance"
     },
     "removeTag": "Remove",
     "repeats": "Repeats",
@@ -395,7 +468,39 @@
     "timeOf": "Time: {{label}}",
     "pastDate": "Choose today or a later day.",
     "timeStep_one": "Choose a time in steps of {{count}} minute.",
-    "timeStep_other": "Choose a time in steps of {{count}} minutes."
+    "timeStep_other": "Choose a time in steps of {{count}} minutes.",
+    "helpFor": "Help for {{label}}",
+    "compare": {
+      "number": {
+        "lt": "Must be less than “{{other}}”.",
+        "le": "Must not be more than “{{other}}”.",
+        "gt": "Must be more than “{{other}}”.",
+        "ge": "Must not be less than “{{other}}”.",
+        "eq": "Must be equal to “{{other}}”.",
+        "ne": "Must be different from “{{other}}”."
+      },
+      "date": {
+        "lt": "Must be before “{{other}}”.",
+        "le": "Must not be after “{{other}}”.",
+        "gt": "Must be after “{{other}}”.",
+        "ge": "Must not be before “{{other}}”.",
+        "eq": "Must be the same as “{{other}}”.",
+        "ne": "Must be different from “{{other}}”."
+      }
+    },
+    "format": {
+      "nationalId": "Enter a valid national ID: 10 digits.",
+      "companyId": "Enter a valid company national ID: 11 digits.",
+      "postalCode": "Enter a valid postal code: 10 digits.",
+      "sheba": "Enter a valid Sheba number: IR and 24 digits."
+    },
+    "money": {
+      "names": {
+        "IRR": "rial"
+      },
+      "unreadable": "This is not an amount in this currency.",
+      "tooLarge": "This amount is too large for a form."
+    }
   },
   "attachment": {
     "editorHint": "The person filling the form adds files here.",

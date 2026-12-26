@@ -79,7 +79,9 @@
     "unknown_place": "This project or cost centre is no longer there. Choose another one.",
     "unknown_workflow": "This workflow is no longer there. Reload the page.",
     "workflow_not_published": "This workflow is not in use. Publish it first.",
-    "workflow_unsettled": "This workflow can end without posting the voucher or giving it back. Add a step for that on every path and publish it again."
+    "workflow_unsettled": "This workflow can end without posting the voucher or giving it back. Add a step for that on every path and publish it again.",
+    "not_decided": "Nobody approved it. Its workflow needs a review or decision step for someone who didn't enter the voucher.",
+    "workflow_undecided": "No step of this workflow approves anything. Add a review or decision step and publish it again."
   },
   "calendar": {
     "persian": "Persian",
@@ -502,7 +504,8 @@
     "reversalText": "Reversal of {{number}}",
     "reverseSent": "Vouchers like this one need approval. This makes a draft with the two sides changed over, which you then send.",
     "reverseSecond": "In this company a second person must post it. This makes a draft with the two sides changed over for them.",
-    "makeDraft": "Make the draft"
+    "makeDraft": "Make the draft",
+    "madeBy": "Entered by the workflow"
   },
   "files": {
     "title": "Files",
@@ -818,11 +821,13 @@
     "posted": "Posted",
     "problems": {
       "not_published": "Its workflow is not in use any more, so nothing can be sent. Choose another one.",
-      "unsettled": "Its workflow can end without posting the voucher or giving it back."
+      "unsettled": "Its workflow can end without posting the voucher or giving it back.",
+      "undecided": "No step of its workflow approves the voucher, so nothing would be posted."
     },
     "short": {
       "not_published": "not in use",
-      "unsettled": "can end without posting"
+      "unsettled": "can end without posting",
+      "undecided": "nobody approves"
     },
     "without": "Without a route",
     "noGaps": "Every voucher has a route.",
@@ -864,7 +869,7 @@
     "send": "Send for approval",
     "stuck": "A step of the approval failed. Whoever has it now can try it again. You can also take the voucher back.",
     "startFailed": "The approval could not start yet. It is tried again every minute. You can also take the voucher back.",
-    "returnedBy": "{{name}} sent it back",
+    "returnedBy": "<b>{{name}}</b> sent it back",
     "refused": "It was approved, but could not be posted",
     "cancelled": "Its approval was cancelled",
     "ended": "Its approval ended without a decision",
@@ -890,6 +895,118 @@
     "hidden_other": "{{count}} lines on accounts you may not see",
     "notYours": "This task is about a finance document you may not see.",
     "runHidden": "There is a finance document you may not see.",
-    "documents": "Finance documents"
+    "documents": "Finance documents",
+    "cannot": "You can't decide on it",
+    "cannotWhy": "Some of its lines are hidden from you, and this step has no way to send it back. Pass it on to someone else.",
+    "loadError": "The voucher couldn't be loaded, so it can't be decided on.",
+    "linked": {
+      "event": "This started the task",
+      "made": "Entered by this workflow"
+    }
+  },
+  "starts": {
+    "title": "Automatic starts",
+    "new": "New start",
+    "empty": "No workflow starts by itself yet. Add one to have, for example, every large voucher looked at after it is posted.",
+    "when": "When",
+    "onlyIf": "Only if",
+    "starts": "Starts",
+    "count": "Started",
+    "last": "Last",
+    "on": "On",
+    "always": "Always",
+    "custom": "A condition of its own",
+    "customHint": "Its condition was not written on this page and can't be shown. Saving replaces it.",
+    "gone": "No longer there",
+    "switch": "{{event}}: start {{workflow}}",
+    "events": {
+      "voucher": {
+        "posted": "Voucher posted",
+        "reversed": "Voucher reversed",
+        "returned": "Voucher sent back"
+      },
+      "period": {
+        "locked": "Period locked"
+      },
+      "vouchers": {
+        "final": "Vouchers made final"
+      },
+      "ledger": {
+        "difference": "Nightly check found a difference"
+      }
+    },
+    "fields": {
+      "amount": "Amount",
+      "kind": "Type of voucher",
+      "count": "Number of vouchers"
+    },
+    "ops": {
+      "over": "is over",
+      "upTo": "is up to",
+      "is": "is",
+      "isNot": "is not"
+    },
+    "says": {
+      "over": "Over {{value}}",
+      "upTo": "Up to {{value}}",
+      "is": "Only: {{kind}}",
+      "isNot": "Not: {{kind}}"
+    },
+    "field": "What to compare",
+    "compare": "How to compare",
+    "value": "Value",
+    "amountIn": "Amount ({{unit}})",
+    "unit": "Unit: {{unit}}",
+    "addCondition": "Add a condition",
+    "removeCondition": "Remove this condition",
+    "noWorkflow": "There is no workflow for this yet. It has to be published, and must not post or give back a document.",
+    "try": "Try it",
+    "tried_one": "It would have started {{matched}} time for the last {{count}} event.",
+    "tried_other": "It would have started {{matched}} times for the last {{count}} events.",
+    "triedNone": "This has not happened yet, so there is nothing to try it on.",
+    "recent": "Started last",
+    "noneYet": "Nothing yet. A task starts about a minute after the event.",
+    "loop": "Stopped: these workflows kept starting each other.",
+    "trying": "Could not start yet. It is tried again every minute.",
+    "failed": "Could not be started, and is not tried again.",
+    "problems": {
+      "not_published": "Not in use any more, so nothing starts.",
+      "settles": "Posts or gives back a document, but has none here.",
+      "start_form": "Its start form asks for a person, and nobody is there to fill it in."
+    },
+    "short": {
+      "not_published": "not in use",
+      "settles": "posts or gives back a document",
+      "start_form": "start form asks for a person"
+    },
+    "errors": {
+      "workflow_not_published": "This workflow is not in use any more. Choose another one.",
+      "workflow_settles": "This workflow posts or gives back a document, and an automatic start has none for it.",
+      "workflow_start_form": "The start form of this workflow asks for a person. Take that field out, or choose another workflow.",
+      "too_many_starts": "A company can have 100 automatic starts at most."
+    }
+  },
+  "step": {
+    "company": "Company",
+    "chooseCompany": "Choose a company",
+    "otherCompany": "A company you can't see",
+    "text": "What the voucher is for",
+    "date": "Voucher date",
+    "today": "The day this step runs",
+    "lines": "Lines",
+    "line": "Line {{n}}",
+    "addLine": "Add a line",
+    "removeLine": "Remove line {{n}}",
+    "fixed": "Always the same",
+    "from": "Where “{{name}}” comes from",
+    "amount": "Amount",
+    "chooseAmount": "Choose an amount",
+    "sum": "Total of {{name}}",
+    "formula": "Formula",
+    "formulaHint": "Fields by reference name, for example task_1__cost * 0.1",
+    "formulaWrong": "This formula can't be read.",
+    "noAmounts": "No earlier step asks for a number. Add a money field to a form first.",
+    "oneSide": "Add at least one debit and one credit line.",
+    "posting": "Posted when the person who did the last step may post vouchers. Otherwise it waits as a draft."
   }
 }

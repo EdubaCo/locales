@@ -215,6 +215,10 @@
     "checkPeriod": {
       "name": "Check the period",
       "description": "Says whether the period of the document is still open. It changes nothing."
+    },
+    "postJournalEntry": {
+      "name": "Enter a voucher",
+      "description": "Enters a voucher with the accounts you choose here and the amounts from earlier steps. If the person who did the last step may post it, it goes into the books. If not, it waits as a draft for finance. One voucher per run."
     }
   }
 }

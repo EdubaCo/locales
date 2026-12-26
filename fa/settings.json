@@ -54,7 +54,8 @@
     "noneFound": "تنظیمی پیدا نشد.",
     "financeNumbering": "شماره‌گذاری",
     "financeLimits": "اختیارات و تفکیک وظایف",
-    "financeRoutes": "مسیرهای تأیید"
+    "financeRoutes": "مسیرهای تأیید",
+    "financeStarts": "شروع خودکار"
   },
   "files": {
     "title": "فایل‌های وظیفه",
