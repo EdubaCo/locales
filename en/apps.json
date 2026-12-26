@@ -103,7 +103,9 @@
     "none": "No apps yet",
     "noneHere": "No apps here.",
     "make": "Make your own",
-    "noAccess": "Only people who may publish workflows can make apps."
+    "noAccess": "Only people who may publish workflows can make apps.",
+    "startReady": "Start with a ready-made app",
+    "makeOwn": "Make your own"
   },
   "make": {
     "title": "New app",
@@ -198,7 +200,15 @@
       "app_asks_for_file": "The form asks for a file, which a request cannot carry yet. Take the file field out.",
       "tier_limit_exceeded": "Your plan has no room for another published workflow.",
       "failed": "The app was not saved. Try again."
-    }
+    },
+    "readyMade": {
+      "title": "Ready-made",
+      "leave": "Leave",
+      "travel": "Business trip",
+      "failed": "The app could not be added. Try again."
+    },
+    "members": "Members",
+    "nobodyIn": "Nobody is in {{names}} yet, so requests will wait there."
   },
   "table": {
     "title": "Requests",
