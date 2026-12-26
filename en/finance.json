@@ -504,7 +504,8 @@
     "reversalText": "Reversal of {{number}}",
     "reverseSent": "Vouchers like this one need approval. This makes a draft with the two sides changed over, which you then send.",
     "reverseSecond": "In this company a second person must post it. This makes a draft with the two sides changed over for them.",
-    "makeDraft": "Make the draft"
+    "makeDraft": "Make the draft",
+    "madeBy": "Entered by the workflow"
   },
   "files": {
     "title": "Files",
@@ -984,5 +985,28 @@
       "workflow_start_form": "The start form of this workflow asks for a person. Take that field out, or choose another workflow.",
       "too_many_starts": "A company can have 100 automatic starts at most."
     }
+  },
+  "step": {
+    "company": "Company",
+    "chooseCompany": "Choose a company",
+    "otherCompany": "A company you can't see",
+    "text": "What the voucher is for",
+    "date": "Voucher date",
+    "today": "The day this step runs",
+    "lines": "Lines",
+    "line": "Line {{n}}",
+    "addLine": "Add a line",
+    "removeLine": "Remove line {{n}}",
+    "fixed": "Always the same",
+    "from": "Where “{{name}}” comes from",
+    "amount": "Amount",
+    "chooseAmount": "Choose an amount",
+    "sum": "Total of {{name}}",
+    "formula": "Formula",
+    "formulaHint": "Fields by reference name, for example task_1__cost * 0.1",
+    "formulaWrong": "This formula can't be read.",
+    "noAmounts": "No earlier step asks for a number. Add a money field to a form first.",
+    "oneSide": "Add at least one debit and one credit line.",
+    "posting": "Posted when the person who did the last step may post vouchers. Otherwise it waits as a draft."
   }
 }
