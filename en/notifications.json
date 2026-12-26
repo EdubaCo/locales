@@ -37,7 +37,8 @@
     "project_customerRevisionApplied": "Customer revision applied",
     "ai_creditExhausted": "AI credit has run out",
     "feedback_answered": "Eduba answered your request",
-    "finance_ledgerCheckFailed": "The books need attention"
+    "finance_ledgerCheckFailed": "The books need attention",
+    "finance_voucherReturned": "A voucher came back to you"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",
@@ -103,5 +104,10 @@
     "unread": "Unread",
     "open": "Open",
     "review": "Review"
+  },
+  "voucher": {
+    "returned": "{{actorName}} sent it back: “{{reason}}”",
+    "returnedNoReason": "{{actorName}} sent it back.",
+    "undecided": "Its approval ended without a decision, so it is a draft again."
   }
 }
