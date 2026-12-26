@@ -824,7 +824,7 @@
     "secondPersonHint": "Then nobody posts a voucher they entered themselves. With a route, the person who entered it never approves it.",
     "from": "Over",
     "to": "Up to",
-    "bandHint": "In {{unit}}. The second amount belongs to it, the first one does not.",
+    "bandHint": "Unit: {{unit}}. The second amount belongs to the route, the first one does not.",
     "workflow": "Workflow",
     "choose": "Choose a workflow",
     "version": "{{name}}, version {{version}}",
@@ -835,8 +835,9 @@
     "remove": "Remove",
     "confirm": "Remove it?",
     "try": "Try it",
-    "tryAmount": "Amount, {{unit}}",
+    "tryAmount": "Amount ({{unit}})",
     "tryNone": "It needs no approval.",
-    "trySecond": "It needs no approval, but a second person must post it."
+    "trySecond": "It needs no approval, but a second person must post it.",
+    "titleOf": "{{kind}}, {{band}}"
   }
 }
