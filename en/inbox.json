@@ -52,7 +52,8 @@
     "red": "Overdue",
     "yellow": "Due soon",
     "green": "On track",
-    "none": "No deadline"
+    "none": "No deadline",
+    "paused": "Paused"
   },
   "due": {
     "none": "—"

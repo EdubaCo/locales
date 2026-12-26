@@ -308,7 +308,8 @@
       "confirm": "Move",
       "error": "Couldn't move the project. Please try again.",
       "success": "The project now uses workflow v{{to}} for its next delivery run."
-    }
+    },
+    "runPaused": "Paused"
   },
   "progress": {
     "label": "Progress",

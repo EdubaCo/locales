@@ -37,7 +37,9 @@
     "project_customerRevisionApplied": "Customer revision applied",
     "ai_creditExhausted": "AI credit has run out",
     "feedback_answered": "Eduba answered your request",
-    "finance_ledgerCheckFailed": "The books need attention"
+    "finance_ledgerCheckFailed": "The books need attention",
+    "run_paused": "Work was paused",
+    "run_resumed": "Work goes on"
   },
   "reset": {
     "summary": "{{actorName}} applied the customer’s new revision of {{inputs}} on {{projectName}}. To redo: {{tasks}}. Reason: {{reason}}",

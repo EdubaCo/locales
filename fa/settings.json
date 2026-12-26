@@ -1283,6 +1283,7 @@
       "designWorkflow": "طراحی گردش‌کار",
       "publishDefinition": "انتشار تعریف‌ها",
       "cancelRun": "لغو وظیفه‌ها",
+      "pauseRun": "توقف موقت و ادامهٔ کار",
       "viewRunInspector": "مشاهدهٔ جزئیات اجرا",
       "startRun": "شروع اجرا",
       "attachPlugin": "افزودن افزونه",
