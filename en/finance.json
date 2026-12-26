@@ -73,7 +73,13 @@
     "access_limited": "Your own access is limited, so you can't change what others see.",
     "amount_invalid": "This currency has fewer decimals.",
     "unknown_role": "This role is no longer there. Reload the page.",
-    "unknown_branch": "One of these branches is no longer there. Reload the page."
+    "unknown_branch": "One of these branches is no longer there. Reload the page.",
+    "band_empty": "The second amount must be more than the first.",
+    "band_overlap": "Another route already has part of these amounts. Change that one first.",
+    "unknown_place": "This project or cost centre is no longer there. Choose another one.",
+    "unknown_workflow": "This workflow is no longer there. Reload the page.",
+    "workflow_not_published": "This workflow is not in use. Publish it first.",
+    "workflow_unsettled": "This workflow can end without posting the voucher or giving it back. Add a step for that on every path and publish it again."
   },
   "calendar": {
     "persian": "Persian",
@@ -783,5 +789,54 @@
     "everybody": "Everyone who may see finance sees all of it: every company, branch and sensitive account.",
     "everybodyElse": "Everyone else who may see finance sees all of it.",
     "accessLimited": "Your own access is limited, so you can't change what others see."
+  },
+  "routes": {
+    "title": "Approval routes",
+    "new": "New route",
+    "add": "Add",
+    "empty": "No voucher needs approval yet. Add a route to say who decides, up to which amount.",
+    "amount": "Amount",
+    "onlyFor": "Only for",
+    "through": "Goes through",
+    "kinds": {
+      "voucher": "Vouchers"
+    },
+    "any": "Any amount",
+    "over": "Over {{over}}",
+    "upTo": "Up to {{upTo}}",
+    "between": "{{over}} to {{upTo}}",
+    "gone": "No longer there",
+    "posted": "Posted",
+    "problems": {
+      "not_published": "Its workflow is not in use any more, so nothing can be sent. Choose another one.",
+      "unsettled": "Its workflow can end without posting the voucher or giving it back."
+    },
+    "short": {
+      "not_published": "not in use",
+      "unsettled": "can end without posting"
+    },
+    "without": "Without a route",
+    "noGaps": "Every voucher has a route.",
+    "gap": {
+      "voucher": "Vouchers: {{band}}"
+    },
+    "secondPerson": "A second person must post these",
+    "secondPersonHint": "Then nobody posts a voucher they entered themselves. With a route, the person who entered it never approves it.",
+    "from": "Over",
+    "to": "Up to",
+    "bandHint": "In {{unit}}. The second amount belongs to it, the first one does not.",
+    "workflow": "Workflow",
+    "choose": "Choose a workflow",
+    "version": "{{name}}, version {{version}}",
+    "noWorkflow": "There is no workflow for this yet. It needs a step that posts the document, and has to be published.",
+    "everywhere": "Every project and cost centre",
+    "project": "One project",
+    "costCentre": "One cost centre",
+    "remove": "Remove",
+    "confirm": "Remove it?",
+    "try": "Try it",
+    "tryAmount": "Amount, {{unit}}",
+    "tryNone": "It needs no approval.",
+    "trySecond": "It needs no approval, but a second person must post it."
   }
 }
