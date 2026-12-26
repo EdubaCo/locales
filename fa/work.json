@@ -308,7 +308,9 @@
       "node.waitStarted": "منتظر اقدام",
       "node.waitEnded": "مرحله کامل شد",
       "task.comment.created": "نظری اضافه شد",
-      "node.waiting": "منتظر اقدام"
+      "node.waiting": "منتظر اقدام",
+      "run.suspended": "کار متوقف شد",
+      "run.resumed": "کار ادامه پیدا کرد"
     },
     "description": "توضیحات",
     "noDescription": "هنوز توضیحی ثبت نشده است.",

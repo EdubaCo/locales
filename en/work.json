@@ -308,7 +308,9 @@
       "node.waitStarted": "Awaiting action",
       "node.waitEnded": "Step completed",
       "task.comment.created": "Comment added",
-      "node.waiting": "Awaiting action"
+      "node.waiting": "Awaiting action",
+      "run.suspended": "Work was paused",
+      "run.resumed": "Work went on"
     },
     "description": "Description",
     "noDescription": "No description added yet.",
