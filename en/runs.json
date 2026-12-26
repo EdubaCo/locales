@@ -305,7 +305,7 @@
       "any": "a combined assignment rule",
       "all": "a combined assignment rule",
       "taskSlot": "the task's responsible or reviewer",
-      "taskParty": "the task's creator or its project manager"
+      "taskParty": "the task's creator, their manager or its project manager"
     },
     "taskSlot": {
       "responsible": "the task's responsible",
@@ -316,6 +316,7 @@
     },
     "taskParty": {
       "creator": "the task's creator",
+      "creatorManager": "the manager of the task's creator",
       "projectManager": "the project's manager"
     }
   },

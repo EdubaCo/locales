@@ -421,8 +421,9 @@
           "reviewer": "Task reviewer"
         },
         "taskParty": {
-          "hint": "Send this step to the person who created the task, or to the manager of its project (the person who created the project).",
+          "hint": "Send this step to the person who created the task, to that person's manager in the org chart, or to the manager of its project (the person who created the project).",
           "creator": "Task creator",
+          "creatorManager": "Task creator's manager",
           "projectManager": "Project manager"
         },
         "fromField": {
