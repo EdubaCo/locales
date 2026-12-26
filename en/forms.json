@@ -114,7 +114,9 @@
         "calc": "calculation",
         "help": "help text",
         "readonly": "read-only",
-        "requiredWhen": "required only when"
+        "requiredWhen": "required only when",
+        "compare": "comparison",
+        "errorText": "error message"
       }
     },
     "issues": {
@@ -153,7 +155,9 @@
       "calcNotNumber": "The calculation does not give a number.",
       "helpInvalid": "The help text of “{{key}}” must be plain text of at most 200 characters.",
       "readonlyInvalid": "“{{key}}” needs a starting value to be read-only. A column of a list cannot be read-only.",
-      "requiredWhenInvalid": "“{{key}}” cannot be required on a condition: it is calculated, or a column of a list."
+      "requiredWhenInvalid": "“{{key}}” cannot be required on a condition: it is calculated, or a column of a list.",
+      "compareInvalid": "“{{key}}” must be compared with a field of the same type.",
+      "errorTextInvalid": "The error message of “{{key}}” must be plain text of at most 200 characters."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -364,7 +368,34 @@
     "showIf": "Show if",
     "showMatch": "Show this field when",
     "requiredWhen": "Required only when",
-    "requiredMatch": "This field is required when"
+    "requiredMatch": "This field is required when",
+    "compare": {
+      "title": "Compared with another field",
+      "op": "Comparison",
+      "with": "Other field",
+      "none": "No comparison",
+      "number": {
+        "lt": "Less than",
+        "le": "At most",
+        "gt": "More than",
+        "ge": "At least",
+        "eq": "Equal to",
+        "ne": "Different from"
+      },
+      "date": {
+        "lt": "Before",
+        "le": "No later than",
+        "gt": "After",
+        "ge": "No earlier than",
+        "eq": "The same as",
+        "ne": "Different from"
+      }
+    },
+    "errorText": {
+      "title": "Error message",
+      "en": "Error message in English",
+      "fa": "Error message in Persian"
+    }
   },
   "runtime": {
     "required": "Field is required.",
@@ -412,7 +443,25 @@
     "pastDate": "Choose today or a later day.",
     "timeStep_one": "Choose a time in steps of {{count}} minute.",
     "timeStep_other": "Choose a time in steps of {{count}} minutes.",
-    "helpFor": "Help for {{label}}"
+    "helpFor": "Help for {{label}}",
+    "compare": {
+      "number": {
+        "lt": "Must be less than “{{other}}”.",
+        "le": "Must not be more than “{{other}}”.",
+        "gt": "Must be more than “{{other}}”.",
+        "ge": "Must not be less than “{{other}}”.",
+        "eq": "Must be equal to “{{other}}”.",
+        "ne": "Must be different from “{{other}}”."
+      },
+      "date": {
+        "lt": "Must be before “{{other}}”.",
+        "le": "Must not be after “{{other}}”.",
+        "gt": "Must be after “{{other}}”.",
+        "ge": "Must not be before “{{other}}”.",
+        "eq": "Must be the same as “{{other}}”.",
+        "ne": "Must be different from “{{other}}”."
+      }
+    }
   },
   "attachment": {
     "editorHint": "The person filling the form adds files here.",
