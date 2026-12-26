@@ -110,7 +110,8 @@
         "condition": "condition",
         "other": "other",
         "rows": "rows and columns",
-        "dueDate": "task due date"
+        "dueDate": "task due date",
+        "calc": "calculation"
       }
     },
     "issues": {
@@ -139,7 +140,14 @@
       "rowsColumnCondition": "The column “{{key}}” cannot have a hide condition.",
       "rowsSettings": "“{{key}}” must repeat, and can start with at most 50 rows.",
       "dueDateInvalid": "Only a date field can be the task’s due date.",
-      "dueDateDuplicate": "Only one field can be the task’s due date."
+      "dueDateDuplicate": "Only one field can be the task’s due date.",
+      "calcInvalid": "“{{key}}” needs a calculation. A calculated field has no starting value and cannot be required.",
+      "calcSyntax": "The calculation is not a valid expression.",
+      "calcTooCostly": "The calculation takes too long to run. Use smaller ranges or fewer loops.",
+      "calcUnknownName": "The calculation reads “{{name}}”, which is not a number here.",
+      "calcListUse": "“{{name}}” is a list. A calculation can only count its rows: count({{name}})",
+      "calcLoop": "“{{key}}” depends on itself.",
+      "calcNotNumber": "The calculation does not give a number."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -252,7 +260,8 @@
       "dynamiclist": "Repeating rows",
       "yesno": "Yes or no",
       "person": "Person",
-      "note": "Note"
+      "note": "Note",
+      "calc": "Calculation"
     },
     "attachment": {
       "title": "Files",
@@ -327,13 +336,18 @@
       "quarter": "One quarter",
       "columns": "{{columns}} of 16 columns",
       "height": "Height in pixels",
-      "outline": "Frame"
+      "outline": "Frame",
+      "table": "Table"
     },
     "duplicate": "Duplicate",
     "dateStart": {
       "none": "Empty",
       "today": "Today",
       "day": "A fixed day"
+    },
+    "calc": {
+      "title": "Calculation",
+      "rowsOf": "Number of rows: {{label}}"
     }
   },
   "runtime": {
