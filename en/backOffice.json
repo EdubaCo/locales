@@ -36,7 +36,8 @@
     "platformSettings": "Settings",
     "refunds": "Refunds",
     "refundsWaitingCount_one": "{{count}} request waiting",
-    "refundsWaitingCount_other": "{{count}} requests waiting"
+    "refundsWaitingCount_other": "{{count}} requests waiting",
+    "aiEndpoints": "AI endpoints"
   },
   "plans": {
     "title": "Plan catalog",
@@ -1669,6 +1670,23 @@
       "ready": "Ready until {{date}}",
       "expired": "Expired",
       "failed": "Failed"
+    }
+  },
+  "aiEndpoints": {
+    "title": "AI endpoints",
+    "empty": "No requests here.",
+    "error": "The requests could not be loaded.",
+    "decideError": "That did not go through. The list has been refreshed.",
+    "approve": "Approve",
+    "reject": "Reject",
+    "revoke": "Withdraw approval",
+    "cancel": "Cancel",
+    "rejectReason": "Why it is rejected (the workspace sees this)",
+    "tab": {
+      "pending": "Waiting",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "revoked": "Withdrawn"
     }
   }
 }

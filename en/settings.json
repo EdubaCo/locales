@@ -41,7 +41,7 @@
     "subscription": "Plan & usage",
     "referralCredits": "Referral & credits",
     "operations": "Operations",
-    "finance": "Finance",
+    "finance": "Company",
     "display": "Display",
     "language": "Language & region",
     "delegations": "Delegations",
@@ -51,7 +51,8 @@
     "profileFields": "Profile fields",
     "accountSecurity": "Sign-in security",
     "find": "Find a setting",
-    "noneFound": "No setting found."
+    "noneFound": "No setting found.",
+    "financeNumbering": "Numbering"
   },
   "files": {
     "title": "Files on tasks",
@@ -1300,6 +1301,22 @@
       "aMonth": "a month",
       "all": "All",
       "left": "Credit left"
+    },
+    "endpoints": {
+      "title": "Your own endpoint",
+      "hint": "This server reaches AI providers through a proxy. A platform admin must approve your own endpoint before you can save it. It must use HTTPS on port 443.",
+      "host": "Endpoint host",
+      "reason": "Why you need it, and who runs it",
+      "request": "Ask for approval",
+      "duplicate": "This host is already waiting or approved.",
+      "error": "The request was not sent. Try again.",
+      "notApproved": "This endpoint is not approved yet. Ask for approval below, then save again.",
+      "status": {
+        "pending": "Waiting",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "revoked": "Withdrawn"
+      }
     }
   },
   "storage": {
@@ -1809,6 +1826,9 @@
     "projectsSub": "How each project looks in the list. The project page always shows the customer's logo when there is one.",
     "projectCustomerLogos": "Show the customer's logo instead of the project's initials",
     "projectCustomerLogosError": "Your choice wasn't saved. Please try again.",
+    "confirmTitle": "Confirm before submitting",
+    "confirmSetting": "Submit and decision buttons need a second click. The first click shows Confirm?",
+    "confirmError": "Your choice wasn't saved. Please try again.",
     "themeTitle": "Theme",
     "themeSub": "Choose light, dark, or follow your operating system.",
     "themeLight": "Light",
@@ -1846,7 +1866,16 @@
       "arabic": "Arabic / Persian",
       "both": "All scripts"
     },
-    "modeSub": "Easy shows your work and a home of gadgets. Pro adds workflow design and every setting. Neither mode changes what you may open."
+    "modeSub": "Easy shows your work and a home of gadgets. Pro adds workflow design and every setting. Neither mode changes what you may open.",
+    "textSizeTitle": "Text size",
+    "textSize": {
+      "small": "Small",
+      "normal": "Normal",
+      "large": "Large",
+      "largest": "Largest"
+    },
+    "textSizeError": "Your choice wasn't saved. Try again.",
+    "textSizeSample": "A"
   },
   "appearance": {
     "title": "Default typography",
@@ -1876,7 +1905,22 @@
       "en": "English",
       "ar": "العربية",
       "fa": "فارسی"
-    }
+    },
+    "calendarTitle": "Calendar",
+    "calendar": {
+      "auto": "Same as the language",
+      "gregorian": "Gregorian",
+      "persian": "Persian"
+    },
+    "weekStartTitle": "First day of the week",
+    "weekStart": {
+      "auto": "Same as the calendar",
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "monday": "Monday"
+    },
+    "previewTitle": "Dates look like",
+    "saveError": "Your choice wasn't saved. Try again."
   },
   "secrets": {
     "title": "Secrets",
@@ -2312,6 +2356,37 @@
     "theta": {
       "secondStep": "Second step",
       "left": "{{count}} left"
+    },
+    "password": {
+      "title": "Password",
+      "lastChanged": "Last changed",
+      "action": "Change password",
+      "current": "Current password",
+      "new": "New password",
+      "repeat": "Repeat the new password",
+      "show": "Show passwords",
+      "hide": "Hide passwords",
+      "signOutOthers": "Sign out everywhere else",
+      "cancel": "Cancel",
+      "submit": "Change password",
+      "done": "Password changed.",
+      "wrong": "The current password is not right.",
+      "mismatch": "The new passwords don't match.",
+      "rateLimited": "Too many attempts. Wait a few minutes and try again.",
+      "generic": "The password wasn't changed. Try again."
+    },
+    "others": {
+      "title": "Signed in on",
+      "thisDevice": "This device",
+      "unknown": "Unknown device",
+      "loadError": "We couldn't load where you are signed in.",
+      "action": "Sign out everywhere else",
+      "body": "You stay signed in here. Every other browser and device has to sign in again.",
+      "cancel": "Cancel",
+      "confirm": "Sign out",
+      "done": "Signed out everywhere else.",
+      "none": "You weren't signed in anywhere else.",
+      "generic": "Other devices are still signed in. Try again."
     }
   },
   "theta": {
