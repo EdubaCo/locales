@@ -69,6 +69,7 @@
       "unlimited": "No limit",
       "publishedWorkflows": "Workflows",
       "runsPerMonth": "Runs a month",
+      "requestsPerMonth": "Requests a month",
       "storageGb": "Files",
       "seats": "Seats",
       "databaseGb": "Database",

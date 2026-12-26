@@ -176,7 +176,8 @@
   "planLimit": {
     "seats": "This workspace has reached its plan's limit for people{{max}}. Deactivate someone or ask an administrator to change the plan.",
     "publishedWorkflows": "This workspace has reached its plan's limit for published workflows{{max}}. Archive one or ask an administrator to change the plan.",
-    "runsPerMonth": "This workspace has used all of its plan's runs for this month{{max}}. Wait for next month or ask an administrator to change the plan."
+    "runsPerMonth": "This workspace has used all of its plan's runs for this month{{max}}. Wait for next month or ask an administrator to change the plan.",
+    "requestsPerMonth": "This workspace has sent all of its plan's requests for this month{{max}}. Ask your administrator."
   },
   "readOnly": {
     "banner": "This workspace is read-only because its plan has ended. You can still sign in, read, search and download. Paying restores it at once.",

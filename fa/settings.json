@@ -504,6 +504,7 @@
       "sub": "سقف‌هایی که در طرح فعلی شما قرار دارد.",
       "publishedWorkflows": "گردش‌کارهای منتشرشده",
       "runsPerMonth": "اجرا در ماه",
+      "requestsPerMonth": "درخواست در ماه",
       "storage": "فضای ذخیره‌سازی",
       "seats": "کاربران",
       "unlimited": "نامحدود",
@@ -556,6 +557,8 @@
       "workflowCount_other": "{{n}} گردش‌کار",
       "runCount_one": "{{n}} اجرا در ماه",
       "runCount_other": "{{n}} اجرا در ماه",
+      "requestCount_one": "{{n}} درخواست در ماه",
+      "requestCount_other": "{{n}} درخواست در ماه",
       "price": {
         "monthly": "ماهی {{price}}",
         "annual": "سالی {{price}}",
