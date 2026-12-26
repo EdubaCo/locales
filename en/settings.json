@@ -1866,7 +1866,16 @@
       "arabic": "Arabic / Persian",
       "both": "All scripts"
     },
-    "modeSub": "Easy shows your work and a home of gadgets. Pro adds workflow design and every setting. Neither mode changes what you may open."
+    "modeSub": "Easy shows your work and a home of gadgets. Pro adds workflow design and every setting. Neither mode changes what you may open.",
+    "textSizeTitle": "Text size",
+    "textSize": {
+      "small": "Small",
+      "normal": "Normal",
+      "large": "Large",
+      "largest": "Largest"
+    },
+    "textSizeError": "Your choice wasn't saved. Try again.",
+    "textSizeSample": "A"
   },
   "appearance": {
     "title": "Default typography",
@@ -1896,7 +1905,22 @@
       "en": "English",
       "ar": "العربية",
       "fa": "فارسی"
-    }
+    },
+    "calendarTitle": "Calendar",
+    "calendar": {
+      "auto": "Same as the language",
+      "gregorian": "Gregorian",
+      "persian": "Persian"
+    },
+    "weekStartTitle": "First day of the week",
+    "weekStart": {
+      "auto": "Same as the calendar",
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "monday": "Monday"
+    },
+    "previewTitle": "Dates look like",
+    "saveError": "Your choice wasn't saved. Try again."
   },
   "secrets": {
     "title": "Secrets",
