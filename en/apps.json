@@ -198,5 +198,40 @@
       "tier_limit_exceeded": "Your plan has no room for another published workflow.",
       "failed": "The app was not saved. Try again."
     }
+  },
+  "table": {
+    "title": "Requests",
+    "app": "App",
+    "states": {
+      "all": "All",
+      "open": "Open",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "done": "Done",
+      "withdrawn": "Withdrawn",
+      "cancelled": "Cancelled"
+    },
+    "csv": "Download CSV",
+    "csvError": "The file could not be made. Try again.",
+    "filter": "Filter",
+    "sender": "Sent by",
+    "anybody": "Anybody",
+    "from": "Sent from",
+    "to": "Sent until",
+    "clear": "Clear",
+    "number": "No.",
+    "who": "From",
+    "state": "With, or result",
+    "sent": "Sent",
+    "finished": "Finished",
+    "notAsked": "Not asked",
+    "notAskedHint": "Not on the form at that time",
+    "none": "Nobody has sent a request yet.",
+    "noneHere": "No request matches.",
+    "noApps": "There is no app whose requests you see.",
+    "previous": "Previous page",
+    "next": "Next page",
+    "range": "{{from}}–{{to}} of {{total}}",
+    "returned": "Returned"
   }
 }
