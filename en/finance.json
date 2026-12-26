@@ -79,7 +79,9 @@
     "unknown_place": "This project or cost centre is no longer there. Choose another one.",
     "unknown_workflow": "This workflow is no longer there. Reload the page.",
     "workflow_not_published": "This workflow is not in use. Publish it first.",
-    "workflow_unsettled": "This workflow can end without posting the voucher or giving it back. Add a step for that on every path and publish it again."
+    "workflow_unsettled": "This workflow can end without posting the voucher or giving it back. Add a step for that on every path and publish it again.",
+    "not_decided": "Nobody approved it. Its workflow needs a review or decision step for someone who didn't enter the voucher.",
+    "workflow_undecided": "No step of this workflow approves anything. Add a review or decision step and publish it again."
   },
   "calendar": {
     "persian": "Persian",
@@ -818,11 +820,13 @@
     "posted": "Posted",
     "problems": {
       "not_published": "Its workflow is not in use any more, so nothing can be sent. Choose another one.",
-      "unsettled": "Its workflow can end without posting the voucher or giving it back."
+      "unsettled": "Its workflow can end without posting the voucher or giving it back.",
+      "undecided": "No step of its workflow approves the voucher, so nothing would be posted."
     },
     "short": {
       "not_published": "not in use",
-      "unsettled": "can end without posting"
+      "unsettled": "can end without posting",
+      "undecided": "nobody approves"
     },
     "without": "Without a route",
     "noGaps": "Every voucher has a route.",
@@ -864,7 +868,7 @@
     "send": "Send for approval",
     "stuck": "A step of the approval failed. Whoever has it now can try it again. You can also take the voucher back.",
     "startFailed": "The approval could not start yet. It is tried again every minute. You can also take the voucher back.",
-    "returnedBy": "{{name}} sent it back",
+    "returnedBy": "<b>{{name}}</b> sent it back",
     "refused": "It was approved, but could not be posted",
     "cancelled": "Its approval was cancelled",
     "ended": "Its approval ended without a decision",
@@ -890,6 +894,9 @@
     "hidden_other": "{{count}} lines on accounts you may not see",
     "notYours": "This task is about a finance document you may not see.",
     "runHidden": "There is a finance document you may not see.",
-    "documents": "Finance documents"
+    "documents": "Finance documents",
+    "cannot": "You can't decide on it",
+    "cannotWhy": "Some of its lines are hidden from you, and this step has no way to send it back. Pass it on to someone else.",
+    "loadError": "The voucher couldn't be loaded, so it can't be decided on."
   }
 }
