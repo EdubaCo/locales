@@ -327,7 +327,8 @@
       "quarter": "یک‌چهارم",
       "columns": "{{columns}} ستون از ۱۶",
       "height": "ارتفاع به پیکسل",
-      "outline": "کادر"
+      "outline": "کادر",
+      "table": "نمایش جدولی"
     },
     "duplicate": "ایجاد کپی",
     "dateStart": {
