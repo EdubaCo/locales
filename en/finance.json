@@ -760,7 +760,11 @@
     "upTo": "May approve up to",
     "role": "Role",
     "kinds": {
-      "voucher": "Vouchers"
+      "voucher": "Vouchers",
+      "bill": "Bills",
+      "supplierCredit": "Supplier credits",
+      "invoice": "Invoices",
+      "creditNote": "Credit notes"
     },
     "people_one": "{{count}} person",
     "people_other": "{{count}} people",
@@ -816,7 +820,11 @@
     "onlyFor": "Only for",
     "through": "Goes through",
     "kinds": {
-      "voucher": "Vouchers"
+      "voucher": "Vouchers",
+      "bill": "Bills",
+      "supplierCredit": "Supplier credits",
+      "invoice": "Invoices",
+      "creditNote": "Credit notes"
     },
     "any": "Any amount",
     "over": "Over {{over}}",
@@ -837,7 +845,11 @@
     "without": "Without a route",
     "noGaps": "Every voucher has a route.",
     "gap": {
-      "voucher": "Vouchers: {{band}}"
+      "voucher": "Vouchers: {{band}}",
+      "bill": "Bills: {{band}}",
+      "supplierCredit": "Supplier credits: {{band}}",
+      "invoice": "Invoices: {{band}}",
+      "creditNote": "Credit notes: {{band}}"
     },
     "secondPerson": "A second person must post these",
     "secondPersonHint": "Then nobody posts a voucher they entered themselves. With a route, the person who entered it never approves it.",
