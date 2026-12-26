@@ -507,7 +507,8 @@
       "confirm_one": "Submit 1 step",
       "confirm_other": "Submit {{count}} steps",
       "failed": "Not sent. Try again."
-    }
+    },
+    "linesWithheld": "Some lines of this voucher are hidden from you, so you can only send it back."
   },
   "createTask": {
     "title": "New task",
