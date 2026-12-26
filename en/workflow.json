@@ -357,7 +357,8 @@
           "contains": "includes",
           "notContains": "does not include"
         },
-        "rowCount": "{{field}} (number of rows)"
+        "rowCount": "{{field}} (number of rows)",
+        "columnTotal": "{{field}} (total of {{column}})"
       },
       "conditionCheck": {
         "ok": "Valid",
@@ -366,7 +367,8 @@
         "conditionUnknownName": "No step is known to set <v>{{name}}</v>. Check the spelling.",
         "conditionNotUpstream": "<v>{{name}}</v> comes from step “<v>{{step}}</v>”, which does not run before this gate.",
         "conditionValueNotAllowed": "<v>{{name}}</v> can never be <v>{{value}}</v>. It is one of: <v>{{values}}</v>.",
-        "conditionRowsCount": "<v>{{name}}</v> is a list of rows. Compare how many it has: <v>count({{name}})</v>."
+        "conditionRowsCount": "<v>{{name}}</v> is a list of rows. Compare how many it has, <v>count({{name}})</v>, or the total of a column.",
+        "conditionRowsColumn": "<v>{{name}}</v> has no column <v>{{column}}</v> with numbers, so there is nothing to add up."
       },
       "mappings": "Mappings (FEEL)",
       "mappingDirection": "Direction",
@@ -781,10 +783,11 @@
         "startFormNotFound": "The start step uses a form that does not exist or has no published version. Pick another form.",
         "formPathNotPerson": "Step '{{step}}' is assigned from '{{path}}', which is not a person field of that form. Pick a person field.",
         "startFieldNotRequired": "Step '{{step}}' is assigned from '{{path}}', but that start form field is not required, so nobody may be assigned. Make the field required.",
-        "conditionRowsCount": "'{{name}}' is a list of rows. A condition can only read how many it has: count({{name}}).",
+        "conditionRowsCount": "'{{name}}' is a list of rows. A condition can only read how many it has, count({{name}}), or the total of a column.",
         "configKeyDeprecated": "Step '{{step}}' uses the setting '{{key}}', which is retired. Clear it before you publish.",
         "escalationWithoutDeadline": "Step '{{node}}' moves to someone else when it is late, but it has no time allowed. Set Time allowed (hours), or remove the people it moves to.",
-        "documentNotSettled": "This workflow approves finance documents, but it can end after '{{step}}' without posting the document or giving it back. Put one of those two steps on that path."
+        "documentNotSettled": "This workflow approves finance documents, but it can end after '{{step}}' without posting the document or giving it back. Put one of those two steps on that path.",
+        "conditionRowsColumn": "'{{name}}' has no column '{{column}}' with numbers, so there is nothing to add up."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {
