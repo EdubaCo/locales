@@ -158,7 +158,8 @@
       "requiredWhenInvalid": "“{{key}}” cannot be required on a condition: it is calculated, or a column of a list.",
       "compareInvalid": "“{{key}}” must be compared with a field of the same type.",
       "errorTextInvalid": "The error message of “{{key}}” must be plain text of at most 200 characters.",
-      "formatInvalid": "“{{key}}” must have one format from the list."
+      "formatInvalid": "“{{key}}” must have one format from the list.",
+      "moneyInvalid": "“{{key}}” can’t hold money. Only a number can, with a currency."
     },
     "save": "Save",
     "liveVersion": "Live version"
@@ -272,7 +273,11 @@
       "yesno": "Yes or no",
       "person": "Person",
       "note": "Note",
-      "calc": "Calculation"
+      "calc": "Calculation",
+      "money": "Money",
+      "account": "Account",
+      "costCentre": "Cost centre",
+      "detail": "Detail account"
     },
     "attachment": {
       "title": "Files",
@@ -301,7 +306,16 @@
       "task": "Tasks",
       "customer": "Customers",
       "limitRole": "Only people with this role",
-      "limitGroup": "Only people in this group"
+      "limitGroup": "Only people in this group",
+      "account": "Accounts",
+      "detail": "Detail accounts",
+      "company": "Company",
+      "chooseCompany": "Choose a company",
+      "otherCompany": "A company you don’t have access to",
+      "below": "Only accounts below",
+      "allAccounts": "All accounts",
+      "detailKind": "Kind of detail",
+      "chooseKind": "Choose a kind"
     },
     "prefill": {
       "label": "Starting value",
@@ -402,6 +416,10 @@
       "companyId": "Company national ID (Iran)",
       "postalCode": "Postal code (Iran)",
       "sheba": "Sheba number"
+    },
+    "money": {
+      "is": "An amount of money",
+      "currency": "Currency"
     }
   },
   "runtime": {
@@ -438,7 +456,8 @@
       "input": "Input",
       "selection": "Selection",
       "presentation": "Presentation",
-      "containers": "Containers"
+      "containers": "Containers",
+      "finance": "Finance"
     },
     "removeTag": "Remove",
     "repeats": "Repeats",
@@ -474,6 +493,13 @@
       "companyId": "Enter a valid company national ID: 11 digits.",
       "postalCode": "Enter a valid postal code: 10 digits.",
       "sheba": "Enter a valid Sheba number: IR and 24 digits."
+    },
+    "money": {
+      "names": {
+        "IRR": "rial"
+      },
+      "unreadable": "This is not an amount in this currency.",
+      "tooLarge": "This amount is too large for a form."
     }
   },
   "attachment": {
