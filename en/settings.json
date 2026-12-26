@@ -52,7 +52,8 @@
     "accountSecurity": "Sign-in security",
     "find": "Find a setting",
     "noneFound": "No setting found.",
-    "financeNumbering": "Numbering"
+    "financeNumbering": "Numbering",
+    "calendar": "Working calendar"
   },
   "files": {
     "title": "Files on tasks",
@@ -1814,6 +1815,27 @@
         "email": "Email"
       }
     }
+  },
+  "calendar": {
+    "title": "Working calendar",
+    "use": "Deadlines count working time only",
+    "useTip": "Off: every hour counts, nights and days off too. People can work at any time either way.",
+    "timeZone": "Time zone",
+    "hours": "Working hours",
+    "off": "Off",
+    "from": "{{day}} from",
+    "to": "{{day}} until",
+    "backwards": "The day must end after it starts.",
+    "noDays": "Choose at least one working day.",
+    "holidays": "Holidays",
+    "date": "Date",
+    "name": "Name",
+    "add": "Add",
+    "remove": "Remove {{name}}",
+    "save": "Save",
+    "saved": "Working calendar saved.",
+    "saveError": "Couldn't save your changes. Please try again.",
+    "loadError": "We couldn’t load the working calendar. Try again."
   },
   "preferences": {
     "title": "Preferences",
