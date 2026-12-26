@@ -587,6 +587,7 @@
         "requireNote": "Require a note",
         "requireFile": "Require a file",
         "requireForm": "Require the form to be filled in",
+        "requireSignature": "Ask for a signature",
         "requireForOutcomes": "Only for these decisions (empty: all)"
       },
       "workflowName": "Workflow name",

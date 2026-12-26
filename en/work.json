@@ -246,6 +246,7 @@
       "note": "A note",
       "file": "At least one file on the task",
       "form": "The form filled in",
+      "signature": "A signature",
       "missing": "Still needed",
       "forOutcomes": "only for: {{outcomes}}"
     },
@@ -749,5 +750,13 @@
     "person": "Remind {{name}}",
     "sent": "Reminded",
     "error": "The reminder was not sent. Try again."
+  },
+  "signature": {
+    "label": "Signature",
+    "hint": "Sign here",
+    "clear": "Clear",
+    "signUndrawn": "Sign without drawing",
+    "undrawn": "Signed without drawing",
+    "of": "Signature of {{name}}"
   }
 }

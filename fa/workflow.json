@@ -587,6 +587,7 @@
         "requireNote": "یادداشت الزامی باشد",
         "requireFile": "فایل الزامی باشد",
         "requireForm": "پر کردن فرم الزامی باشد",
+        "requireSignature": "امضا گرفته شود",
         "requireForOutcomes": "فقط برای این تصمیم‌ها (خالی: همه)"
       },
       "workflowName": "نام گردش‌کار",
