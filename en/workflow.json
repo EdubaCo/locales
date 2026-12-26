@@ -590,6 +590,8 @@
         "requireNote": "Require a note",
         "requireFile": "Require a file",
         "requireForm": "Require the form to be filled in",
+        "requireSignature": "Ask for a signature",
+        "allowUndrawnSignature": "Allow signing without drawing",
         "requireForOutcomes": "Only for these decisions (empty: all)",
         "companyId": "Company",
         "voucherText": "What the voucher is for",
@@ -1062,7 +1064,8 @@
       "blocked": "This cannot be tried past “{{name}}”.",
       "day": "Day {{n}}",
       "skip": "Skip a day",
-      "formError": "The form did not load. You can go on without it."
+      "formError": "The form did not load. You can go on without it.",
+      "due": "Due {{when}}"
     },
     "steps": {
       "add": "Add a step",
