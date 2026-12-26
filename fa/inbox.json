@@ -85,12 +85,18 @@
     "button": "فیلتر",
     "search": "جست‌وجو در این فهرست",
     "workflowUnnamed": "گردش‌کار {{n, number}}",
-    "involved": "من ساخته‌ام یا مسئولم"
+    "involved": "من ساخته‌ام یا مسئولم",
+    "app": "برنامک‌ها",
+    "appAll": "وظیفه‌ها و درخواست‌ها",
+    "appAny": "فقط درخواست‌ها",
+    "appNone": "فقط وظیفه‌ها"
   },
   "groupBy": {
     "project": "پروژه",
     "workflow": "گردش‌کار",
-    "deadlineWeek": "هفتهٔ مهلت"
+    "deadlineWeek": "هفتهٔ مهلت",
+    "app": "برنامک",
+    "otherWork": "وظیفه‌ها"
   },
   "context": {
     "label": "{{kind}}: {{ref}}",
@@ -154,11 +160,12 @@
   "tabs": {
     "label": "فیلترهای سریع",
     "all": "همه",
-    "money": "مالی"
+    "money": "مالی",
+    "requests": "درخواست‌ها"
   },
   "theta": {
     "assignedToMe": "واگذارشده به من",
-    "withRequests": "با درخواست‌های من",
+    "withRequests": "با پیگیری‌ها",
     "scope": "وظیفه‌های مربوط به چه کسی",
     "late": "دیرشده",
     "done": "انجام‌شده",

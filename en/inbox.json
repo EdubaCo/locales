@@ -85,12 +85,18 @@
     "button": "Filter",
     "search": "Filter this list",
     "workflowUnnamed": "Workflow {{n, number}}",
-    "involved": "Created by me or I'm responsible"
+    "involved": "Created by me or I'm responsible",
+    "app": "Apps",
+    "appAll": "Tasks and requests",
+    "appAny": "Requests only",
+    "appNone": "Tasks only"
   },
   "groupBy": {
     "project": "Project",
     "workflow": "Workflow",
-    "deadlineWeek": "Deadline week"
+    "deadlineWeek": "Deadline week",
+    "app": "App",
+    "otherWork": "Tasks"
   },
   "context": {
     "label": "{{kind}}: {{ref}}",
@@ -154,11 +160,12 @@
   "tabs": {
     "label": "Quick filters",
     "all": "All",
-    "money": "Money"
+    "money": "Money",
+    "requests": "Requests"
   },
   "theta": {
     "assignedToMe": "Assigned to me",
-    "withRequests": "With my requests",
+    "withRequests": "All I follow",
     "scope": "Whose tasks",
     "late": "Late",
     "done": "Done",

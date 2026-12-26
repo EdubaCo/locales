@@ -211,7 +211,8 @@
       "startedFromHidden": "از وظیفه‌ای شروع شد که نمی‌توانید آن را باز کنید",
       "linkedHint": "وظیفه‌هایی که از این وظیفه شروع شدند",
       "byStep": "مرحلهٔ <name>{{step}}</name> آن را شروع کرد",
-      "byPerson": "<name>{{person}}</name> آن را شروع کرد"
+      "byPerson": "<name>{{person}}</name> آن را شروع کرد",
+      "startedFromRequest": "از درخواست <task>{{name}}</task> شروع شد"
     },
     "people": {
       "title": "افراد",
