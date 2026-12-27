@@ -23,6 +23,11 @@
       "name": "AI summarizer",
       "description": "AI writes a plain summary of a task's history for the reviewer. It decides nothing.",
       "unlike": "It only shortens what is there. To have a document judged, use AI document review."
+    },
+    "readDocument": {
+      "name": "Read a document",
+      "description": "AI finds the values you list in a PDF, each with the line it stands in. It decides nothing: show them to a person. It cannot read a scan.",
+      "unlike": "It finds values in a file from a form. AI answer works on text from earlier steps."
     }
   },
   "doc": {

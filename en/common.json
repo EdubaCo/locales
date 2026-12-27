@@ -237,6 +237,7 @@
     "noticeTitle": "AI here sends text to",
     "noticeBody": "What you ask goes there, with the text it is about. The terms of that provider apply.",
     "understood": "Understood",
-    "publish": "These steps send text to"
+    "publish": "These steps send text to",
+    "fileRead": "AI reads this file. Its text goes to"
   }
 }

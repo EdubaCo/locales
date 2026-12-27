@@ -541,6 +541,25 @@
         "keyWrong": "Use Latin letters and digits, starting with a small letter. Each name can be used once.",
         "noAnswer": "After this step, add a decision on “answered” for when AI gives no answer."
       },
+      "aiRead": {
+        "file": "File to read",
+        "pickFile": "Choose a file field",
+        "noFile": "No form before this step has a file field.",
+        "gone": "{{name}} (no longer there)",
+        "find": "What to find",
+        "addField": "Add a field",
+        "startWithOrder": "Fields of a purchase order",
+        "order": {
+          "orderNumber": "Order number",
+          "orderDate": "Order date",
+          "buyer": "Buyer",
+          "supplier": "Supplier",
+          "total": "Total",
+          "currency": "Currency",
+          "deliveryDate": "Delivery date"
+        },
+        "noAnswer": "After this step, add a decision on “answered” for when the file cannot be read, such as a scan."
+      },
       "startForm": {
         "heading": "People",
         "hint": "The person who creates the task picks these people. A step can follow one of them.",
@@ -936,6 +955,8 @@
         "aiAnswerReadsUnknown": "Step '{{node}}' reads '{{name}}', but no step before it gives that.",
         "aiAnswerIncomplete": "Step '{{node}}' needs instructions, at least one value to read and at least one answer.",
         "aiAnswerNoPath": "Step '{{node}}' has no path for when AI gives no answer. Add a decision after it on “answered”.",
+        "aiReadIncomplete": "Step '{{node}}' needs the form field that holds the file, and at least one field to find.",
+        "aiReadNotAFile": "Step '{{node}}' reads '{{name}}', which holds no file.",
         "subflowGivesOutAi": "Output '{{output}}' gives out '{{name}}', which AI answered. Let a person confirm it in a form, and give that out.",
         "forEachPersonUnused": "Step '{{node}}' opens for each person, but does not use that person. Give the person to one of its inputs, or make them its assignee.",
         "forEachFieldUnknown": "Step '{{node}}' reads '{{field}}' from its row, but the list has no such column.",
