@@ -1138,6 +1138,11 @@
       "allow": "People can download their own",
       "allowHint": "Their profile, settings, sign-ins, assistant chats and reports to Eduba. Never task answers, comments or files. Each download is in the audit log."
     },
+    "offlineAnswers": {
+      "title": "Phones",
+      "allow": "People can answer steps offline",
+      "allowHint": "A phone keeps a person's open steps for up to 7 days, without drawings or other files."
+    },
     "sso": {
       "title": "Single sign-on (SSO)",
       "sub": "Delegate sign-in to your identity provider (OIDC or SAML).",

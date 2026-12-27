@@ -401,7 +401,25 @@
       "reason": "Reason: {{reason}}"
     },
     "saveDraft": "Save draft",
-    "draftSaved": "Draft saved on this device",
+    "draft": {
+      "saved": "Draft saved {{when}}",
+      "failed": "The draft could not be saved.",
+      "loadFailed": "Your draft could not be loaded.",
+      "old": "This browser has a draft of this step.",
+      "use": "Use it",
+      "discard": "Discard",
+      "changed": "This draft was also saved elsewhere",
+      "same": "Both are the same.",
+      "field": "Field",
+      "here": "Here",
+      "there": "Saved {{when}}",
+      "empty": "Empty",
+      "yes": "Yes",
+      "no": "No",
+      "takeNewer": "Use the saved one",
+      "keepMine": "Keep what is here",
+      "later": "Decide later"
+    },
     "startedOn": "Started {{date}}",
     "dropZone": "Drop a file here or click to choose (up to {{limit}})",
     "filesView": {
@@ -457,7 +475,9 @@
       },
       "next": "Next",
       "rows_one": "{{count}} row",
-      "rows_other": "{{count}} rows"
+      "rows_other": "{{count}} rows",
+      "answeredOffline": "Answered offline {{answered}}, by the phone's clock. Arrived {{arrived}}.",
+      "answeredOfflineClock": "Answered offline. The phone's clock was wrong, so the time is not known. Arrived {{arrived}}."
     },
     "dueChip": {
       "overdue": "Overdue {{when}}",
@@ -760,7 +780,8 @@
     "handOverCount_other": "Hand over {{count, number}} to {{name}}",
     "handedOver": "Handed over",
     "handOverFailed": "Not handed over",
-    "pausedStep": "Paused:"
+    "pausedStep": "Paused:",
+    "waitingStep": "Waiting to be sent:"
   },
   "confirm": {
     "armed": "Confirm?"
@@ -778,5 +799,63 @@
     "signUndrawn": "Sign without drawing",
     "undrawn": "Signed without drawing",
     "of": "Signature of {{name}}"
+  },
+  "offline": {
+    "offline": "Offline",
+    "waiting": "Waiting to be sent",
+    "sending": "Sending…",
+    "notSent": "Not sent",
+    "held": {
+      "draft": "Not sent: a newer draft was saved elsewhere",
+      "closed": "Not sent: this step is already done",
+      "notYours": "Not sent: this step is with somebody else now",
+      "paused": "Not sent: this work is paused",
+      "off": "Not sent: your workspace turned off offline answers",
+      "refused": "Not sent: this step no longer takes this answer",
+      "form": "Not sent: this step asks something else now",
+      "signature": "Not sent: this signature is not accepted"
+    },
+    "answeredAt": "Answered {{when}}",
+    "submitted": "Submitted {{when}}",
+    "yours": "Your answer",
+    "other": "The other one",
+    "view": "View",
+    "decide": "Decide",
+    "change": "Change",
+    "withdraw": "Withdraw",
+    "delete": "Delete",
+    "useOther": "Use the other one",
+    "sendMine": "Send mine",
+    "sendAgain": "Send again",
+    "close": "Close",
+    "countWaiting_one": "{{count}} answer waits to be sent",
+    "countWaiting_other": "{{count}} answers wait to be sent",
+    "countHeld_one": "{{count}} was not sent",
+    "countHeld_other": "{{count}} were not sent",
+    "lost_one": "{{count}} answer was not sent within 7 days and was deleted.",
+    "lost_other": "{{count}} answers were not sent within 7 days and were deleted.",
+    "onThisPhone": "On this phone",
+    "photoRefused": "This photo was not accepted.",
+    "signOutTitle_one": "Signing out deletes {{count}} unsent answer",
+    "signOutTitle_other": "Signing out deletes {{count}} unsent answers",
+    "stay": "Cancel",
+    "signOutAnyway": "Sign out",
+    "notHere": "This task is not on this phone. Open it when you are connected.",
+    "toMyWork": "My Work",
+    "needsConnection": "This phone could not keep your answer. Submit it again when you are connected.",
+    "files": "Files need a connection.",
+    "form": {
+      "now": "Asked now",
+      "gone": "No longer asked",
+      "new": "New",
+      "required": "Required now",
+      "drawn": "Must be drawn",
+      "same": "Unchanged",
+      "file": "File"
+    },
+    "newComments_one": "{{count}} new comment",
+    "newComments_other": "{{count}} new comments",
+    "newFiles_one": "{{count}} new file",
+    "newFiles_other": "{{count}} new files"
   }
 }

@@ -687,7 +687,9 @@
         "companyId": "Company",
         "voucherText": "What the voucher is for",
         "lines": "Lines",
-        "date": "Date"
+        "date": "Date",
+        "reads": "What it reads",
+        "answers": "What it answers"
       },
       "workflowName": "Workflow name",
       "translationsHint": "Saved as you type. Everyone sees it right away, without publishing.",
