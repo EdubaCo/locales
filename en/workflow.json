@@ -175,7 +175,9 @@
       "fromData": "From the run's data",
       "byRule": "By a rule",
       "several": "Several people",
-      "choose": "Choose who acts"
+      "choose": "Choose who acts",
+      "eachPerson": "Each person",
+      "eachRow": "Each row"
     },
     "zoomLevel": "Zoom level",
     "fit": "Fit",
@@ -741,6 +743,32 @@
         "approved": "Approved",
         "rejected": "Rejected"
       },
+      "repeat": {
+        "label": "Repeat",
+        "hint": "Open this step several times at once: one copy for each row of a list, or for each person. The workflow goes on when all copies are done.",
+        "once": "Opens once",
+        "rows": "For each row of a list",
+        "people": "For each person",
+        "noList": "No earlier form has a list of rows.",
+        "list": "List",
+        "name": "Name of each copy",
+        "nameHint": "This field is shown after the step name, so people can tell the copies apart.",
+        "nameFirst": "First text field",
+        "removePerson": "Remove {{name}}",
+        "result": "Approval",
+        "resultHint": "Which answer decides whether everyone approved. A Branch after this step can then ask whether all approved.",
+        "noResult": "Not an approval",
+        "outcome": "Outcome",
+        "yes": "Counts as approved",
+        "yesHint": "The answers of the subflow that mean yes, separated by commas.",
+        "values": {
+          "approved": "Approved",
+          "returned": "Returned"
+        },
+        "stop": "Stop at the first rejection",
+        "allApproved": "All approved",
+        "answers": "Answers"
+      },
       "resultPaths": {
         "title": "Results",
         "add": "Add a path for each result",
@@ -891,6 +919,11 @@
         "subflowNestingTooDeep": "At step '{{node}}', subflows are nested {{depth}} levels deep. The limit is {{max}}.",
         "subflowNestingDeep": "At step '{{node}}', subflows are nested {{depth}} levels deep. Past 4 levels a run gets hard to follow.",
         "subflowTooManyProcesses": "This uses {{count}} subflow revisions in all. The limit is {{max}}.",
+        "forEachNested": "Step '{{node}}' repeats '{{subflow}}', which has a repeated step in it. A repeated step cannot hold another one.",
+        "forEachInvalid": "The repeat setting of step '{{node}}' cannot be used. Choose a list or people again.",
+        "forEachListUnknown": "Step '{{node}}' repeats for each row of '{{list}}', but no earlier form has that list.",
+        "forEachResultUnknown": "Step '{{node}}' looks for an approval in '{{output}}', but its subflow has no such output.",
+        "forEachRowOutside": "An input of step '{{node}}' reads a row, but the step is not repeated.",
         "linkedTaskPublisherCannotCreate": "Step '{{node}}' starts a linked task. Only someone who may create tasks can publish this workflow.",
         "linkedTaskTargetSelf": "Step '{{node}}' starts a task on this same workflow. Pick another workflow.",
         "linkedTaskTargetNotFound": "The workflow step '{{node}}' starts was not found. Pick another workflow.",
@@ -924,7 +957,10 @@
         "aiAnswerNoPath": "Step '{{node}}' has no path for when AI gives no answer. Add a decision after it on “answered”.",
         "aiReadIncomplete": "Step '{{node}}' needs the form field that holds the file, and at least one field to find.",
         "aiReadNotAFile": "Step '{{node}}' reads '{{name}}', which holds no file.",
-        "subflowGivesOutAi": "Output '{{output}}' gives out '{{name}}', which AI answered. Let a person confirm it in a form, and give that out."
+        "subflowGivesOutAi": "Output '{{output}}' gives out '{{name}}', which AI answered. Let a person confirm it in a form, and give that out.",
+        "forEachPersonUnused": "Step '{{node}}' opens for each person, but does not use that person. Give the person to one of its inputs, or make them its assignee.",
+        "forEachFieldUnknown": "Step '{{node}}' reads '{{field}}' from its row, but the list has no such column.",
+        "forEachActAs": "Step '{{node}}' acts as the person who did an earlier step, but that step is repeated and has several."
       },
       "path": "Path from {{from}} to {{to}}",
       "setting": {

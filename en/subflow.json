@@ -149,7 +149,10 @@
     "noInputs": "This subflow declares no input ports.",
     "noOutputs": "This subflow declares no output ports.",
     "save": "Save mapping",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "fromRow": "From the row",
+    "chooseRowField": "Choose a field",
+    "rowPerson": "The person"
   },
   "bump": {
     "action": "Bump subflow reference",
