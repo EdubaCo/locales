@@ -77,8 +77,10 @@
     "saveError": "We couldn’t save this setting. Try again.",
     "theta": {
       "who": "Who may add files to any task",
-      "everyone": "Everyone on the task"
-    }
+      "everyone": "Everyone on the task",
+      "projectManager": "Project manager and deputies"
+    },
+    "summaryProjectManager": "The project's manager and deputies may add files."
   },
   "comingSoon": {
     "title": "{{section}} coming soon",

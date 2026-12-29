@@ -1017,7 +1017,8 @@
       "everyoneHint": "The people who take part in the task: its creator, responsible people and reviewer. A tenant administrator is not included. Off by default.",
       "save": "Save",
       "cancel": "Cancel",
-      "close": "Close"
+      "close": "Close",
+      "projectManager": "The project's manager and deputies can add files"
     },
     "tidyUp": "Tidy up",
     "tidyUpHint": "Re-arrange the steps in rows, the steps inside phases too. Undo puts them back.",
