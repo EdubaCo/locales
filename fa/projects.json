@@ -221,8 +221,8 @@
         "resumed": "ادامهٔ وظیفهٔ",
         "handedOver": "واگذاری وظیفهٔ",
         "personAdded": "افزودن به پروژه",
-        "personRemoved": "برداشتن از پروژه",
-        "personPart": "تغییر سمت در پروژه"
+        "personRemoved": "حذف از پروژه",
+        "personPart": "تغییر نقش در پروژه"
       },
       "part": {
         "manager": "مدیر پروژه",
