@@ -64,7 +64,8 @@
     "outgoingEmail": "Outgoing email",
     "financeExpenses": "Expenses of staff",
     "financeMail": "Documents by email",
-    "financeReminders": "Reminders"
+    "financeReminders": "Reminders",
+    "address": "Address"
   },
   "files": {
     "title": "Files on tasks",
@@ -1753,8 +1754,6 @@
       "mena": "Middle East & North Africa",
       "apac": "Asia–Pacific"
     },
-    "workspaceLabel": "Workspace URL",
-    "workspaceHint": "Your subdomain address. Only an administrator can change it.",
     "readOnly": {
       "title": "View-only access",
       "body": "These settings are managed by a tenant admin. You can view them but not make changes."
@@ -2649,6 +2648,118 @@
       "mail_refused": "The server did not take the test email.",
       "mail_password_needed": "The server or the user has changed, so write the password again.",
       "failed": "That did not work. Try again."
+    }
+  },
+  "address": {
+    "title": "Address",
+    "newLinks": "Address for new links",
+    "useFor": "Use for new links: {{address}}",
+    "add": "Add your own address",
+    "addShort": "Add",
+    "addTitle": "Your own address",
+    "field": "Address",
+    "cancel": "Cancel",
+    "close": "Close",
+    "copy": "Copy",
+    "copyOf": "Copy: {{what}}",
+    "copied": "Copied.",
+    "copyError": "Couldn't copy. Select the text and copy it yourself.",
+    "open": "Open",
+    "remove": "Remove…",
+    "keep": "Keep it",
+    "removeNow": "Remove now…",
+    "loadError": "Couldn't load the addresses. Try again.",
+    "retry": "Try again",
+    "unavailable": "This Eduba runs without a domain for its workspaces, so an address of your own isn't possible here.",
+    "state": {
+      "home": "Always works",
+      "waiting": "Waiting for DNS",
+      "proven": "Getting the certificate",
+      "active": "Working",
+      "unreachable": "Not reachable",
+      "leaving": "Being removed"
+    },
+    "waitingNote": "Next check at {{time}}. Removed on {{date}} if nothing is found.",
+    "leavingNote": "Answers until {{date}}",
+    "plan": {
+      "offer": "An address of your own comes with Enterprise.",
+      "see": "See the plan",
+      "ended": "Enterprise has ended. This address works until {{date}}."
+    },
+    "lost": "New links use the Eduba address since {{since}}. If nothing changes, the address is removed on {{date}}.",
+    "lostNotChosen": "This address doesn't lead to Eduba any more. If nothing changes, it is removed on {{date}}.",
+    "txtGone": "The TXT record is gone. The address still works; put the record back.",
+    "progress": {
+      "label": "Setting up",
+      "added": "Added",
+      "records": "DNS records",
+      "certificate": "Certificate",
+      "ready": "Ready"
+    },
+    "records": {
+      "title": "DNS records",
+      "name": "Name",
+      "fullName": "Full name",
+      "value": "Value",
+      "foundNow": "Found now",
+      "found": "Found",
+      "none": "Not found yet",
+      "gone": "Not found",
+      "other": "Doesn't match",
+      "unknown": "DNS didn't answer",
+      "check": "Check now",
+      "checkedToday": "Checked today at {{time}}",
+      "checked": "Checked on {{date}}",
+      "copyForIt": "Copy for IT",
+      "deleteAfter": "Delete both after {{date}}",
+      "forIt": "Please add these two DNS records for {{address}}:"
+    },
+    "files": {
+      "title": "Your file store doesn't allow this address yet",
+      "copyRule": "Copy the rule",
+      "checkAgain": "Check again"
+    },
+    "choose": {
+      "title": "Use your own address for new links?",
+      "signIn": "People sign in once more on the new address.",
+      "oldLinks": "Links already sent keep working.",
+      "mail": "All administrators get an email.",
+      "confirm": "Use it"
+    },
+    "removing": {
+      "title": "Remove your own address?",
+      "linksBack": "New links use the Eduba address at once.",
+      "when": "When",
+      "later": "After {{date}}",
+      "laterNote": "Phones can still send their offline answers",
+      "now": "Now",
+      "nowNote": "Unsent offline answers are lost",
+      "confirm": "Remove"
+    },
+    "invites": {
+      "title": "Open invitations to this address",
+      "email": "Email",
+      "sent": "Sent",
+      "again": "Send again",
+      "all": "Send all again",
+      "done": "Invitation sent to {{email}}.",
+      "error": "Couldn't send to {{email}}. Try again."
+    },
+    "errors": {
+      "own_address_malformed": "This isn't a valid address. Enter a name such as erp.example.com.",
+      "own_address_wildcard": "An address can't have a * in it.",
+      "own_address_ip": "This is an IP address. Enter a name such as erp.example.com.",
+      "own_address_whole_domain": "This is a whole domain. Put a name before it, such as erp.",
+      "own_address_ours": "This name belongs to Eduba. Use one from your own domain.",
+      "own_address_taken": "Another workspace uses this address.",
+      "own_address_exists": "This workspace already has an address of its own. Remove it first.",
+      "own_address_leaving": "This address is being removed. You can keep it instead.",
+      "own_address_not_active": "The address isn't working yet.",
+      "own_address_not_found": "This address isn't here any more.",
+      "own_address_files_down": "Your file store didn't answer as expected, so Eduba can't tell whether files open on this address. Check it under Storage & backups.",
+      "own_address_unavailable": "An address of your own isn't possible here.",
+      "byo_requires_enterprise": "An address of your own comes with Enterprise.",
+      "generic": "That didn't work. Try again."
     }
   }
 }
