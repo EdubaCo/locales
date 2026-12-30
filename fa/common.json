@@ -23,6 +23,8 @@
     "groupWork": "کار",
     "groupDesign": "طراحی",
     "pinnedProjects": "پروژه‌های سنجاق‌شده",
+    "pinnedTools": "ابزارهای سنجاق‌شده",
+    "tools": { "lessons": "درس‌ها", "docs": "راهنما", "rira": "ری‌را" },
     "noPinnedProjects": "هنوز پروژه‌ای سنجاق نکرده‌اید",
     "collapseGroup": "جمع کردن {{group}}",
     "expandGroup": "باز کردن {{group}}",
