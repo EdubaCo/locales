@@ -944,6 +944,7 @@
         "forEachPersonUnused": "Step '{{node}}' opens for each person, but does not use that person. Give the person to one of its inputs, or make them its assignee.",
         "forEachFieldUnknown": "Step '{{node}}' reads '{{field}}' from its row, but the list has no such column.",
         "forEachActAs": "Step '{{node}}' acts as the person who did an earlier step, but that step is repeated and has several.",
+        "practiceStepNotAllowed": "Step '{{step}}' reaches outside practice, so it cannot be used here. Practice has people, AI and notification steps.",
         "deliveryNotApproved": "Step '{{step}}' sends documents out, but work can reach it with nobody having decided. Put a Decision step before it on every path, or turn off \"Needs an approval first\". A repeated Decision does not count."
       },
       "path": "Path from {{from}} to {{to}}",

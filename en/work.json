@@ -775,10 +775,14 @@
   },
   "practice": {
     "badge": "Practice",
+    "designs": {
+      "note": "Only you see what is here. It works in your practice project, and goes when you delete that.",
+      "workspace": "Back to the workspace"
+    },
     "delete": {
       "action": "Delete practice project",
       "title": "Delete your practice project?",
-      "body": "Its tasks and files are deleted for good. This cannot be undone.",
+      "body": "Its tasks and files are deleted for good, with the workflows, forms and subflows you made in practice. This cannot be undone.",
       "confirm": "Delete",
       "keep": "Cancel",
       "error": "The practice project was not deleted. Try again."
