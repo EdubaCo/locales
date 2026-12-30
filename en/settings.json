@@ -1360,6 +1360,38 @@
     "ownOnly": {
       "label": "Never use Eduba AI",
       "hint": "Without your own model, AI stops. It does not switch to Eduba AI."
+    },
+    "test": {
+      "title": "Connection",
+      "button": "Test connection",
+      "hint": "Sends one small request to the model with the values in this form, saved or not. The provider may charge a tiny amount for it.",
+      "ok": "The setup works: the model answered.",
+      "failed": "The setup does not work yet.",
+      "key": {
+        "accepted": "The key is correct.",
+        "refused": "The key is wrong or no longer valid.",
+        "unknown": "This test does not show whether the key is correct."
+      },
+      "problem": {
+        "no_model": "Select a model first.",
+        "key_missing": "Enter the API key first.",
+        "key_retype": "The saved key belongs to another endpoint, so it was not sent to this one. Enter the key again to test it here.",
+        "key_refused": "The provider did not accept the key. Copy it again from the provider's site.",
+        "access_refused": "The provider refused access. Either this key may not use this model, or the provider does not serve this server's location.",
+        "not_found": "The provider does not know this model or address. Check the model id and the endpoint.",
+        "rejected": "The provider rejected the request. Its message below says why.",
+        "rate_limited": "The provider is refusing requests for now: the key's limit or credit is used up. Check the account at the provider.",
+        "provider_down": "The provider has a problem of its own. Try again in a few minutes.",
+        "unreachable": "The server could not reach this address. Check the endpoint.",
+        "proxy_unreachable": "The server could not reach this address through its AI proxy. Check the endpoint; if it is correct, the platform admin must check the proxy.",
+        "timeout": "The model did not answer in time. Try again, or choose a faster model.",
+        "bad_answer": "The address answered, but not with the JSON Eduba asked for. Check the endpoint, or change “Structured output”."
+      },
+      "status": "Provider's status: {{status}}",
+      "message": "Message:",
+      "invalid": "This endpoint cannot be used. Enter a public https address.",
+      "tooMany": "Too many tests. Wait a minute, then try again.",
+      "error": "The test could not run. Try again."
     }
   },
   "storage": {
