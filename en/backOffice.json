@@ -1398,6 +1398,8 @@
     "submit": "Make the issue",
     "cancel": "Cancel",
     "openTask": "Open the task",
+    "openNotion": "Open in Notion",
+    "notionMissing": "The Notion row is missing.",
     "workspace": "Workspace",
     "state": {
       "not_started": "Task not started",
