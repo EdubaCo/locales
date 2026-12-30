@@ -1388,6 +1388,8 @@
     "submit": "ثبت",
     "cancel": "انصراف",
     "openTask": "باز کردن وظیفه",
+    "openNotion": "باز کردن در Notion",
+    "notionMissing": "ردیف Notion ساخته نشده است.",
     "workspace": "فضای کاری",
     "state": {
       "not_started": "وظیفه شروع نشده است",
