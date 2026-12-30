@@ -296,6 +296,8 @@
       "retry": "Retry",
       "abandon": "Abandon",
       "returned": "Returned",
+      "accepted": "Accepted",
+      "declined": "Declined",
       "accept_the_delivery": "Accept the delivery",
       "refuse_the_delivery": "Refuse the delivery"
     },
