@@ -29,12 +29,20 @@
       "approver": "Approver"
     }
   },
+  "pinned": {
+    "own": "Pinned",
+    "lesson": "Lesson task",
+    "limit": "You can pin up to 5 tasks. Unpin one first.",
+    "failed": "Could not change the pin. Try again."
+  },
   "actions": {
     "menu": "Actions",
     "assign": "Assign…",
     "reassign": "Reassign step…",
     "claim": "Claim",
-    "release": "Release"
+    "release": "Release",
+    "pin": "Pin to top",
+    "unpin": "Unpin"
   },
   "table": {
     "task": "Task",
