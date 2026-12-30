@@ -1504,6 +1504,15 @@
       "body": "The privacy policy has to name this use first.",
       "confirm": "Turn on",
       "cancel": "Cancel"
+    },
+    "issue": {
+      "title": "Make an issue",
+      "workspace": "Workspace",
+      "workflow": "Triage workflow",
+      "none": "Not set up",
+      "pickWorkflow": "Pick a workflow",
+      "unusable": "The saved workspace can no longer be used.",
+      "workflowsError": "The workflows could not be loaded."
     }
   },
   "agentTokens": {
