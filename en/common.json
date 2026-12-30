@@ -23,6 +23,8 @@
     "groupWork": "Work",
     "groupDesign": "Design",
     "pinnedProjects": "Pinned projects",
+    "pinnedTools": "Pinned tools",
+    "tools": { "lessons": "Lessons", "docs": "Docs", "rira": "Rira" },
     "noPinnedProjects": "No pinned projects yet",
     "collapseGroup": "Collapse {{group}}",
     "expandGroup": "Expand {{group}}",
