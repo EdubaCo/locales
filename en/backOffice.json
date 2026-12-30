@@ -1377,6 +1377,41 @@
       "sender": "Reply from the sender"
     }
   },
+  "feedbackIssue": {
+    "make": "Make an issue",
+    "again": "Make another issue",
+    "retry": "Try again",
+    "heading": "Issue",
+    "hint": "Write this in your own words. Do not copy names or other personal details from the report.",
+    "title": "Title",
+    "summary": "Summary",
+    "submit": "Make the issue",
+    "cancel": "Cancel",
+    "openTask": "Open the task",
+    "workspace": "Workspace",
+    "state": {
+      "not_started": "Task not started",
+      "running": "In progress",
+      "completed": "Finished",
+      "cancelled": "Cancelled",
+      "failed": "Failed",
+      "workspace_gone": "The workspace no longer exists",
+      "unknown": "The task could not be read"
+    },
+    "startError": {
+      "workspace_unusable": "The workspace cannot be used. Pick another one in Feedback settings.",
+      "workspace_read_only": "The workspace is read-only until its plan is paid.",
+      "plan_limit": "The workspace has reached a limit of its plan.",
+      "workflow_unusable": "The triage workflow cannot start. Check that it is published and starts without a form.",
+      "unavailable": "The workspace or the workflow engine could not be reached."
+    },
+    "toast": {
+      "made": "Issue made.",
+      "incomplete": "Part of the issue could not be made.",
+      "busy": "This issue is already being made.",
+      "error": "The issue could not be made. Try again."
+    }
+  },
   "replay": {
     "title": "Recording",
     "range": "Recording range",
