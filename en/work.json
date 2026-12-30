@@ -464,6 +464,7 @@
       "due": "Due {{date}}",
       "yes": "Yes",
       "no": "No",
+      "deletedFile": "Deleted file",
       "status": {
         "open": "Waiting",
         "sent_back": "Sent back",
