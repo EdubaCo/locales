@@ -347,7 +347,7 @@
     "documentsLineage": "From project",
     "documentsLineageTitle": "Copied from the project's documents when this task was created.",
     "unassignable": {
-      "title": "No one is assigned to a later step",
+      "title": "No one is assigned to an open step",
       "message": "“{{step}}” is assigned to {{target}}, which currently matches nobody who may act on it — so this task cannot move on until an admin fixes the assignment."
     },
     "failedStep": {
