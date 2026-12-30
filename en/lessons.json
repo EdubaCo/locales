@@ -22,7 +22,8 @@
     "practice": "Practice only. Nobody at your company sees it.",
     "real": "This changes your own page. You can put it back at the end.",
     "start": "Start the lesson",
-    "you": "You"
+    "you": "You",
+    "workspace": "This is your real workspace, so add an address only if you want to keep it."
   },
   "guide": {
     "step": "Step {{n}} of {{total}}",
@@ -123,6 +124,11 @@
       "title": "Open an app to people outside",
       "intro": "Blue Pump has its brackets. Now its people want to tell you when a part is wrong, and to fetch their papers themselves. None of them has an account in Eduba.",
       "forWho": "People who manage public apps, where the plan has them"
+    },
+    "workspace": {
+      "title": "Look after the workspace",
+      "intro": "The workshop has grown, and everybody types its own name every day. You are the one who sets such things up now, for all of them.",
+      "forWho": "Administrators"
     }
   },
   "course": {
@@ -1509,6 +1515,54 @@
       ],
       "done": "You opened a page to the world, looked after the people who came, and closed it again.",
       "next": "When you open one for real, choose {apps:share.entry.listed} if you know who should come."
+    },
+    "own-address": {
+      "title": "Open Eduba at your own address",
+      "what": "Your workspace can open at a name in your own domain, such as erp.example.com, beside its Eduba address. Both lead to the same work, and the Eduba address always works.",
+      "why": "People remember your name, and a customer who gets a link sees who sent it. If something goes wrong with your domain, you still get in at the Eduba address.",
+      "steps": [
+        {
+          "do": "Open {settings:address.title} in {common:nav.settings} and choose {settings:address.add}. Type a name in your domain that nothing else uses, such as erp.example.com.",
+          "see": "Two DNS records, a CNAME and a TXT, and what Eduba found for each."
+        },
+        {
+          "do": "Choose {settings:address.records.copyForIt} and send the text to whoever looks after your domain. They enter both records where your DNS is kept, and leave them there.",
+          "see": "Eduba looks by itself, and {settings:address.records.check} looks at once. When both records say {settings:address.records.found}, it gets the certificate."
+        },
+        {
+          "do": "When the address says {settings:address.state.active}, open it and sign in there. Then choose it under {settings:address.newLinks}.",
+          "see": "New invitations, emails and shared links use it from then on. Links sent before keep working."
+        },
+        {
+          "do": "Look at {settings:address.remove} beside the address, and don’t confirm it. This is how you give an address up.",
+          "see": "The later date gives phones time to send answers written offline. After that date, delete both DNS records."
+        }
+      ],
+      "stuck": [
+        {
+          "q": "A record says {settings:address.records.other}",
+          "a": "Compare it with {settings:address.records.value}. Some DNS providers want only the short name, others the full one, so both are there to copy."
+        },
+        {
+          "q": "The name is already used by our website",
+          "a": "Take another name, such as erp or work. The CNAME would take the name away from the website."
+        },
+        {
+          "q": "It has been hours, and nothing is found",
+          "a": "Your DNS provider may need up to a day. Eduba keeps looking for 14 days."
+        }
+      ],
+      "question": {
+        "q": "You choose the new address for new links. What do your colleagues notice?",
+        "options": [
+          "Links they already have stop working",
+          "They sign in once more at the new address",
+          "The Eduba address closes"
+        ],
+        "reason": "Each address keeps its own sign-in. Old links and the Eduba address go on working."
+      },
+      "done": "Your workspace has an address of its own on the way, and you know how to use it and how to give it up.",
+      "next": "Tell your colleagues the new address once it works."
     }
   }
 }
