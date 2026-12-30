@@ -598,7 +598,17 @@
       "publicAppCount_one": "{{n}} برنامک عمومی هم‌زمان",
       "publicAppCount_other": "{{n}} برنامک عمومی هم‌زمان",
       "publicRequestCount_one": "{{n}} درخواست بیرونی در ماه",
-      "publicRequestCount_other": "{{n}} درخواست بیرونی در ماه"
+      "publicRequestCount_other": "{{n}} درخواست بیرونی در ماه",
+      "about": "حدود {{price}}",
+      "toman": "{{amount}} تومان",
+      "chargedIn": "پرداخت به {{currency}}، به‌علاوهٔ مالیات بر ارزش افزوده",
+      "plusVat": "به‌علاوهٔ مالیات بر ارزش افزوده",
+      "noRate": "در حال حاضر قیمت به تومان در دسترس نیست.",
+      "currency": {
+        "IRT": "تومان",
+        "USD": "دلار آمریکا",
+        "EUR": "یورو"
+      }
     }
   },
   "referralCredits": {

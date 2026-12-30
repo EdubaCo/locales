@@ -1618,7 +1618,17 @@
       "publicAppCount_one": "{{n}} public app at a time",
       "publicAppCount_other": "{{n}} public apps at a time",
       "publicRequestCount_one": "{{n}} request from outside a month",
-      "publicRequestCount_other": "{{n}} requests from outside a month"
+      "publicRequestCount_other": "{{n}} requests from outside a month",
+      "about": "About {{price}}",
+      "toman": "{{amount}} Toman",
+      "chargedIn": "Charged in {{currency}}, plus VAT",
+      "plusVat": "Plus VAT",
+      "noRate": "The price in Toman is not available right now.",
+      "currency": {
+        "IRT": "Toman",
+        "USD": "US dollars",
+        "EUR": "euros"
+      }
     }
   },
   "referralCredits": {
