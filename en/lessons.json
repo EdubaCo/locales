@@ -858,7 +858,10 @@
         }
       ],
       "done": "You started a task and did your step without being told where to press.",
-      "next": "It has left your hands, but it is still your task. Next, see how to follow it."
+      "next": "It has left your hands, but it is still your task. Next, see how to follow it.",
+      "notYet": {
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "follow-task": {
       "title": "Follow what you started",
@@ -878,6 +881,10 @@
         {
           "q": "How do I stop a task I started by mistake?",
           "a": "If you have the permission, {work:detail.cancelTask.action} is in the ⋯ menu of the task. It can’t be undone."
+        },
+        {
+          "q": "I can’t find {inbox:theta.withRequests}",
+          "a": "If there is no such switch above the list, press {inbox:filters.involved} there."
         }
       ],
       "question": {
@@ -890,7 +897,12 @@
         "reason": "Remind is in the panel “Waiting on others” on your home page, once a day for each step."
       },
       "done": "You can now start work and keep an eye on it.",
-      "next": "Until now somebody else drew the route. In the next chapter you draw it."
+      "next": "Until now somebody else drew the route. In the next chapter you draw it.",
+      "notYet": {
+        "noTask": "you have no bolts task yet. Start one in the lesson before this one.",
+        "yourStep": "your first step is waiting for you. Submit it first.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "read-workflow": {
       "title": "Read a workflow",
