@@ -506,7 +506,7 @@
         },
         {
           "do": "Open {projects:detail.tabs.documents}.",
-          "see": "The files of its tasks are here, such as your steel quote."
+          "see": "The files of its tasks are here; your steel quote too, if you did the first chapter."
         },
         {
           "do": "Pin the project with {projects:detail.pin}.",
@@ -556,7 +556,7 @@
       ],
       "done": "Your home page now shows what you want to know first.",
       "next": "You can’t watch a page all day. Next, choose when Eduba calls you.",
-      "back": "To have the old page back, press {home:customize}, then {home:reset}."
+      "back": "To undo it, remove the panel you added, or add back the one you removed, and drag the others to where they were. {home:reset} brings back the standard page instead, without your own arrangement."
     },
     "notifications": {
       "title": "Choose when Eduba tells you",
