@@ -132,7 +132,7 @@
       "why": "Most of your day in Eduba is doing your step and passing the work on. Once you can read this one page, you can read every task.",
       "steps": [
         {
-          "do": "Choose {common:nav.groupWork} in the menu. The practice task is in the list, marked {work:practice.badge}.",
+          "do": "Choose {common:nav.groupWork} in the menu. The practice task is at the top of the list, marked {work:practice.badge}.",
           "see": "One line for each step that waits for you."
         },
         {
