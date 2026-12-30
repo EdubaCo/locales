@@ -51,6 +51,7 @@
     "replace": {
       "title": "Start with a new practice task?",
       "body": "Your practice task and its files are deleted.",
+      "courseBody": "You get a new practice task, and its lessons start again from lesson 1. The old task and its files are deleted.",
       "keep": "Cancel"
     },
     "error": "The lesson did not start. Try again."

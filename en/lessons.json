@@ -369,7 +369,7 @@
       "why": "If you refuse when you meant “please fix this”, the purchase ends and somebody starts again from zero.",
       "steps": [
         {
-          "do": "Open your step and compare what you asked for with what arrived.",
+          "do": "Open your step and compare what you asked for with what arrived. Do not accept yet.",
           "see": "One sheet is missing."
         },
         {
@@ -383,8 +383,8 @@
       ],
       "stuck": [
         {
-          "q": "I refused it by mistake",
-          "a": "That ended the task, and a finished task can’t be reopened. Press {lessons:stuck.restart} to do this chapter’s task again."
+          "q": "I accepted or refused it too early",
+          "a": "That ended the task, and a finished task can’t be reopened. Press {lessons:stuck.restart}: you get a new task and the chapter starts again from lesson 1."
         },
         {
           "q": "It asks me to write something",
