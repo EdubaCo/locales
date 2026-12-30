@@ -30,7 +30,7 @@
     "after": "Then you see",
     "files": "Practice files",
     "waiting": "{{name}} is working on it",
-    "wrongPage": "This lesson goes on in the practice task.",
+    "wrongPage": "This lesson goes on in your practice work.",
     "back": "Go there",
     "leave": "Stop for now",
     "fold": "Hide the guide",
@@ -658,7 +658,10 @@
         }
       ],
       "done": "One form, sent once. You did not have to look up who decides.",
-      "next": "Sam is reading it. Requests come back too, as you will see."
+      "next": "Sam is reading it. Requests come back too, as you will see.",
+      "notYet": {
+        "noApp": "the practice app was deleted. Start this lesson again."
+      }
     },
     "returned-request": {
       "title": "Follow a request to the end",
@@ -686,10 +689,19 @@
         {
           "q": "It has been waiting for days",
           "a": "Open the request and press {work:remind.button}. Eduba sends one reminder a day at most."
+        },
+        {
+          "q": "My request was rejected. Why?",
+          "a": "Open the request. Under {apps:request.discussion} you see who rejected it and the reason they gave."
         }
       ],
       "done": "Sent, returned, corrected and approved, all on one page.",
-      "next": "Now change chairs. Next, a request arrives for you."
+      "next": "Now change chairs. Next, a request arrives for you.",
+      "notYet": {
+        "withdrawn": "you withdrew the request. Start this lesson again and a new one is sent for you.",
+        "noTask": "the practice request was deleted. Start this lesson again.",
+        "paused": "the practice request is paused. Resume it to go on."
+      }
     },
     "approve-request": {
       "title": "Decide on someone’s request",
@@ -716,7 +728,11 @@
         }
       ],
       "done": "You have now sat on both sides of a request.",
-      "next": "You know tasks and requests. The next chapter puts everything together in one real order."
+      "next": "You know tasks and requests. The next chapter puts everything together in one real order.",
+      "notYet": {
+        "noTask": "the practice request was deleted. Start this lesson again.",
+        "paused": "the practice request is paused. Resume it to go on."
+      }
     },
     "order-prepare": {
       "title": "Phase 1: prepare the order",
