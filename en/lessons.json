@@ -35,7 +35,8 @@
     "leave": "Stop for now",
     "fold": "Hide the guide",
     "open": "Open the guide",
-    "away": "Your practice task is waiting"
+    "away": "Your practice task is waiting",
+    "keep": "I like it as it is"
   },
   "stuck": {
     "open": "I’m stuck",
@@ -457,7 +458,7 @@
           "see": "Three lines from one task."
         },
         {
-          "do": "Choose {common:deadlines.dueSoon} above the list.",
+          "do": "Choose {inbox:sla.yellow} above the list.",
           "see": "Only the urgent job is left."
         },
         {
@@ -477,10 +478,22 @@
         {
           "q": "I want to see tasks I started",
           "a": "Change {inbox:theta.assignedToMe} to {inbox:theta.withRequests}."
+        },
+        {
+          "q": "The urgent job turned red",
+          "a": "Its hour is over, so it is now under {inbox:sla.red}. Still do it first."
+        },
+        {
+          "q": "I want a task to stay at the top",
+          "a": "Choose {inbox:actions.pin} on its line. Only you see it there. Practice tasks are at the top already."
         }
       ],
       "done": "You did the urgent job first, because the list showed you which one it was.",
-      "next": "All three jobs belong to one project. Next, see what a project is."
+      "next": "All three jobs belong to one project. Next, see what a project is.",
+      "notYet": {
+        "wrongOrder": "another job was finished before the urgent one. Start this lesson again.",
+        "noTask": "the morning jobs are gone. Start this lesson again."
+      }
     },
     "projects": {
       "title": "What a project is",
@@ -489,21 +502,21 @@
       "steps": [
         {
           "do": "Open {common:nav.projects} and choose your practice project.",
-          "see": "The steel purchase and the morning jobs are both in it."
+          "see": "The morning jobs are in it, and your steel purchase if you did the first chapter."
         },
         {
           "do": "Open {projects:detail.tabs.documents}.",
-          "see": "Your steel quote is there too."
+          "see": "The files of its tasks are here, such as your steel quote."
         },
         {
-          "do": "Pin the project with {projects:card.pin}.",
+          "do": "Pin the project with {projects:detail.pin}.",
           "see": "It gets a place of its own in the menu. Only you see your pins."
         }
       ],
       "stuck": [
         {
           "q": "How do I add a person to a project?",
-          "a": "You don’t. The team is whoever works on its tasks."
+          "a": "Its manager adds people with {projects:theta.people.addPeople} on the {projects:theta.tabs.team} tab. Whoever works on its tasks shows up there as well."
         },
         {
           "q": "I can’t make a project",
@@ -523,8 +536,8 @@
           "see": "The panels can be moved now."
         },
         {
-          "do": "Add {home:gadget.waiting.name} from the list at the side, and drag it where you like.",
-          "see": "It shows work of yours that is now with others."
+          "do": "Add a panel from the list at the side, or remove one you don’t need. Drag them where you like.",
+          "see": "Each change is saved as you make it."
         },
         {
           "do": "Press {home:done}.",
@@ -542,7 +555,8 @@
         }
       ],
       "done": "Your home page now shows what you want to know first.",
-      "next": "You can’t watch a page all day. Next, choose when Eduba calls you."
+      "next": "You can’t watch a page all day. Next, choose when Eduba calls you.",
+      "back": "To have the old page back, press {home:customize}, then {home:reset}."
     },
     "notifications": {
       "title": "Choose when Eduba tells you",
@@ -569,7 +583,8 @@
         }
       ],
       "done": "Eduba now calls you the way you chose.",
-      "next": "Next, let your colleagues see who you are."
+      "next": "Next, let your colleagues see who you are.",
+      "back": "To have it as before, set the same line, or {notifications:quiet.title}, back the way it was."
     },
     "profile": {
       "title": "Show who you are",
@@ -600,7 +615,8 @@
         }
       ],
       "done": "Colleagues now see a person, not only a name.",
-      "next": "One more lesson about you: how Eduba looks. You can skip it."
+      "next": "One more lesson about you: how Eduba looks. You can skip it.",
+      "back": "The status goes away by itself after 30 minutes. {settings:profile.picture.remove} takes a picture off again."
     },
     "look": {
       "title": "Change how Eduba looks",
@@ -624,10 +640,15 @@
         {
           "q": "Some menu items are missing",
           "a": "Easy mode hides them. Your rights have not changed."
+        },
+        {
+          "q": "Can I keep Lessons or Docs one press away?",
+          "a": "On a computer, tick them under {settings:display.pinnedToolsTitle} on the same page. They show above Settings."
         }
       ],
       "done": "Eduba looks the way you want it.",
-      "next": "The next chapter is about apps: the quickest way to ask your company for something."
+      "next": "The next chapter is about apps: the quickest way to ask your company for something.",
+      "back": "To put it back, choose again what was chosen before."
     },
     "send-request": {
       "title": "Send a request with an app",
