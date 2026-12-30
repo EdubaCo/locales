@@ -402,6 +402,42 @@
         "offensive": "Offensive",
         "other": "Something else"
       }
+    },
+    "ownAddress": {
+      "title": "Address",
+      "eduba": "Eduba address",
+      "allowed": "Own address allowed",
+      "allowedHint": "The same switch as “Own database and storage”: it allows both.",
+      "partOfPlan": "Part of the plan",
+      "own": "Own address",
+      "fault": "Last fault",
+      "faultNone": "{{record}} record not found",
+      "faultOther": "{{record}} leads to",
+      "faultHttps": "No secure connection to our edge",
+      "since": "since {{date}}",
+      "reason": "Reason",
+      "newLinks": "New links",
+      "linksOwn": "Own address",
+      "linksEduba": "Eduba address",
+      "certificate": "Certificate until",
+      "addedBy": "Added by",
+      "stop": "Switch off…",
+      "allow": "Allow again",
+      "stopTitle": "Switch off their own address?",
+      "stopBody": "It stops within a minute, and offline answers waiting there are lost. The Eduba address keeps working.",
+      "reasonLabel": "Reason, as their administrators will read it",
+      "stopConfirm": "Switch off",
+      "cancel": "Cancel",
+      "error": "Nothing was changed. Try again.",
+      "loadError": "The address could not be loaded.",
+      "state": {
+        "waiting": "Waiting for DNS",
+        "proven": "Getting the certificate",
+        "active": "Working",
+        "unreachable": "Not reachable",
+        "leaving": "Being removed",
+        "stopped": "Switched off by us"
+      }
     }
   },
   "tenantForm": {

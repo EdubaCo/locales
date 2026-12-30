@@ -2677,7 +2677,8 @@
       "proven": "Getting the certificate",
       "active": "Working",
       "unreachable": "Not reachable",
-      "leaving": "Being removed"
+      "leaving": "Being removed",
+      "stopped": "Switched off by Eduba"
     },
     "waitingNote": "Next check at {{time}}. Removed on {{date}} if nothing is found.",
     "leavingNote": "Answers until {{date}}",
@@ -2759,7 +2760,9 @@
       "own_address_files_down": "Your file store didn't answer as expected, so Eduba can't tell whether files open on this address. Check it under Storage & backups.",
       "own_address_unavailable": "An address of your own isn't possible here.",
       "byo_requires_enterprise": "An address of your own comes with Enterprise.",
-      "generic": "That didn't work. Try again."
-    }
+      "generic": "That didn't work. Try again.",
+      "own_address_stopped": "Eduba switched off this address."
+    },
+    "stopped": "Eduba switched off this address. Reason: “{{reason}}”. The Eduba address works as always."
   }
 }
