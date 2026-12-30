@@ -296,6 +296,8 @@
       "retry": "تلاش دوباره",
       "abandon": "رها کردن",
       "returned": "برگردانده شد",
+      "accepted": "پذیرفته شد",
+      "declined": "پذیرفته نشد",
       "accept_the_delivery": "پذیرفتن کالا",
       "refuse_the_delivery": "نپذیرفتن کالا"
     },

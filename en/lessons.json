@@ -724,15 +724,15 @@
       "why": "You will see that nobody types the same thing twice. What you write in the first form turns up in Kian’s.",
       "steps": [
         {
-          "do": "Fill in the order: Blue Pump, bracket, 20 pieces, steel. Submit it, then accept the order.",
+          "do": "Fill in the order: Blue Pump, bracket, 20 pieces, steel, and a day next week. Submit it, then accept the order.",
           "see": "The work goes to Kian."
         },
         {
-          "do": "Open Kian’s step while Kian is drawing.",
-          "see": "The part and the quantity are already filled in, from your form."
+          "do": "When it is your turn again, open {work:theta.record} and read Kian’s step.",
+          "see": "The part and the quantity were already there, from your form."
         },
         {
-          "do": "Read Roya’s report: one hole is missing. Return the drawing with a reason.",
+          "do": "Read Roya’s report there too: one hole is missing. Return the drawing with a reason.",
           "see": "Your reason appears in Kian’s form."
         },
         {
@@ -747,11 +747,25 @@
         },
         {
           "q": "I approved the faulty drawing",
-          "a": "The work moves on without the hole, as it would in real life. Press {help:lessons.restart} to try the other way."
+          "a": "The work moves on without the hole, as it would in real life. Press {lessons:stuck.restart} to try the other way: you get a new order and the chapter starts again from lesson 1."
+        },
+        {
+          "q": "I declined the order",
+          "a": "That ended it, and a finished task can’t be reopened. Press {lessons:stuck.restart}: you get a new order and the chapter starts again from lesson 1."
+        },
+        {
+          "q": "I don’t see {work:theta.record}",
+          "a": "You are in Easy mode, which leaves it out. Press {home:easyTask.openPro} on the task."
         }
       ],
       "done": "One order, three people, one drawing that went back once. Every form knew what the last one said.",
-      "next": "With an approved drawing, two things can happen at the same time."
+      "next": "With an approved drawing, two things can happen at the same time.",
+      "notYet": {
+        "declined": "the order was declined, and that ended it. Start this lesson again.",
+        "approvedAtOnce": "the drawing was approved with a hole missing. Start this lesson again to try the return.",
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "order-make": {
       "title": "Phase 2: make and check the parts",
@@ -791,7 +805,11 @@
         "reason": "This workflow does not let one person check and approve the same thing. In phase 1 it was the other way round."
       },
       "done": "You worked side by side with a helper, waited for each other, and used one check for two different things.",
-      "next": "Twenty good brackets. Someone has to pack them."
+      "next": "Twenty good brackets. Someone has to pack them.",
+      "notYet": {
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "order-deliver": {
       "title": "Phase 3: deliver",
@@ -799,11 +817,11 @@
       "why": "Here you see the whole point: Tara packs exactly the number you found good, and you get Tara’s box count without asking.",
       "steps": [
         {
-          "do": "Open Tara’s step while Tara is packing.",
-          "see": "It asks for 20 good parts: your own number."
+          "do": "When it is your turn, open {work:theta.record} and read Tara’s step.",
+          "see": "Tara packed 20 good parts: your own number."
         },
         {
-          "do": "When it is your turn, read the boxes and the waybill number, then confirm the delivery.",
+          "do": "Read the boxes and the waybill number in your form, then confirm the delivery.",
           "see": "The order is delivered."
         },
         {
@@ -815,6 +833,10 @@
         {
           "q": "I can’t find the diagram",
           "a": "It is in the ⋯ menu of the task, in Pro mode."
+        },
+        {
+          "q": "I don’t see {work:theta.record}",
+          "a": "You are in Easy mode, which leaves it out. Press {home:easyTask.openPro} on the task."
         }
       ],
       "question": {
@@ -827,7 +849,11 @@
         "reason": "An answer in one step can be shown in any later one. That is what a workflow does with data."
       },
       "done": "You carried one order from the first call to the delivery. This is what your company’s own work can look like.",
-      "next": "Do you start tasks or design workflows? The next chapters are for you. If not, you have learned all you need."
+      "next": "Do you start tasks or design workflows? The next chapters are for you. If not, you have learned all you need.",
+      "notYet": {
+        "noTask": "the practice task was deleted. Start this lesson again.",
+        "paused": "the practice task is paused. Resume it to go on."
+      }
     },
     "start-own-task": {
       "title": "Start a task yourself",
